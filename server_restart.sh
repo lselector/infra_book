@@ -1,5 +1,5 @@
 #!/bin/bash
-# Restart the wiki server (port 8020).
+# Restart the wiki server (port 4747).
 # Usage: ./server_restart.sh
 
 cd "$(dirname "$0")"

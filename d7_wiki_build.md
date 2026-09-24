@@ -146,7 +146,7 @@ print('dangling:', dict(bad) or 'none')
 "
 
 # 3. it renders
-./server_restart.sh && open http://localhost:8020
+./server_restart.sh && open http://localhost:4747
 ```
 
 A dangling link is not fatal — OKF tolerates broken links
@@ -179,7 +179,7 @@ usually means a page you meant to write, or a typo.
   the full pipeline.
 * [d6_raw_download.md](d6_raw_download.md) — Step 2.
 * [d5_wiki_server.md](d5_wiki_server.md) — browsing the
-  result on port 8020.
+  result on port 4747.
 
 ---
 

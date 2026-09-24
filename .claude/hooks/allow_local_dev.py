@@ -14,7 +14,7 @@ A command is approved when *every* segment of it (split on
      wiki_server.py).
   2. ./server_start.sh, ./server_stop.sh or
      ./server_restart.sh - the local wiki server on port
-     8020, and nothing else.
+     4747, and nothing else.
   3. curl doing a plain GET - no -d/-F/-T, no -X other
      than GET, and -o only to /dev/null or -.
   4. A read-only text filter (head, tail, grep, ls, sed
@@ -58,7 +58,7 @@ READER_RX = re.compile(
     r"|sed\s+-n)\b")
 
 # The wiki server control scripts: they only start, stop
-# or restart the local server on port 8020.
+# or restart the local server on port 4747.
 SERVER_SCRIPT_RX = re.compile(
     r"^(\./)?server_(start|stop|restart)\.sh\b")
 

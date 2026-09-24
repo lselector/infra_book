@@ -1,10 +1,10 @@
 #!/bin/bash
-# Stop the wiki server (port 8020).
+# Stop the wiki server (port 4747).
 # Usage: ./server_stop.sh
 
 cd "$(dirname "$0")"
 
-PORT=8020
+PORT=4747
 PIDFILE=.wiki_server.pid
 
 STOPPED=0

@@ -13,7 +13,7 @@ the section list in the sidebar.
 
 Usage:
     python wiki_server.py
-    # then open http://localhost:8020
+    # then open http://localhost:4747
 
     # or in the background, via the control scripts:
     ./server_start.sh / ./server_stop.sh
@@ -44,7 +44,7 @@ DEFAULT_ROOT = (
 WIKI_ROOT = Path(
     os.environ.get("WIKI_ROOT", DEFAULT_ROOT)
 ).resolve()
-PORT = 8020
+PORT = 4747
 
 SECTION_DIRS = {
     "Concepts": "Wiki/Concepts",

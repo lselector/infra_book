@@ -10,7 +10,7 @@ pip install flask markdown pyyaml requests html2text beautifulsoup4
 python raw_download.py       # fetch the 307 source documents into Raw/
 python wiki_build.py all     # build summaries, cross-link, rebuild the index
 python wikipedia_links.py apply   # add the Wikipedia link to each page
-./server_start.sh            # browse at http://localhost:8020
+./server_start.sh            # browse at http://localhost:4747
 ```
 
 The first step is needed because `Context-Wiki-Infra/Raw/`
@@ -41,7 +41,7 @@ and readable without downloading anything.
 
 - [d5_wiki_server.md](d5_wiki_server.md) — local
   Wikipedia-style browsing UI for the wiki
-  (`wiki_server.py`, port 8020): navigation, search,
+  (`wiki_server.py`, port 4747): navigation, search,
   infoboxes, backlinks.
 
 - [d6_raw_download.md](d6_raw_download.md) — downloading
@@ -65,7 +65,7 @@ and readable without downloading anything.
 - [wiki_tools.py](wiki_tools.py) — stdlib-only find /
   grep / read module (see d4_wiki_tools.md).
 - [wiki_server.py](wiki_server.py) — local wiki web
-  server on port 8020 (see d5_wiki_server.md).
+  server on port 4747 (see d5_wiki_server.md).
 - [raw_download.py](raw_download.py) — downloads the
   sources listed in [raw_sources.json](raw_sources.json)
   into `Raw/` and regenerates `Raw/sources.md`
@@ -176,6 +176,6 @@ and readable without downloading anything.
   per capture), 121 hand-written concept pages, 129
   hand-written entity pages, and the dashboards. Browse
   it with `./server_start.sh` at
-  <http://localhost:8020>, or rebuild the generated
+  <http://localhost:4747>, or rebuild the generated
   layers with `python wiki_build.py all`
   (see [d7_wiki_build.md](d7_wiki_build.md)).
