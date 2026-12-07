@@ -18,7 +18,7 @@ route**.
 
 | Rendering | What it needs to run |
 |---|---|
-| Static (SSG / `output: export`) | A CDN. [[Cloudflare Pages]] and nothing else |
+| Static (SSG / `output: export`) | A CDN. [[Cloudflare_Pages]] and nothing else |
 | ISR — static, revalidated | A host that supports it, or a rebuild hook |
 | SSR / React Server Components | A live [[Node.js]] or edge runtime, always on |
 | API routes | The same runtime — this is a backend |
@@ -49,15 +49,15 @@ and skip the tier entirely.
 - **Edge runtime is not Node.** No native modules, no
   filesystem, a different set of APIs.
 - **Bundle creep.** Server components help; they do not
-  absolve you of [[Core Web Vitals]].
+  absolve you of [[Core_Web_Vitals]].
 
 ## Related
 
-[[React]] · [[Node.js]] · [[Server-Side Rendering]] ·
-[[Cloudflare Pages]] · [[Cloudflare Pages Functions]] ·
-[[Static Site Hosting]] · [[Docker]] · [[Caddy]] ·
-[[Core Web Vitals]] ·
-[[Vercel AI SDK]]
+[[React]] · [[Node.js]] · [[Server-Side_Rendering]] ·
+[[Cloudflare_Pages]] · [[Cloudflare_Pages_Functions]] ·
+[[Static_Site_Hosting]] · [[Docker]] · [[Caddy]] ·
+[[Core_Web_Vitals]] ·
+[[Vercel_AI_SDK]]
 
 ## Sources
 

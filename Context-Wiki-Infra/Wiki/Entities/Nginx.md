@@ -42,9 +42,9 @@ request as local plaintext.
 
 ## Related
 
-[[Reverse Proxy]] · [[Caddy]] · [[Certbot]] ·
-[[TLS and HTTPS]] · [[One-Box Deployment]] ·
-[[Streaming Responses]]
+[[Reverse_Proxy]] · [[Caddy]] · [[Certbot]] ·
+[[TLS_and_HTTPS]] · [[One-Box_Deployment]] ·
+[[Streaming_Responses]]
 
 ## Sources
 

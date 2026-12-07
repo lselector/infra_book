@@ -39,4 +39,4 @@ Source: <https://docs.gitlab.com/ci/quick_start/>
 
 ## Related pages
 
-[[GitHub Actions]] · [[GitLab CI]]
+[[GitHub_Actions]] · [[GitLab_CI]]

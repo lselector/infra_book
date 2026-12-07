@@ -14,15 +14,15 @@ small scale.
 
 | Anti-pattern | Cheaper answer |
 |---|---|
-| Kubernetes for one app | [[One-Box Deployment]] or [[Managed PaaS]] |
-| Microservices before product-market fit | [[Monolithic Web App]] |
+| Kubernetes for one app | [[One-Box_Deployment]] or [[Managed_PaaS]] |
+| Microservices before product-market fit | [[Monolithic_Web_App]] |
 | Managed database for ten users | [[SQLite]], then [[PostgreSQL]] on the same box |
-| Building [[Authentication]] yourself | [[Firebase Authentication]] |
-| Multi-region before one region is stable | [[Database Backups]] with a tested restore |
-| A database when files would do | [[File-Based CMS]] |
-| [[Infrastructure as Code]] for one server | click it, write it down |
-| Editing files on the production server | [[Git-Driven Deployment]] |
-| Secrets in the repository | [[Secrets Management]] |
+| Building [[Authentication]] yourself | [[Firebase_Authentication]] |
+| Multi-region before one region is stable | [[Database_Backups]] with a tested restore |
+| A database when files would do | [[File-Based_CMS]] |
+| [[Infrastructure_as_Code]] for one server | click it, write it down |
+| Editing files on the production server | [[Git-Driven_Deployment]] |
+| Secrets in the repository | [[Secrets_Management]] |
 | Caching before indexing | fix the query first |
 
 ## The pattern behind the patterns
@@ -37,7 +37,7 @@ demands, taken from building the product.
 Before adding a component, ask: **what signal told me I
 need this?** If the answer is a blog post, a conference
 talk, or a future you are imagining, wait. See
-[[The Ladder]].
+[[The_Ladder]].
 
 ## The honourable exceptions
 
@@ -47,11 +47,11 @@ more expensive later.
 
 ## Related
 
-[[The Ladder]] · [[Cost Control]] ·
-[[Monolithic Web App]] · [[Kubernetes]] ·
-[[Infrastructure as Code]] · [[Failure Modes]] ·
-[[Split Brain]] · [[Cascading Failure]] ·
-[[Deployment Strategies]]
+[[The_Ladder]] · [[Cost_Control]] ·
+[[Monolithic_Web_App]] · [[Kubernetes]] ·
+[[Infrastructure_as_Code]] · [[Failure_Modes]] ·
+[[Split_Brain]] · [[Cascading_Failure]] ·
+[[Deployment_Strategies]]
 
 ## Sources
 

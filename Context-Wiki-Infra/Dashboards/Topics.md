@@ -17,7 +17,7 @@ See also [Stacks.md](Stacks.md) — *Simple Architecture,
 Simple Deploys*, the same material arranged as fifteen
 example stacks, simplest first (the sidebar calls it
 Practical Deploys) — and
-[Development Setup.md](Development%20Setup.md), the
+[Development_Setup.md](Development_Setup.md), the
 tools on your own machine that come before rung 1.
 
 ## 00_dev_environment — Your Development Machine

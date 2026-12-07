@@ -36,15 +36,15 @@ multi-month detour.
 3. **Be idempotent.** Webhooks are delivered at least
    once.
 4. Separate test and live keys per environment — see
-   [[Deployment Environments]] and
-   [[Secrets Management]].
+   [[Deployment_Environments]] and
+   [[Secrets_Management]].
 
 ## Related
 
-[[Authentication]] · [[Secrets Management]] ·
-[[Deployment Environments]] · [[Transactional Email]] ·
-[[SOC 2]] ·
-[[Usage Quotas and Metering]]
+[[Authentication]] · [[Secrets_Management]] ·
+[[Deployment_Environments]] · [[Transactional_Email]] ·
+[[SOC_2]] ·
+[[Usage_Quotas_and_Metering]]
 
 ## Sources
 

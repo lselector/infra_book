@@ -48,4 +48,4 @@ Source: <https://owasp.org/www-project-web-security-testing-guide/>
 
 ## Related pages
 
-[[OWASP]] · [[Security Testing]]
+[[OWASP]] · [[Security_Testing]]

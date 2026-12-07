@@ -39,4 +39,4 @@ Source: <https://www.cloudflare.com/learning/dns/what-is-dns/>
 
 ## Related pages
 
-[[Cloudflare]] · [[Cloudflare DNS]] · [[HTTP]]
+[[Cloudflare]] · [[Cloudflare_DNS]] · [[HTTP]]

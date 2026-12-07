@@ -48,4 +48,4 @@ Source: <https://github.com/pgvector/pgvector>
 
 ## Related pages
 
-[[Docker]] · [[GitHub Actions]] · [[Homebrew]] · [[PostgreSQL]] · [[Rust]] · [[pgvector]]
+[[Docker]] · [[GitHub_Actions]] · [[Homebrew]] · [[PostgreSQL]] · [[Rust]] · [[pgvector]]

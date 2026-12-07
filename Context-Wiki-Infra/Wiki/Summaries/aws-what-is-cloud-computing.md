@@ -48,4 +48,4 @@ Source: <https://aws.amazon.com/what-is-cloud-computing/>
 
 ## Related pages
 
-[[Amazon EC2]] · [[Object Storage]]
+[[Amazon_EC2]] · [[Object_Storage]]

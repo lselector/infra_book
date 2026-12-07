@@ -37,4 +37,4 @@ Source: <https://www.nist.gov/itl/ai-risk-management-framework>
 
 ## Related pages
 
-[[NIST AI Risk Management Framework]]
+[[NIST_AI_Risk_Management_Framework]]

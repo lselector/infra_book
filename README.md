@@ -138,7 +138,7 @@ and readable without downloading anything.
   "climb when" signal for each rung. It is also the wiki server's front page,
   where the sidebar links to it as **Practical Deploys**.
   Before rung 1:
-  [Development Setup.md](Context-Wiki-Infra/Dashboards/Development%20Setup.md)
+  [Development_Setup.md](Context-Wiki-Infra/Dashboards/Development_Setup.md)
   — the tools on your own machine (Unix environment,
   password manager, terminal, bash, editor, AI coding
   agent, Homebrew, GitHub and SSH config).

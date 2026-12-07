@@ -29,4 +29,4 @@ Source: <https://12factor.net/>
 
 ## Related pages
 
-[[Twelve-Factor App]]
+[[Twelve-Factor_App]]

@@ -35,4 +35,4 @@ Source: <https://aws.amazon.com/compliance/soc-faqs/>
 
 ## Related pages
 
-[[AWS Artifact]] · [[SOC 2]] · [[Trust Services Criteria]]
+[[AWS_Artifact]] · [[SOC_2]] · [[Trust_Services_Criteria]]

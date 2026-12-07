@@ -31,4 +31,4 @@ Source: <https://docs.aws.amazon.com/ses/latest/dg/manage-sending-quotas.html>
 
 ## Related pages
 
-[[Amazon SES]]
+[[Amazon_SES]]

@@ -38,4 +38,4 @@ Source: <https://cloud.google.com/kms/docs/key-management-service>
 
 ## Related pages
 
-[[Apache Spark]] · [[Authentication]] · [[Envelope Encryption]] · [[Google Cloud KMS]] · [[Key Rotation]]
+[[Apache_Spark]] · [[Authentication]] · [[Envelope_Encryption]] · [[Google_Cloud_KMS]] · [[Key_Rotation]]

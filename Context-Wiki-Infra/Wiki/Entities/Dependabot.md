@@ -26,14 +26,14 @@ public and private repositories.
 - Security updates: on, always.
 - Version updates: weekly rather than daily, grouped, or
   the noise trains people to close them unread.
-- Ensure [[Continuous Integration and Delivery]] runs on
+- Ensure [[Continuous_Integration_and_Delivery]] runs on
   its pull requests — a green build is what makes merging
   it a two-second decision.
 
 ## Related
 
-[[Dependency Auditing]] · [[GitHub Actions]] ·
-[[Security Testing]] · [[OWASP Top 10]] · [[CodeQL]]
+[[Dependency_Auditing]] · [[GitHub_Actions]] ·
+[[Security_Testing]] · [[OWASP_Top_10]] · [[CodeQL]]
 
 ## Sources
 

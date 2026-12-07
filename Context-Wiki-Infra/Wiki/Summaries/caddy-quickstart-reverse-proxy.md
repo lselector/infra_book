@@ -35,4 +35,4 @@ Source: <https://caddyserver.com/docs/quick-starts/reverse-proxy>
 
 ## Related pages
 
-[[Caddy]] · [[HTTP]] · [[Reverse Proxy]]
+[[Caddy]] · [[HTTP]] · [[Reverse_Proxy]]

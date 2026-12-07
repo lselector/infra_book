@@ -46,4 +46,4 @@ Source: <https://developers.cloudflare.com/workers/wrangler/commands/pages/index
 
 ## Related pages
 
-[[Cloudflare]] · [[Cloudflare Pages]] · [[Cloudflare Workers]] · [[HTTP]] · [[Wrangler]]
+[[Cloudflare]] · [[Cloudflare_Pages]] · [[Cloudflare_Workers]] · [[HTTP]] · [[Wrangler]]

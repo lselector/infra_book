@@ -49,10 +49,10 @@ treat a submission as trusted input.
 
 ## Related
 
-[[Forms Without a Backend]] · [[Static Site Hosting]] ·
-[[Catalog and Inventory Sites]] ·
-[[Landing Page Email Capture]] ·
-[[Bot Protection]]
+[[Forms_Without_a_Backend]] · [[Static_Site_Hosting]] ·
+[[Catalog_and_Inventory_Sites]] ·
+[[Landing_Page_Email_Capture]] ·
+[[Bot_Protection]]
 
 ## Sources
 

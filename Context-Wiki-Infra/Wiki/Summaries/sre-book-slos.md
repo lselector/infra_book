@@ -47,4 +47,4 @@ Source: <https://sre.google/sre-book/service-level-objectives/>
 
 ## Related pages
 
-[[HTTP]] · [[Load Balancing]] · [[Monitoring and Alerting]] · [[Prometheus]] · [[Service Level Objectives]]
+[[HTTP]] · [[Load_Balancing]] · [[Monitoring_and_Alerting]] · [[Prometheus]] · [[Service_Level_Objectives]]

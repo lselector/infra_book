@@ -23,7 +23,7 @@ GROUP BY country ORDER BY 2 DESC LIMIT 10;
 ```
 
 It reads Parquet, CSV, JSON, [[pandas]] and [[Polars]]
-frames in place via [[Apache Arrow]], spills to disk
+frames in place via [[Apache_Arrow]], spills to disk
 when a join exceeds RAM, and uses every core.
 
 ## Where it earns its place here
@@ -33,9 +33,9 @@ when a join exceeds RAM, and uses every core.
 - **The step before a warehouse.** Tens of gigabytes
   answered in seconds, for the price of the disk.
 - **A build-time query engine.** In a
-  [[Static Build Pipeline]], generating pages or JSON
+  [[Static_Build_Pipeline]], generating pages or JSON
   from a dataset without standing anything up.
-- **Reading [[Object Storage]] directly** with the
+- **Reading [[Object_Storage]] directly** with the
   `httpfs` extension — no copy, no ETL.
 
 ## SQLite or DuckDB?
@@ -59,8 +59,8 @@ slow in a way no amount of indexing fixes.
 ## Related
 
 [[DataFrames]] · [[Polars]] · [[pandas]] · [[SQLite]] ·
-[[Apache Arrow]] · [[Object Storage]] ·
-[[Distributed Data Processing]] · [[Static Build Pipeline]]
+[[Apache_Arrow]] · [[Object_Storage]] ·
+[[Distributed_Data_Processing]] · [[Static_Build_Pipeline]]
 
 ## Sources
 

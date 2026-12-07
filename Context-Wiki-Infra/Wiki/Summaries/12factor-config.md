@@ -32,4 +32,4 @@ Source: <https://12factor.net/config>
 
 ## Related pages
 
-[[Amazon S3]] · [[HTTP]] · [[Twelve-Factor App]]
+[[Amazon_S3]] · [[HTTP]] · [[Twelve-Factor_App]]

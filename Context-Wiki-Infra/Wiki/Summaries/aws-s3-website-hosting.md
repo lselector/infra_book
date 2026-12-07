@@ -31,4 +31,4 @@ Source: <https://docs.aws.amazon.com/AmazonS3/latest/userguide/WebsiteHosting.ht
 
 ## Related pages
 
-[[AWS KMS]] · [[Amazon S3]] · [[CORS]] · [[Content Delivery Network]]
+[[AWS_KMS]] · [[Amazon_S3]] · [[CORS]] · [[Content_Delivery_Network]]

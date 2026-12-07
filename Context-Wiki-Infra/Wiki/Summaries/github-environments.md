@@ -38,4 +38,4 @@ Source: <https://docs.github.com/en/actions/how-tos/deploy/configure-and-manage-
 
 ## Related pages
 
-[[Deployment Environments]] · [[GitHub Actions]]
+[[Deployment_Environments]] · [[GitHub_Actions]]

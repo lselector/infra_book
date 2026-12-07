@@ -48,4 +48,4 @@ Source: <https://docs.docker.com/reference/compose-file/services/>
 
 ## Related pages
 
-[[Docker]] · [[Docker Compose]] · [[HTTP]] · [[Load Balancing]] · [[Nginx]] · [[PostgreSQL]] · [[Redis]]
+[[Docker]] · [[Docker_Compose]] · [[HTTP]] · [[Load_Balancing]] · [[Nginx]] · [[PostgreSQL]] · [[Redis]]

@@ -45,4 +45,4 @@ Source: <https://platform.claude.com/docs/en/api/errors.md>
 
 ## Related pages
 
-[[AWS IAM]] · [[Authentication]] · [[Claude API]] · [[Claude Code]] · [[Cloudflare]] · [[HTTP]]
+[[AWS_IAM]] · [[Authentication]] · [[Claude_API]] · [[Claude_Code]] · [[Cloudflare]] · [[HTTP]]

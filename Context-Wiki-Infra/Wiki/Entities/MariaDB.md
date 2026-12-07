@@ -36,8 +36,8 @@ ordinary application SQL and less true at the edges.
 
 ## Related
 
-[[Relational Databases]] · [[PostgreSQL]] ·
-[[Amazon RDS]]
+[[Relational_Databases]] · [[PostgreSQL]] ·
+[[Amazon_RDS]]
 
 ## Sources
 

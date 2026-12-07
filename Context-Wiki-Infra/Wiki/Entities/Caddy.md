@@ -21,7 +21,7 @@ example.com {
 }
 ```
 
-That obtains a certificate from [[Let's Encrypt]],
+That obtains a certificate from [[Let_s_Encrypt]],
 installs it, renews it, redirects HTTP to HTTPS, and
 proxies to the app. There is no separate certificate tool,
 no cron entry, no renewal to forget.
@@ -29,7 +29,7 @@ no cron entry, no renewal to forget.
 ## Why it is preferred over Nginx here
 
 Not performance — both are fast enough. It is that
-[[Automatic HTTPS]] removes an entire class of outage, and
+[[Automatic_HTTPS]] removes an entire class of outage, and
 that a five-line Caddyfile is comprehensible six months
 later in a way an Nginx server block plus a
 [[Certbot]] timer is not.
@@ -51,9 +51,9 @@ later in a way an Nginx server block plus a
 
 ## Related
 
-[[Reverse Proxy]] · [[Automatic HTTPS]] ·
-[[ACME Protocol]] · [[Nginx]] · [[One-Box Deployment]] ·
-[[Streaming Responses]]
+[[Reverse_Proxy]] · [[Automatic_HTTPS]] ·
+[[ACME_Protocol]] · [[Nginx]] · [[One-Box_Deployment]] ·
+[[Streaming_Responses]]
 
 ## Sources
 

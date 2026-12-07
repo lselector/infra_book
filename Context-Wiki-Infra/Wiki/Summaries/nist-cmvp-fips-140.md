@@ -36,4 +36,4 @@ Source: <https://csrc.nist.gov/projects/cryptographic-module-validation-program>
 
 ## Related pages
 
-[[Security Testing]]
+[[Security_Testing]]

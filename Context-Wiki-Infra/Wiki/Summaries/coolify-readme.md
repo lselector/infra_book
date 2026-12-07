@@ -44,4 +44,4 @@ Source: <https://raw.githubusercontent.com/coollabsio/coolify/main/README.md>
 
 ## Related pages
 
-[[Claude Code]] · [[Coolify]] · [[DigitalOcean]] · [[Drata]] · [[HTTP]] · [[Vanta]]
+[[Claude_Code]] · [[Coolify]] · [[DigitalOcean]] · [[Drata]] · [[HTTP]] · [[Vanta]]

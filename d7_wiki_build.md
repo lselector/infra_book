@@ -57,16 +57,18 @@ runs*, so re-run it after adding pages by hand.
 The wiki server keys every page on its **filename stem**,
 so links and filenames must agree exactly:
 
-- Concepts and Entities use **Title Case with spaces** —
-  `Envelope Encryption.md`, linked as
-  `[[Envelope Encryption]]`.
+- Concepts and Entities use **Title Case with underscores
+  instead of spaces**: `Envelope_Encryption.md`, linked as
+  `[[Envelope_Encryption]]`. The readable name, with
+  spaces, goes in the `title:` field, and the server shows
+  `_` as a space. No spaces or quotes in any file name.
 - Summaries keep the **kebab-case stem of the capture** —
   `aws-kms-concepts.md`, linked as `[[aws-kms-concepts]]`.
   This also guarantees the two namespaces never collide.
 - **No slashes in a page name.** A `/` breaks both the
   file path and the server's link parser, which resolves
   `[[a/b]]` to `b`. This is why the CI/CD page is called
-  `Continuous Integration and Delivery`.
+  `Continuous_Integration_and_Delivery`.
 - **Never wrap a `[[link]]` across lines.** The parser
   matches across newlines and will produce a page name
   containing one.

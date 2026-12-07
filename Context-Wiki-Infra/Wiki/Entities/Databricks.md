@@ -10,7 +10,7 @@ timestamp: "2026-07-28T00:00:00Z"
 # Databricks
 
 The commercial platform built by the creators of
-[[Apache Spark]]: managed clusters, notebooks, job
+[[Apache_Spark]]: managed clusters, notebooks, job
 scheduling, a governed table catalog, and the storage
 format that ties them together.
 
@@ -26,11 +26,11 @@ format that ties them together.
 | **MLflow** | Experiment tracking and model registry, if you go that way |
 
 The "lakehouse" claim is that files in
-[[Object Storage]] plus Delta's transaction log give you
+[[Object_Storage]] plus Delta's transaction log give you
 warehouse behaviour without a second copy of the data.
 In practice that holds well for analytics, less so for
 the sub-second, high-concurrency queries a
-[[Relational Databases|relational database]] serves.
+[[Relational_Databases|relational database]] serves.
 
 ## When it is worth it
 
@@ -50,16 +50,16 @@ where most projects in this wiki live.
 - **Notebook drift.** Production logic living in a
   notebook nobody can review is the data equivalent of
   editing files on the server — keep it in git and
-  scheduled ([[Git-Driven Deployment]]).
+  scheduled ([[Git-Driven_Deployment]]).
 - **Gravity.** Delta, Unity Catalog and notebooks are
   pleasant and sticky. Keep the raw layer as plain
   Parquet you could read with anything.
 
 ## Related
 
-[[Apache Spark]] · [[Distributed Data Processing]] ·
-[[Object Storage]] · [[Amazon S3]] · [[Cost Control]] ·
-[[DataFrames]] · [[Access Review]]
+[[Apache_Spark]] · [[Distributed_Data_Processing]] ·
+[[Object_Storage]] · [[Amazon_S3]] · [[Cost_Control]] ·
+[[DataFrames]] · [[Access_Review]]
 
 ## Sources
 

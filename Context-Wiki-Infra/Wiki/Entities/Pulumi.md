@@ -34,13 +34,13 @@ examples and the most hireable skill. Pulumi if your team
 is strong in one of its languages and your infrastructure
 genuinely has logic in it.
 
-Either way, see [[Infrastructure as Code]] first for
+Either way, see [[Infrastructure_as_Code]] first for
 whether you need one yet.
 
 ## Related
 
-[[Infrastructure as Code]] · [[Terraform]] ·
-[[Deployment Environments]]
+[[Infrastructure_as_Code]] · [[Terraform]] ·
+[[Deployment_Environments]]
 
 ## Sources
 

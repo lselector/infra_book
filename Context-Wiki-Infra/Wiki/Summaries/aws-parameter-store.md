@@ -34,4 +34,4 @@ Source: <https://docs.aws.amazon.com/systems-manager/latest/userguide/systems-ma
 
 ## Related pages
 
-[[AWS Fargate]] · [[AWS KMS]] · [[AWS Secrets Manager]] · [[AWS Systems Manager Parameter Store]] · [[Amazon EC2]] · [[Encryption at Rest]] · [[HTTP]]
+[[AWS_Fargate]] · [[AWS_KMS]] · [[AWS_Secrets_Manager]] · [[AWS_Systems_Manager_Parameter_Store]] · [[Amazon_EC2]] · [[Encryption_at_Rest]] · [[HTTP]]

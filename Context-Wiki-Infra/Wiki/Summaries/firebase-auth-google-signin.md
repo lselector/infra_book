@@ -37,4 +37,4 @@ Source: <https://firebase.google.com/docs/auth/web/google-signin>
 
 ## Related pages
 
-[[Authentication]] · [[Firebase Authentication]] · [[Node.js]]
+[[Authentication]] · [[Firebase_Authentication]] · [[Node.js]]

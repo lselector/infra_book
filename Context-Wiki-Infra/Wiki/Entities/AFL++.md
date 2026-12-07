@@ -46,10 +46,10 @@ comes with a stack trace pointing at the exact write.
 
 Most web and SaaS work does not. If you write Python,
 JavaScript or safe [[Rust]] over a database, the
-practical form of [[Fuzz Testing]] is property-based
+practical form of [[Fuzz_Testing]] is property-based
 testing in [[pytest]] with Hypothesis, and the practical
-security work is [[Security Testing]] and
-[[Dependency Auditing]].
+security work is [[Security_Testing]] and
+[[Dependency_Auditing]].
 
 AFL++ becomes relevant when you **ship a parser** — a
 library, a file-format handler, a protocol
@@ -66,14 +66,14 @@ you continuously if the project is open source.
 - **Crashes need triaging and de-duplicating** — many
   distinct inputs usually hit one bug.
 - **Only on code you own or are authorised to test**, and
-  never against a live service ([[Penetration Testing]]
+  never against a live service ([[Penetration_Testing]]
   on authorisation).
 
 ## Related
 
-[[Fuzz Testing]] · [[OSS-Fuzz]] · [[Security Testing]] ·
-[[Penetration Testing]] · [[Rust]] · [[pytest]] ·
-[[Automated Testing]] · [[CodeQL]] · [[OWASP Top 10]]
+[[Fuzz_Testing]] · [[OSS-Fuzz]] · [[Security_Testing]] ·
+[[Penetration_Testing]] · [[Rust]] · [[pytest]] ·
+[[Automated_Testing]] · [[CodeQL]] · [[OWASP_Top_10]]
 
 ## Sources
 

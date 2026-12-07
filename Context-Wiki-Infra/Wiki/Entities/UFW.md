@@ -36,13 +36,13 @@ depth against your own future mistake.
   a remote box. Allow SSH first, every time.
 - Docker publishes ports by manipulating iptables directly
   and can bypass UFW rules. If you run
-  [[Docker Compose]], verify what is actually exposed with
+  [[Docker_Compose]], verify what is actually exposed with
   `ss -tlnp` rather than trusting `ufw status`.
 
 ## Related
 
-[[Linux Server Hardening]] · [[Ubuntu Server]] ·
-[[VPC and Security Groups]] · [[Docker Compose]]
+[[Linux_Server_Hardening]] · [[Ubuntu_Server]] ·
+[[VPC_and_Security_Groups]] · [[Docker_Compose]]
 
 ## Sources
 

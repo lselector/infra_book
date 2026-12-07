@@ -48,4 +48,4 @@ Source: <https://cheatsheetseries.owasp.org/cheatsheets/Transport_Layer_Security
 
 ## Related pages
 
-[[Authentication]] · [[Authorization]] · [[HTTP]] · [[Least Privilege]] · [[Nginx]] · [[OWASP]] · [[Reverse Proxy]]
+[[Authentication]] · [[Authorization]] · [[HTTP]] · [[Least_Privilege]] · [[Nginx]] · [[OWASP]] · [[Reverse_Proxy]]

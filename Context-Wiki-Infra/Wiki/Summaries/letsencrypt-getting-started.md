@@ -34,4 +34,4 @@ Source: <https://letsencrypt.org/getting-started/>
 
 ## Related pages
 
-[[ACME Protocol]] · [[Certbot]] · [[Let's Encrypt]]
+[[ACME_Protocol]] · [[Certbot]] · [[Let_s_Encrypt]]

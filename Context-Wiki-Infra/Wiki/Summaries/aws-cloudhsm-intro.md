@@ -31,4 +31,4 @@ Source: <https://docs.aws.amazon.com/cloudhsm/latest/userguide/introduction.html
 
 ## Related pages
 
-[[AWS CloudHSM]] · [[Hardware Security Module]]
+[[AWS_CloudHSM]] · [[Hardware_Security_Module]]

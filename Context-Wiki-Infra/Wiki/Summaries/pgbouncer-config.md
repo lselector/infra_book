@@ -48,4 +48,4 @@ Source: <https://www.pgbouncer.org/config.html>
 
 ## Related pages
 
-[[Authentication]] · [[Connection Pooling]] · [[Load Balancing]] · [[PgBouncer]] · [[PostgreSQL]]
+[[Authentication]] · [[Connection_Pooling]] · [[Load_Balancing]] · [[PgBouncer]] · [[PostgreSQL]]

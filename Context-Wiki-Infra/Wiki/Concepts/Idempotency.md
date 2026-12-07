@@ -13,7 +13,7 @@ An operation is idempotent when performing it repeatedly
 has the same effect as performing it once. It is the
 single property that makes retries, redelivery and
 replays safe, and therefore the foundation under half of
-[[Failure Modes]].
+[[Failure_Modes]].
 
 ## Which operations already have it
 
@@ -99,11 +99,11 @@ stale writes.
 
 ## Related
 
-[[Duplicate Processing]] · [[Poison Message]] ·
-[[Retry Storm]] · [[Failure Modes]] ·
-[[Message Queues]] · [[Event-Driven Architecture]] ·
-[[HTTP]] · [[Stripe]] · [[Transactional Email]] ·
-[[Relational Databases]]
+[[Duplicate_Processing]] · [[Poison_Message]] ·
+[[Retry_Storm]] · [[Failure_Modes]] ·
+[[Message_Queues]] · [[Event-Driven_Architecture]] ·
+[[HTTP]] · [[Stripe]] · [[Transactional_Email]] ·
+[[Relational_Databases]]
 
 ## Sources
 

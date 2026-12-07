@@ -41,4 +41,4 @@ Source: <https://docs.github.com/en/code-security/dependabot/dependabot-alerts/a
 
 ## Related pages
 
-[[Dependabot]] · [[GitHub Actions]]
+[[Dependabot]] · [[GitHub_Actions]]

@@ -43,4 +43,4 @@ Source: <https://cheatsheetseries.owasp.org/cheatsheets/Vulnerable_Dependency_Ma
 
 ## Related pages
 
-[[Container Images]] · [[Docker]] · [[HTTP]] · [[Kubernetes]] · [[OWASP]] · [[OWASP Top 10]] · [[Rust]] · [[Trivy]]
+[[Container_Images]] · [[Docker]] · [[HTTP]] · [[Kubernetes]] · [[OWASP]] · [[OWASP_Top_10]] · [[Rust]] · [[Trivy]]

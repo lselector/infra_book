@@ -38,4 +38,4 @@ Source: <https://docs.aws.amazon.com/IAM/latest/UserGuide/what-is-access-analyze
 
 ## Related pages
 
-[[AWS CloudTrail]] · [[AWS IAM]] · [[AWS Lambda]] · [[AWS Secrets Manager]] · [[Amazon S3]] · [[Least Privilege]]
+[[AWS_CloudTrail]] · [[AWS_IAM]] · [[AWS_Lambda]] · [[AWS_Secrets_Manager]] · [[Amazon_S3]] · [[Least_Privilege]]

@@ -47,20 +47,20 @@ loop, with more threads to hide it slightly longer.
 
 - **`tracing`** — structured, span-based logging built
   for async, and the only sane way to follow a request
-  across tasks ([[Monitoring and Alerting]]).
+  across tasks ([[Monitoring_and_Alerting]]).
 - **Graceful shutdown** — `tokio::signal` plus a
   cancellation token, so `SIGTERM` drains connections
   rather than cutting them.
 - **Channels** — `mpsc` for a worker queue in-process,
-  before you reach for [[Message Queues]].
+  before you reach for [[Message_Queues]].
 - **Feature flags** — depend on the features you use;
   `full` is convenient and slows compiles.
 
 ## Related
 
-[[Rust]] · [[Axum]] · [[Actix Web]] · [[Node.js]] ·
-[[Message Queues]] · [[Monitoring and Alerting]] ·
-[[Sticky Sessions]]
+[[Rust]] · [[Axum]] · [[Actix_Web]] · [[Node.js]] ·
+[[Message_Queues]] · [[Monitoring_and_Alerting]] ·
+[[Sticky_Sessions]]
 
 ## Sources
 

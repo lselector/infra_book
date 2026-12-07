@@ -37,4 +37,4 @@ Source: <https://aws.amazon.com/ses/pricing/>
 
 ## Related pages
 
-[[Amazon EC2]] · [[Amazon S3]] · [[Amazon SES]] · [[Authentication]]
+[[Amazon_EC2]] · [[Amazon_S3]] · [[Amazon_SES]] · [[Authentication]]

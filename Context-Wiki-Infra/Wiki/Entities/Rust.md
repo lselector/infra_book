@@ -21,7 +21,7 @@ more than the language itself.
    file and restart a [[systemd]] unit; a container
    image built `FROM scratch` or distroless is 5–20 MB
    rather than several hundred
-   ([[Containers in Production]]).
+   ([[Containers_in_Production]]).
 2. **Flat, predictable memory.** No GC pauses and no
    heap that grows until the OOM killer arrives. A
    service that fits in 64 MB *keeps* fitting, which
@@ -40,7 +40,7 @@ long-running processes. That is the whole argument.
   real learning curve, and idiomatic async Rust is
   another.
 - **Compile times** measured in minutes, which changes
-  how CI feels ([[GitHub Actions]] caching matters).
+  how CI feels ([[GitHub_Actions]] caching matters).
 - **Ecosystem depth** for niche vendor SDKs is thinner
   than Python's or JavaScript's.
 
@@ -52,7 +52,7 @@ critical path. **Don't** rewrite a CRUD app that
 
 ## Where it shows up in this stack
 
-- Server: [[Axum]] or [[Actix Web]] on [[Tokio]].
+- Server: [[Axum]] or [[Actix_Web]] on [[Tokio]].
 - Browser: compiled to [[WebAssembly]] via
   [[wasm-bindgen]], or a whole UI in [[Leptos]].
 - Tools you already run: [[uv]], [[Polars]] and
@@ -60,10 +60,10 @@ critical path. **Don't** rewrite a CRUD app that
 
 ## Related
 
-[[Axum]] · [[Actix Web]] · [[Tokio]] ·
+[[Axum]] · [[Actix_Web]] · [[Tokio]] ·
 [[WebAssembly]] · [[wasm-bindgen]] · [[Leptos]] ·
-[[Polars]] · [[Containers in Production]] ·
-[[One-Box Deployment]] · [[FastAPI]]
+[[Polars]] · [[Containers_in_Production]] ·
+[[One-Box_Deployment]] · [[FastAPI]]
 
 ## Sources
 

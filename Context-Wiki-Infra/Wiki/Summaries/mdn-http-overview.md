@@ -48,4 +48,4 @@ Source: <https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Overview>
 
 ## Related pages
 
-[[Authentication]] · [[HTTP]] · [[Load Balancing]]
+[[Authentication]] · [[HTTP]] · [[Load_Balancing]]

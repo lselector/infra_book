@@ -11,9 +11,9 @@ timestamp: "2026-07-27T00:00:00Z"
 
 Distributed version control. Every deployment method in
 this wiki above rung 1 keys off it: a push builds a
-[[Cloudflare Pages]] site, a tag triggers
-[[GitHub Actions]], a `git pull` on the server is the
-first honest form of [[Git-Driven Deployment]].
+[[Cloudflare_Pages]] site, a tag triggers
+[[GitHub_Actions]], a `git pull` on the server is the
+first honest form of [[Git-Driven_Deployment]].
 
 ## Configure once, on a new machine
 
@@ -53,14 +53,14 @@ rewritten history.
 Once pushed, a secret is compromised even after
 deletion — rotate it, do not just remove it. Enable
 secret scanning on [[GitHub]] and read
-[[Secrets Management]].
+[[Secrets_Management]].
 
 ## Related
 
-[[Development Setup]] · [[GitHub]] ·
-[[Git-Driven Deployment]] · [[GitHub Actions]] ·
-[[Secrets Management]] · [[Continuous Integration and Delivery]] ·
-[[Deployment Environments]]
+[[Development_Setup]] · [[GitHub]] ·
+[[Git-Driven_Deployment]] · [[GitHub_Actions]] ·
+[[Secrets_Management]] · [[Continuous_Integration_and_Delivery]] ·
+[[Deployment_Environments]]
 
 ## Sources
 

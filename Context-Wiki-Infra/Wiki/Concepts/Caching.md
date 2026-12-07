@@ -14,19 +14,19 @@ does not repeat it.
 
 ## The layers available, cheapest first
 
-1. **HTTP caching** at the [[Content Delivery Network]] —
-   free, no code, see [[Cache Busting]].
+1. **HTTP caching** at the [[Content_Delivery_Network]] —
+   free, no code, see [[Cache_Busting]].
 2. **In-process memory** — a dictionary with a TTL.
    Perfect for one box, wrong the moment there are two.
 3. **[[Redis]]** — shared across processes, and also
    useful for sessions, rate limits and
-   [[Message Queues]].
+   [[Message_Queues]].
 4. **Materialised results in the database** — a table you
    refresh on a schedule.
 5. **Prompt caching at the model provider** — a stable
    request prefix re-read at a fraction of the input
    price, and one of the largest savings available on an
-   AI feature ([[LLM API Integration]]).
+   AI feature ([[LLM_API_Integration]]).
 
 ## Why it matters here
 
@@ -43,11 +43,11 @@ second place that writes forgets.
 
 ## Related
 
-[[Content Delivery Network]] · [[Cache Busting]] ·
-[[Redis]] · [[Read Replicas]] · [[Service Worker]] ·
-[[Cache Stampede]] · [[Docker Build Cache]] ·
-[[Failure Modes]] ·
-[[LLM API Integration]] · [[Usage Quotas and Metering]]
+[[Content_Delivery_Network]] · [[Cache_Busting]] ·
+[[Redis]] · [[Read_Replicas]] · [[Service_Worker]] ·
+[[Cache_Stampede]] · [[Docker_Build_Cache]] ·
+[[Failure_Modes]] ·
+[[LLM_API_Integration]] · [[Usage_Quotas_and_Metering]]
 
 ## Sources
 

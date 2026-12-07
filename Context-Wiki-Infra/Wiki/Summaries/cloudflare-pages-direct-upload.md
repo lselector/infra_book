@@ -42,4 +42,4 @@ Source: <https://developers.cloudflare.com/pages/get-started/direct-upload/index
 
 ## Related pages
 
-[[Authorization]] · [[Cloudflare]] · [[Cloudflare Pages]] · [[GitHub Actions]] · [[Wrangler]]
+[[Authorization]] · [[Cloudflare]] · [[Cloudflare_Pages]] · [[GitHub_Actions]] · [[Wrangler]]

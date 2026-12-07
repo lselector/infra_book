@@ -23,7 +23,7 @@ larger than most projects will ever have.
 | [[Polars]] | The same job, multi-threaded and lazy, on data that made pandas swap |
 | [[DuckDB]] | You would rather write SQL over files, with joins and aggregates that spill to disk |
 
-All three read and write the same [[Apache Arrow]]
+All three read and write the same [[Apache_Arrow]]
 memory layout, so moving between them is cheap and does
 not mean rewriting the pipeline.
 
@@ -35,10 +35,10 @@ predicate pushdown mean you rarely load all of it.
 
 So: **one machine handles tens of gigabytes
 comfortably, and hundreds with care.** Reach for
-[[Distributed Data Processing]] when a single machine
+[[Distributed_Data_Processing]] when a single machine
 genuinely cannot finish the job — not when the dataset
 sounds big. A [[Polars]] query on one box regularly
-beats a small [[Apache Spark]] cluster on the same data,
+beats a small [[Apache_Spark]] cluster on the same data,
 because there is no shuffle and no cluster to start.
 
 ## Habits worth having
@@ -52,14 +52,14 @@ because there is no shuffle and no cluster to start.
   [[uv]] lock them — data pipelines break silently on
   minor upgrades.
 - **Keep transformations in a script, not a notebook.**
-  Notebooks are for looking; [[Static Build Pipeline]]
+  Notebooks are for looking; [[Static_Build_Pipeline]]
   is the model for anything that must run twice.
 
 ## Related
 
 [[pandas]] · [[Polars]] · [[DuckDB]] ·
-[[Apache Arrow]] · [[Distributed Data Processing]] ·
-[[Apache Spark]] · [[Object Storage]] · [[uv]] ·
+[[Apache_Arrow]] · [[Distributed_Data_Processing]] ·
+[[Apache_Spark]] · [[Object_Storage]] · [[uv]] ·
 [[Anti-Patterns]]
 
 ## Sources

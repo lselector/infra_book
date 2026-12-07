@@ -36,4 +36,4 @@ Source: <https://developers.cloudflare.com/pages/framework-guides/deploy-anythin
 
 ## Related pages
 
-[[Cloudflare]] · [[Cloudflare Pages]]
+[[Cloudflare]] · [[Cloudflare_Pages]]

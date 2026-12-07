@@ -27,4 +27,4 @@ Source: <https://raw.githubusercontent.com/getsops/sops/main/README.rst>
 
 ## Related pages
 
-[[AWS KMS]] · [[Azure Key Vault]] · [[HTTP]] · [[SOPS]]
+[[AWS_KMS]] · [[Azure_Key_Vault]] · [[HTTP]] · [[SOPS]]

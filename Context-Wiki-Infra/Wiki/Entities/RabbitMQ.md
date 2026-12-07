@@ -25,7 +25,7 @@ When work must not be lost, when several different
 consumers need the same events, or when you need routing
 logic. Below that, a table in [[PostgreSQL]] or a
 [[Redis]] list is less to operate and entirely adequate —
-see [[Message Queues]].
+see [[Message_Queues]].
 
 ## Watch out for
 
@@ -33,14 +33,14 @@ see [[Message Queues]].
 - Consumers must be idempotent: at-least-once delivery
   means duplicates will happen.
 - Unacknowledged messages accumulate; monitor queue
-  depth via [[Monitoring and Alerting]].
+  depth via [[Monitoring_and_Alerting]].
 
 ## Related
 
-[[Message Queues]] · [[Redis]] ·
-[[Transactional Email]] · [[Monitoring and Alerting]] ·
-[[Queue Backlog]] · [[Poison Message]] ·
-[[Duplicate Processing]] · [[Idempotency]]
+[[Message_Queues]] · [[Redis]] ·
+[[Transactional_Email]] · [[Monitoring_and_Alerting]] ·
+[[Queue_Backlog]] · [[Poison_Message]] ·
+[[Duplicate_Processing]] · [[Idempotency]]
 
 ## Sources
 

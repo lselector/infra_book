@@ -34,4 +34,4 @@ Source: <https://docs.aws.amazon.com/ebs/latest/userguide/ebs-encryption.html>
 
 ## Related pages
 
-[[AWS KMS]] · [[Amazon EC2]]
+[[AWS_KMS]] · [[Amazon_EC2]]

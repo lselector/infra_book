@@ -33,4 +33,4 @@ Source: <https://www.zaproxy.org/docs/desktop/start/>
 
 ## Related pages
 
-[[Authentication]] · [[HTTP]] · [[OWASP]] · [[OWASP ZAP]] · [[Security Testing]]
+[[Authentication]] · [[HTTP]] · [[OWASP]] · [[OWASP_ZAP]] · [[Security_Testing]]

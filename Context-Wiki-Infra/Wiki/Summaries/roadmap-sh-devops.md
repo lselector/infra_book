@@ -36,4 +36,4 @@ Source: <https://roadmap.sh/devops>
 
 ## Related pages
 
-[[Docker]] · [[Infrastructure as Code]] · [[Kubernetes]] · [[Monitoring and Alerting]] · [[Terraform]]
+[[Docker]] · [[Infrastructure_as_Code]] · [[Kubernetes]] · [[Monitoring_and_Alerting]] · [[Terraform]]

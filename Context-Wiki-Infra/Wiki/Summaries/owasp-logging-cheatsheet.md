@@ -48,4 +48,4 @@ Source: <https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html
 
 ## Related pages
 
-[[Authentication]] · [[Authorization]] · [[HTTP]] · [[Incident Response]] · [[OWASP]]
+[[Authentication]] · [[Authorization]] · [[HTTP]] · [[Incident_Response]] · [[OWASP]]

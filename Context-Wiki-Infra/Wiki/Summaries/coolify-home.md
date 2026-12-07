@@ -31,4 +31,4 @@ Source: <https://coolify.io/>
 
 ## Related pages
 
-[[Coolify]] · [[DigitalOcean]] · [[Docker]] · [[GitHub Actions]] · [[GitLab CI]] · [[Let's Encrypt]] · [[Railway]]
+[[Coolify]] · [[DigitalOcean]] · [[Docker]] · [[GitHub_Actions]] · [[GitLab_CI]] · [[Let_s_Encrypt]] · [[Railway]]

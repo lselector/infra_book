@@ -39,4 +39,4 @@ Source: <https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview.
 
 ## Related pages
 
-[[Claude API]] · [[Model Context Protocol]]
+[[Claude_API]] · [[Model_Context_Protocol]]

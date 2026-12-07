@@ -33,4 +33,4 @@ Source: <https://www.sqlite.org/whentouse.html>
 
 ## Related pages
 
-[[Database Sharding]] · [[HTTP]] · [[PostgreSQL]] · [[SQLite]]
+[[Database_Sharding]] · [[HTTP]] · [[PostgreSQL]] · [[SQLite]]

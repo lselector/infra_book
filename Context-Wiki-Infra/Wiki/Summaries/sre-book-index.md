@@ -32,4 +32,4 @@ Source: <https://sre.google/sre-book/table-of-contents/>
 
 ## Related pages
 
-[[Load Balancing]] · [[Service Level Objectives]]
+[[Load_Balancing]] · [[Service_Level_Objectives]]

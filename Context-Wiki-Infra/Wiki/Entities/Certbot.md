@@ -10,7 +10,7 @@ timestamp: "2026-07-27T00:00:00Z"
 # Certbot
 
 A command-line ACME client that obtains certificates from
-[[Let's Encrypt]] and can configure [[Nginx]] or Apache to
+[[Let_s_Encrypt]] and can configure [[Nginx]] or Apache to
 use them.
 
 ## Typical use
@@ -48,8 +48,8 @@ that is the simpler path.
 
 ## Related
 
-[[Let's Encrypt]] · [[ACME Protocol]] · [[Nginx]] ·
-[[Automatic HTTPS]]
+[[Let_s_Encrypt]] · [[ACME_Protocol]] · [[Nginx]] ·
+[[Automatic_HTTPS]]
 
 ## Sources
 

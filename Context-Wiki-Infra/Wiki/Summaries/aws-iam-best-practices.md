@@ -43,4 +43,4 @@ Source: <https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html>
 
 ## Related pages
 
-[[AWS CloudTrail]] · [[AWS IAM]] · [[Amazon EC2]] · [[Amazon S3]] · [[Authentication]] · [[JSON Web Token]] · [[Kubernetes]] · [[Least Privilege]] · [[Multi-Factor Authentication]]
+[[AWS_CloudTrail]] · [[AWS_IAM]] · [[Amazon_EC2]] · [[Amazon_S3]] · [[Authentication]] · [[JSON_Web_Token]] · [[Kubernetes]] · [[Least_Privilege]] · [[Multi-Factor_Authentication]]

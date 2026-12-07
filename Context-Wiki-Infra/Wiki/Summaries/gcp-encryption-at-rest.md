@@ -48,4 +48,4 @@ Source: <https://cloud.google.com/docs/security/encryption/default-encryption>
 
 ## Related pages
 
-[[Authentication]] · [[Authorization]] · [[Encryption at Rest]] · [[Envelope Encryption]] · [[Key Rotation]]
+[[Authentication]] · [[Authorization]] · [[Encryption_at_Rest]] · [[Envelope_Encryption]] · [[Key_Rotation]]

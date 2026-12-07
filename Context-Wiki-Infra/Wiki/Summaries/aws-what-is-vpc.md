@@ -35,4 +35,4 @@ Source: <https://docs.aws.amazon.com/vpc/latest/userguide/what-is-amazon-vpc.htm
 
 ## Related pages
 
-[[Amazon EC2]] · [[Amazon RDS]] · [[Amazon VPC]] · [[HTTP]] · [[Load Balancing]]
+[[Amazon_EC2]] · [[Amazon_RDS]] · [[Amazon_VPC]] · [[HTTP]] · [[Load_Balancing]]

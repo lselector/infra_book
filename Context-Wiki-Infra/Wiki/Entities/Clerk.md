@@ -18,7 +18,7 @@ and organisation management as components.
 You want a polished account experience without designing
 and building one. Organisation and team-membership support
 is included, which is otherwise a meaningful chunk of work
-for a B2B [[Multi-Tenant SaaS]].
+for a B2B [[Multi-Tenant_SaaS]].
 
 ## The trade
 
@@ -28,8 +28,8 @@ less appealing on a plain server-rendered stack.
 
 ## Related
 
-[[Authentication]] · [[Firebase Authentication]] ·
-[[Auth0]] · [[Multi-Tenant SaaS]]
+[[Authentication]] · [[Firebase_Authentication]] ·
+[[Auth0]] · [[Multi-Tenant_SaaS]]
 
 ## Sources
 

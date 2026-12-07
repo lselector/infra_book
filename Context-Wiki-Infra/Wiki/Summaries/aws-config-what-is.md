@@ -39,4 +39,4 @@ Source: <https://docs.aws.amazon.com/config/latest/developerguide/WhatIsConfig.h
 
 ## Related pages
 
-[[AWS Config]] · [[Amazon EC2]] · [[Amazon S3]] · [[Amazon VPC]]
+[[AWS_Config]] · [[Amazon_EC2]] · [[Amazon_S3]] · [[Amazon_VPC]]

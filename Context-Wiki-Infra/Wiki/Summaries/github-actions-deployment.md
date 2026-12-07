@@ -36,4 +36,4 @@ Source: <https://docs.github.com/en/actions/concepts/overview/continuous-deploym
 
 ## Related pages
 
-[[GitHub Actions]] · [[Node.js]]
+[[GitHub_Actions]] · [[Node.js]]

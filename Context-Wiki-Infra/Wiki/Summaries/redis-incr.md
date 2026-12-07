@@ -39,4 +39,4 @@ Source: <https://redis.io/docs/latest/commands/incr/>
 
 ## Related pages
 
-[[Kubernetes]] · [[Node.js]] · [[Rate Limiting]] · [[Redis]] · [[Rust]]
+[[Kubernetes]] · [[Node.js]] · [[Rate_Limiting]] · [[Redis]] · [[Rust]]

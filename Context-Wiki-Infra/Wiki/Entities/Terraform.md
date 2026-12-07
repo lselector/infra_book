@@ -26,7 +26,7 @@ reviewable in a pull request.
 
 ## Where it pays off here
 
-- A second environment — see [[Deployment Environments]].
+- A second environment — see [[Deployment_Environments]].
 - DNS records, which are tedious and error-prone by hand.
 - Rebuilding after a disaster.
 
@@ -34,7 +34,7 @@ reviewable in a pull request.
 
 One VPS and five records. Clicking is faster, and the
 state file is a new thing to look after. See
-[[Infrastructure as Code]].
+[[Infrastructure_as_Code]].
 
 ## Watch out for
 
@@ -43,13 +43,13 @@ state file is a new thing to look after. See
   in Git.
 - Provider version pinning, or an upgrade will surprise
   you mid-apply.
-- Manual console changes cause drift; [[AWS Config]] will
+- Manual console changes cause drift; [[AWS_Config]] will
   tell you about them.
 
 ## Related
 
-[[Infrastructure as Code]] · [[Pulumi]] ·
-[[Deployment Environments]] · [[Secrets Management]]
+[[Infrastructure_as_Code]] · [[Pulumi]] ·
+[[Deployment_Environments]] · [[Secrets_Management]]
 
 ## Sources
 

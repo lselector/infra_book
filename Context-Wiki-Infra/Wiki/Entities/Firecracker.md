@@ -21,14 +21,14 @@ host**.
 
 ## Why it exists
 
-[[AWS Lambda]] needs to run many customers' code on
+[[AWS_Lambda]] needs to run many customers' code on
 shared hardware. Containers alone share a kernel, which
 is a weaker boundary than a multi-tenant platform wants;
 full VMs are too slow and too heavy to start per
 invocation. Firecracker is the answer: hardware
 virtualisation with the startup cost of a container.
 
-It now runs [[AWS Lambda]] and [[AWS Fargate]], and
+It now runs [[AWS_Lambda]] and [[AWS_Fargate]], and
 outside AWS it powers [[Fly.io]] machines and a number
 of CI and code-sandbox providers.
 
@@ -53,8 +53,8 @@ environment. Then the kernel boundary is worth operating.
 
 For running *your own* application, this is the wrong
 layer. You want a platform built on it —
-[[AWS Lambda]], [[Fly.io]], [[Google Cloud Run]] — or
-plain [[Docker Compose]] on a VPS. Firecracker gives you
+[[AWS_Lambda]], [[Fly.io]], [[Google_Cloud_Run]] — or
+plain [[Docker_Compose]] on a VPS. Firecracker gives you
 a bare VM: you supply the kernel, the root filesystem,
 the networking and the orchestration.
 
@@ -72,11 +72,11 @@ the networking and the orchestration.
 
 ## Related
 
-[[Micro-VMs]] · [[Cold Starts]] ·
-[[Serverless Architecture]] · [[AWS Lambda]] ·
-[[AWS Fargate]] · [[Fly.io]] · [[Rust]] ·
-[[Docker]] · [[Containers in Production]] ·
-[[Container Orchestration]]
+[[Micro-VMs]] · [[Cold_Starts]] ·
+[[Serverless_Architecture]] · [[AWS_Lambda]] ·
+[[AWS_Fargate]] · [[Fly.io]] · [[Rust]] ·
+[[Docker]] · [[Containers_in_Production]] ·
+[[Container_Orchestration]]
 
 ## Sources
 

@@ -10,7 +10,7 @@ timestamp: "2026-07-27T00:00:00Z"
 # Drata
 
 Continuous control monitoring and evidence collection for
-[[SOC 2]], ISO 27001 and other frameworks, in the same
+[[SOC_2]], ISO 27001 and other frameworks, in the same
 category as [[Vanta]].
 
 ## How to choose between them
@@ -34,8 +34,8 @@ report a requirement and the observation window starts.
 
 ## Related
 
-[[SOC 2]] · [[Vanta]] · [[Trust Services Criteria]] ·
-[[Access Review]]
+[[SOC_2]] · [[Vanta]] · [[Trust_Services_Criteria]] ·
+[[Access_Review]]
 
 ## Sources
 

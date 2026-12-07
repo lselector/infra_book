@@ -48,4 +48,4 @@ Source: <https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forge
 
 ## Related pages
 
-[[Authentication]] · [[Authorization]] · [[CORS]] · [[Django]] · [[HTTP]] · [[Multi-Tenant SaaS]] · [[OWASP]]
+[[Authentication]] · [[Authorization]] · [[CORS]] · [[Django]] · [[HTTP]] · [[Multi-Tenant_SaaS]] · [[OWASP]]

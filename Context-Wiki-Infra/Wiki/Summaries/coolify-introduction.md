@@ -38,4 +38,4 @@ Source: <https://coolify.io/docs/get-started/introduction>
 
 ## Related pages
 
-[[Coolify]] · [[Docker]] · [[GitHub Actions]] · [[GitLab CI]] · [[Kubernetes]] · [[Let's Encrypt]] · [[Railway]] · [[Self-Hosted PaaS]]
+[[Coolify]] · [[Docker]] · [[GitHub_Actions]] · [[GitLab_CI]] · [[Kubernetes]] · [[Let_s_Encrypt]] · [[Railway]] · [[Self-Hosted_PaaS]]

@@ -38,4 +38,4 @@ Source: <https://developers.cloudflare.com/waf/rate-limiting-rules/>
 
 ## Related pages
 
-[[Cloudflare]] · [[Rate Limiting]] · [[Terraform]]
+[[Cloudflare]] · [[Rate_Limiting]] · [[Terraform]]

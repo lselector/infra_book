@@ -38,4 +38,4 @@ Source: <https://www.zaproxy.org/getting-started/>
 
 ## Related pages
 
-[[Authentication]] · [[Docker]] · [[GitHub Actions]] · [[OWASP]] · [[OWASP ZAP]] · [[Penetration Testing]] · [[Render]] · [[Security Testing]]
+[[Authentication]] · [[Docker]] · [[GitHub_Actions]] · [[OWASP]] · [[OWASP_ZAP]] · [[Penetration_Testing]] · [[Render]] · [[Security_Testing]]

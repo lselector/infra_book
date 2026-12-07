@@ -43,4 +43,4 @@ Source: <https://learn.microsoft.com/en-us/azure/architecture/web-apps/app-servi
 
 ## Related pages
 
-[[Authentication]] · [[Authorization]] · [[Azure Key Vault]] · [[HTTP]]
+[[Authentication]] · [[Authorization]] · [[Azure_Key_Vault]] · [[HTTP]]

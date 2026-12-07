@@ -18,15 +18,15 @@ may then do.
 The surface is much larger than "hash the password":
 reset flows, email verification, rate limiting,
 credential-stuffing defence, session invalidation,
-[[Multi-Factor Authentication]], social login, account
+[[Multi-Factor_Authentication]], social login, account
 recovery. Each is a well-documented way to get breached.
 
 ## The options here
 
 | Option | Fits |
 |---|---|
-| [[Firebase Authentication]] | free tier, email + Google sign-in, minimal setup |
-| [[Supabase Auth]] | if you already use Supabase Postgres |
+| [[Firebase_Authentication]] | free tier, email + Google sign-in, minimal setup |
+| [[Supabase_Auth]] | if you already use Supabase Postgres |
 | [[Auth0]] | enterprise SSO, SAML, complex rules |
 | [[Clerk]] | polished pre-built UI components |
 
@@ -42,11 +42,11 @@ Step 3 is what keeps you portable.
 
 ## Related
 
-[[Authorization]] · [[JSON Web Token]] ·
-[[OAuth 2.0 and OpenID Connect]] ·
-[[Multi-Factor Authentication]] ·
-[[Firebase Authentication]] ·
-[[Bot Protection]]
+[[Authorization]] · [[JSON_Web_Token]] ·
+[[OAuth_2.0_and_OpenID_Connect]] ·
+[[Multi-Factor_Authentication]] ·
+[[Firebase_Authentication]] ·
+[[Bot_Protection]]
 
 ## Sources
 

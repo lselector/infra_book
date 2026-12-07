@@ -48,4 +48,4 @@ Source: <https://cheatsheetseries.owasp.org/cheatsheets/Input_Validation_Cheat_S
 
 ## Related pages
 
-[[Authentication]] · [[Django]] · [[HTTP]] · [[OWASP]] · [[OWASP Top 10]]
+[[Authentication]] · [[Django]] · [[HTTP]] · [[OWASP]] · [[OWASP_Top_10]]

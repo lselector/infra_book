@@ -48,4 +48,4 @@ Source: <https://owasp.org/www-project-top-ten/>
 
 ## Related pages
 
-[[OWASP]] · [[OWASP Top 10]]
+[[OWASP]] · [[OWASP_Top_10]]

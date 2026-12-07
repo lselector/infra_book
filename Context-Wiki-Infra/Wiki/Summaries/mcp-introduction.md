@@ -34,4 +34,4 @@ Source: <https://modelcontextprotocol.io/docs/getting-started/intro>
 
 ## Related pages
 
-[[Claude Code]] · [[Model Context Protocol]] · [[Visual Studio Code]]
+[[Claude_Code]] · [[Model_Context_Protocol]] · [[Visual_Studio_Code]]

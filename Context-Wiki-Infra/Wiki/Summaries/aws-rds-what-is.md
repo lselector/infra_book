@@ -48,4 +48,4 @@ Source: <https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Welcome.html>
 
 ## Related pages
 
-[[Amazon EC2]] · [[Amazon RDS]] · [[Amazon VPC]] · [[Authentication]] · [[Database Backups]] · [[HTTP]] · [[Load Balancing]] · [[MariaDB]] · [[PostgreSQL]] · [[Read Replicas]] · [[Relational Databases]] · [[Shared Responsibility Model]]
+[[Amazon_EC2]] · [[Amazon_RDS]] · [[Amazon_VPC]] · [[Authentication]] · [[Database_Backups]] · [[HTTP]] · [[Load_Balancing]] · [[MariaDB]] · [[PostgreSQL]] · [[Read_Replicas]] · [[Relational_Databases]] · [[Shared_Responsibility_Model]]

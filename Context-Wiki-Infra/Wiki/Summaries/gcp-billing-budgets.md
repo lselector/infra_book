@@ -48,4 +48,4 @@ Source: <https://cloud.google.com/billing/docs/how-to/budgets>
 
 ## Related pages
 
-[[Cost Control]]
+[[Cost_Control]]

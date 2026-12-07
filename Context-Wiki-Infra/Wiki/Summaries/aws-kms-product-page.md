@@ -35,4 +35,4 @@ Source: <https://aws.amazon.com/kms/>
 
 ## Related pages
 
-[[AWS KMS]] · [[Authentication]]
+[[AWS_KMS]] · [[Authentication]]

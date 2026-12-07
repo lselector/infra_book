@@ -34,4 +34,4 @@ Source: <https://docs.aws.amazon.com/ses/latest/dg/send-email-smtp.html>
 
 ## Related pages
 
-[[Amazon SES]]
+[[Amazon_SES]]

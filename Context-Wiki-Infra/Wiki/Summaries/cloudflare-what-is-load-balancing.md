@@ -39,4 +39,4 @@ Source: <https://www.cloudflare.com/learning/performance/what-is-load-balancing/
 
 ## Related pages
 
-[[Cloudflare]] · [[Load Balancing]]
+[[Cloudflare]] · [[Load_Balancing]]

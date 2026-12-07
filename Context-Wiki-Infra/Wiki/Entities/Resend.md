@@ -33,12 +33,12 @@ at high volume.
 Whichever service you use, you must publish SPF, DKIM and
 DMARC for your domain, and handle bounces. The service
 sends the mail; **you** own the domain's reputation. See
-[[Email Authentication]] and [[Email Deliverability]].
+[[Email_Authentication]] and [[Email_Deliverability]].
 
 ## Related
 
-[[Transactional Email]] · [[Amazon SES]] · [[Postmark]] ·
-[[Email Authentication]]
+[[Transactional_Email]] · [[Amazon_SES]] · [[Postmark]] ·
+[[Email_Authentication]]
 
 ## Sources
 

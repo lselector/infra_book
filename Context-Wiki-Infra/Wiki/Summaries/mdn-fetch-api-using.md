@@ -48,4 +48,4 @@ Source: <https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch>
 
 ## Related pages
 
-[[Authorization]] · [[CORS]] · [[HTTP]] · [[Service Worker]]
+[[Authorization]] · [[CORS]] · [[HTTP]] · [[Service_Worker]]

@@ -37,4 +37,4 @@ Source: <https://developers.cloudflare.com/ai-gateway/>
 
 ## Related pages
 
-[[Cloudflare]] · [[Cloudflare AI Gateway]] · [[Cloudflare Workers]] · [[Rate Limiting]]
+[[Cloudflare]] · [[Cloudflare_AI_Gateway]] · [[Cloudflare_Workers]] · [[Rate_Limiting]]

@@ -32,13 +32,13 @@ first server.
 Managed database pricing starts well above the Droplet
 price. Moving [[PostgreSQL]] off the box is a real cost
 step — make it deliberately, on the signals in
-[[Relational Databases]].
+[[Relational_Databases]].
 
 ## Related
 
-[[One-Box Deployment]] · [[Hetzner Cloud]] ·
-[[Ubuntu Server]] · [[Linux Server Hardening]] ·
-[[VPS Instead of Hyperscaler]] · [[Kamal]] · [[Coolify]]
+[[One-Box_Deployment]] · [[Hetzner_Cloud]] ·
+[[Ubuntu_Server]] · [[Linux_Server_Hardening]] ·
+[[VPS_Instead_of_Hyperscaler]] · [[Kamal]] · [[Coolify]]
 
 ## Sources
 

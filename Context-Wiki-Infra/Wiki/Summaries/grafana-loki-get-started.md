@@ -32,4 +32,4 @@ Source: <https://grafana.com/docs/loki/latest/get-started/>
 
 ## Related pages
 
-[[Authentication]] · [[Grafana Loki]] · [[HTTP]] · [[Kubernetes]] · [[Object Storage]] · [[Prometheus]]
+[[Authentication]] · [[Grafana_Loki]] · [[HTTP]] · [[Kubernetes]] · [[Object_Storage]] · [[Prometheus]]

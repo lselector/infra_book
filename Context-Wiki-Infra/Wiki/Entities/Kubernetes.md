@@ -27,10 +27,10 @@ configmaps, secrets, persistent volume claims, RBAC —
 every one is something to learn, debug and get wrong,
 before you have shipped a feature.
 
-A [[Monolithic Web App]] on [[One-Box Deployment]] behind
-a [[Content Delivery Network]] serves an enormous amount
-of traffic. When it stops being enough, [[Managed PaaS]]
-or [[AWS Fargate]] cover most of the remaining ground.
+A [[Monolithic_Web_App]] on [[One-Box_Deployment]] behind
+a [[Content_Delivery_Network]] serves an enormous amount
+of traffic. When it stops being enough, [[Managed_PaaS]]
+or [[AWS_Fargate]] cover most of the remaining ground.
 
 ## The honest signals that you need it
 
@@ -44,10 +44,10 @@ or [[AWS Fargate]] cover most of the remaining ground.
 
 ## Related
 
-[[Containers in Production]] · [[Docker]] ·
-[[AWS Fargate]] · [[Anti-Patterns]] · [[Managed PaaS]] ·
-[[Container Images]] · [[Deployment Strategies]] ·
-[[Split Brain]] · [[Google Cloud Run]]
+[[Containers_in_Production]] · [[Docker]] ·
+[[AWS_Fargate]] · [[Anti-Patterns]] · [[Managed_PaaS]] ·
+[[Container_Images]] · [[Deployment_Strategies]] ·
+[[Split_Brain]] · [[Google_Cloud_Run]]
 
 ## Sources
 

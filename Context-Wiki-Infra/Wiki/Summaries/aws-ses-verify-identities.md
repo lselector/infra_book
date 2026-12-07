@@ -43,4 +43,4 @@ Source: <https://docs.aws.amazon.com/ses/latest/dg/creating-identities.html>
 
 ## Related pages
 
-[[Amazon SES]] · [[Authentication]] · [[Cloudflare]] · [[Email Authentication]] · [[HTTP]] · [[Resend]]
+[[Amazon_SES]] · [[Authentication]] · [[Cloudflare]] · [[Email_Authentication]] · [[HTTP]] · [[Resend]]

@@ -45,4 +45,4 @@ Source: <https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS
 
 ## Related pages
 
-[[Render]] · [[Responsive Design]]
+[[Render]] · [[Responsive_Design]]

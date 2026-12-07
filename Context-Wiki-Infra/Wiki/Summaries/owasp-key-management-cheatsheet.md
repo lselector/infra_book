@@ -48,4 +48,4 @@ Source: <https://cheatsheetseries.owasp.org/cheatsheets/Key_Management_Cheat_She
 
 ## Related pages
 
-[[Authentication]] · [[Authorization]] · [[Hardware Security Module]] · [[OWASP]] · [[Secrets Management]]
+[[Authentication]] · [[Authorization]] · [[Hardware_Security_Module]] · [[OWASP]] · [[Secrets_Management]]

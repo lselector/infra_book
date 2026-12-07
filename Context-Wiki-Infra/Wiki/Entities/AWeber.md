@@ -14,8 +14,8 @@ broadcast sending and automated campaigns.
 
 ## Where it sits in this book
 
-It is the [[Autoresponder Sequence]] at rung 4 of
-[[The Ladder]]. The site stays static; AWeber hosts the
+It is the [[Autoresponder_Sequence]] at rung 4 of
+[[The_Ladder]]. The site stays static; AWeber hosts the
 form endpoint, the confirmation email, the list and the
 drip.
 
@@ -23,7 +23,7 @@ drip.
 
 - A hosted form, or a plain HTML form posting to their
   endpoint.
-- **Confirmed (double) opt-in** — see [[Double Opt-In]].
+- **Confirmed (double) opt-in** — see [[Double_Opt-In]].
 - **Campaigns**: a welcome sequence triggered on
   subscription, then the regular broadcast list.
 - Unsubscribe handling and compliance footers, which are
@@ -39,14 +39,14 @@ architecture in this book does not change.
 ## The important boundary
 
 This is **marketing** email. Password resets and receipts
-are [[Transactional Email]] and belong in
-[[Amazon SES]] — separate system, separate reputation.
+are [[Transactional_Email]] and belong in
+[[Amazon_SES]] — separate system, separate reputation.
 
 ## Related
 
-[[Autoresponder Sequence]] · [[Double Opt-In]] ·
-[[Landing Page Email Capture]] · [[Mailchimp]] ·
-[[Transactional Email]]
+[[Autoresponder_Sequence]] · [[Double_Opt-In]] ·
+[[Landing_Page_Email_Capture]] · [[Mailchimp]] ·
+[[Transactional_Email]]
 
 ## Sources
 

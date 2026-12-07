@@ -44,4 +44,4 @@ Source: <https://firebase.google.com/docs/auth/web/start>
 
 ## Related pages
 
-[[Authentication]] · [[Firebase Authentication]]
+[[Authentication]] · [[Firebase_Authentication]]

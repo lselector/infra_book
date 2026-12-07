@@ -31,4 +31,4 @@ Source: <https://developer.hashicorp.com/terraform/tutorials/aws-get-started/inf
 
 ## Related pages
 
-[[Docker]] · [[Infrastructure as Code]] · [[Kubernetes]] · [[Terraform]]
+[[Docker]] · [[Infrastructure_as_Code]] · [[Kubernetes]] · [[Terraform]]

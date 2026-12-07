@@ -48,4 +48,4 @@ Source: <https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat
 
 ## Related pages
 
-[[AWS Secrets Manager]] · [[Azure Key Vault]] · [[Encryption at Rest]] · [[Encryption in Transit]] · [[Envelope Encryption]] · [[Google Secret Manager]] · [[HashiCorp Vault]] · [[Incident Response]] · [[Least Privilege]] · [[Multi-Factor Authentication]] · [[OAuth 2.0 and OpenID Connect]] · [[Secrets Management]]
+[[AWS_Secrets_Manager]] · [[Azure_Key_Vault]] · [[Encryption_at_Rest]] · [[Encryption_in_Transit]] · [[Envelope_Encryption]] · [[Google_Secret_Manager]] · [[HashiCorp_Vault]] · [[Incident_Response]] · [[Least_Privilege]] · [[Multi-Factor_Authentication]] · [[OAuth_2.0_and_OpenID_Connect]] · [[Secrets_Management]]

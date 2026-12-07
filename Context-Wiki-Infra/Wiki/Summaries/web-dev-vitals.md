@@ -37,4 +37,4 @@ Source: <https://web.dev/articles/vitals>
 
 ## Related pages
 
-[[Core Web Vitals]]
+[[Core_Web_Vitals]]

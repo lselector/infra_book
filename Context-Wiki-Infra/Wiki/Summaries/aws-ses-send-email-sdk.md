@@ -33,4 +33,4 @@ Source: <https://docs.aws.amazon.com/ses/latest/dg/send-an-email-using-sdk-progr
 
 ## Related pages
 
-[[Amazon SES]] · [[HTTP]]
+[[Amazon_SES]] · [[HTTP]]

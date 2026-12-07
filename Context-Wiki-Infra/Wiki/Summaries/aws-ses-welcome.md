@@ -34,4 +34,4 @@ Source: <https://docs.aws.amazon.com/ses/latest/dg/Welcome.html>
 
 ## Related pages
 
-[[AWS CloudTrail]] · [[AWS KMS]] · [[AWS Lambda]] · [[Amazon EC2]] · [[Amazon S3]] · [[Amazon SES]]
+[[AWS_CloudTrail]] · [[AWS_KMS]] · [[AWS_Lambda]] · [[Amazon_EC2]] · [[Amazon_S3]] · [[Amazon_SES]]

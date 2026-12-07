@@ -40,4 +40,4 @@ Source: <https://docs.github.com/en/actions/get-started/understanding-github-act
 
 ## Related pages
 
-[[Authentication]] · [[GitHub Actions]]
+[[Authentication]] · [[GitHub_Actions]]

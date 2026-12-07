@@ -37,4 +37,4 @@ Source: <https://firebase.google.com/docs/rules/get-started>
 
 ## Related pages
 
-[[Authentication]] · [[Firebase Authentication]]
+[[Authentication]] · [[Firebase_Authentication]]

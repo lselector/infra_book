@@ -36,4 +36,4 @@ Source: <https://prometheus.io/docs/introduction/overview/>
 
 ## Related pages
 
-[[HTTP]] · [[Kubernetes]] · [[Monitoring and Alerting]] · [[Prometheus]]
+[[HTTP]] · [[Kubernetes]] · [[Monitoring_and_Alerting]] · [[Prometheus]]

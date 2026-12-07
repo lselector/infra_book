@@ -31,4 +31,4 @@ Source: <https://developer.hashicorp.com/vault/docs/what-is-vault>
 
 ## Related pages
 
-[[Authentication]] · [[Authorization]] · [[HTTP]] · [[HashiCorp Vault]] · [[Secrets Management]]
+[[Authentication]] · [[Authorization]] · [[HTTP]] · [[HashiCorp_Vault]] · [[Secrets_Management]]

@@ -45,4 +45,4 @@ Source: <https://documentation.ubuntu.com/server/how-to/security/firewalls/>
 
 ## Related pages
 
-[[HTTP]] · [[PostgreSQL]] · [[Ubuntu Server]]
+[[HTTP]] · [[PostgreSQL]] · [[Ubuntu_Server]]

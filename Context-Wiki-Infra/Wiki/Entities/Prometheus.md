@@ -22,9 +22,9 @@ dashboards and Alertmanager for routing.
 
 ## Be honest about the timing
 
-For rung 5-8 of [[The Ladder]], an external uptime check
+For rung 5-8 of [[The_Ladder]], an external uptime check
 and log alerts cover most of the value at a fraction of
-the effort — see [[Monitoring and Alerting]]. Prometheus
+the effort — see [[Monitoring_and_Alerting]]. Prometheus
 is another stateful service to run, and running your
 monitoring on the machine it monitors is a well-known
 mistake.
@@ -39,8 +39,8 @@ mistake.
 
 ## Related
 
-[[Monitoring and Alerting]] · [[Grafana Loki]] ·
-[[Service Level Objectives]] · [[Uptime Kuma]]
+[[Monitoring_and_Alerting]] · [[Grafana_Loki]] ·
+[[Service_Level_Objectives]] · [[Uptime_Kuma]]
 
 ## Sources
 

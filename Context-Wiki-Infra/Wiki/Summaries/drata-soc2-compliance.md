@@ -34,4 +34,4 @@ Source: <https://drata.com/grc-central/soc-2>
 
 ## Related pages
 
-[[Drata]] · [[SOC 2]] · [[Trust Services Criteria]]
+[[Drata]] · [[SOC_2]] · [[Trust_Services_Criteria]]

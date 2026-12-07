@@ -16,7 +16,7 @@ findings with a hardening index.
 
 ## Why it earns a place
 
-[[Linux Server Hardening]] is a checklist you believe you
+[[Linux_Server_Hardening]] is a checklist you believe you
 followed. Lynis checks the machine rather than your
 memory, and it routinely finds the item you skipped: a
 permissive SSH option, a service listening you forgot, a
@@ -33,12 +33,12 @@ suggestions are irrelevant to a single-purpose web server.
 Work the ones that relate to network exposure and
 authentication first, and record the ones you consciously
 decline — that record is useful during a
-[[SOC 2]] readiness exercise.
+[[SOC_2]] readiness exercise.
 
 ## Related
 
-[[Linux Server Hardening]] · [[Security Testing]] ·
-[[Ubuntu Server]] · [[Fail2Ban]] · [[SOC 2]]
+[[Linux_Server_Hardening]] · [[Security_Testing]] ·
+[[Ubuntu_Server]] · [[Fail2Ban]] · [[SOC_2]]
 
 ## Sources
 

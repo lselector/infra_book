@@ -28,7 +28,7 @@ and a free tier that covers a solo developer.
 - One unique generated password per account — registrar,
   host, cloud console, [[GitHub]], email.
 - Recovery codes for every account with
-  [[Multi-Factor Authentication]] turned on. These are
+  [[Multi-Factor_Authentication]] turned on. These are
   what people actually lose.
 - SSH private keys and `~/.ssh/config`, as encrypted
   file attachments, so a dead laptop is an
@@ -41,7 +41,7 @@ and a free tier that covers a solo developer.
 Application secrets — database passwords, API keys the
 server needs at runtime. Those belong in environment
 variables and a secret store; see
-[[Secrets Management]] and [[AWS Secrets Manager]].
+[[Secrets_Management]] and [[AWS_Secrets_Manager]].
 A human vault is for humans.
 
 ## The master password
@@ -53,9 +53,9 @@ recovery kit.
 
 ## Related
 
-[[Development Setup]] · [[Multi-Factor Authentication]] ·
-[[Secrets Management]] · [[SSH Key Authentication]] ·
-[[Least Privilege]]
+[[Development_Setup]] · [[Multi-Factor_Authentication]] ·
+[[Secrets_Management]] · [[SSH_Key_Authentication]] ·
+[[Least_Privilege]]
 
 ## Sources
 

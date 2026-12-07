@@ -34,4 +34,4 @@ Source: <https://docs.digitalocean.com/products/droplets/getting-started/quickst
 
 ## Related pages
 
-[[DigitalOcean]] · [[Windows Subsystem for Linux]]
+[[DigitalOcean]] · [[Windows_Subsystem_for_Linux]]

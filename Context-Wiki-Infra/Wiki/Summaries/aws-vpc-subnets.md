@@ -38,4 +38,4 @@ Source: <https://docs.aws.amazon.com/vpc/latest/userguide/configure-subnets.html
 
 ## Related pages
 
-[[Amazon EC2]] · [[Amazon VPC]] · [[HTTP]]
+[[Amazon_EC2]] · [[Amazon_VPC]] · [[HTTP]]

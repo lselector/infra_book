@@ -17,7 +17,7 @@ they are.
 
 - **Once, now**, against the whole history of every
   repository you own. The results are often surprising.
-- **In [[Continuous Integration and Delivery]]**, failing
+- **In [[Continuous_Integration_and_Delivery]]**, failing
   the build on a new finding.
 - **As a pre-commit hook**, which stops the mistake
   before it exists.
@@ -28,7 +28,7 @@ they are.
 commit is secondary and often impossible — the secret may
 already be cloned, cached by the host, or in a fork. Treat
 any committed secret as public from the moment it was
-pushed. See [[Secrets Management]].
+pushed. See [[Secrets_Management]].
 
 ## The complementary control
 
@@ -38,9 +38,9 @@ than detecting them afterwards. Turn both on.
 
 ## Related
 
-[[Secrets Management]] · [[SOPS]] ·
-[[Continuous Integration and Delivery]] ·
-[[Security Testing]]
+[[Secrets_Management]] · [[SOPS]] ·
+[[Continuous_Integration_and_Delivery]] ·
+[[Security_Testing]]
 
 ## Sources
 

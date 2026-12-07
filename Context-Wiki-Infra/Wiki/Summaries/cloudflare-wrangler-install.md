@@ -36,4 +36,4 @@ Source: <https://developers.cloudflare.com/workers/wrangler/install-and-update/i
 
 ## Related pages
 
-[[Cloudflare]] · [[Cloudflare Workers]] · [[Node.js]] · [[Wrangler]]
+[[Cloudflare]] · [[Cloudflare_Workers]] · [[Node.js]] · [[Wrangler]]

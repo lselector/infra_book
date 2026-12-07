@@ -54,14 +54,14 @@ the schema each time.
 - `conftest.py` for fixtures shared across a directory.
 - Plugins: `pytest-cov` (coverage), `pytest-xdist`
   (parallel), `pytest-asyncio`, and Hypothesis for
-  property-based [[Fuzz Testing]] — which plugs in as
+  property-based [[Fuzz_Testing]] — which plugs in as
   ordinary pytest tests.
 
 ## In this stack
 
-Run it in [[Continuous Integration and Delivery]] on
+Run it in [[Continuous_Integration_and_Delivery]] on
 every push, alongside `pip-audit` for
-[[Dependency Auditing]]. Install it with [[uv]]
+[[Dependency_Auditing]]. Install it with [[uv]]
 (`uv run pytest`) so the test environment is the locked
 one rather than whatever is on the machine. For a
 [[FastAPI]] app, `TestClient` plus pytest covers the API
@@ -74,17 +74,17 @@ layer without starting a server.
   failures. Run with `-p no:randomly` off — that is,
   shuffle — occasionally to find them.
 - **Mocking the database** tests the mock. Prefer a real
-  one in a container ([[Docker Compose]]).
+  one in a container ([[Docker_Compose]]).
 - **Coverage as a target** rather than a diagnostic; see
-  [[Automated Testing]].
+  [[Automated_Testing]].
 
 ## Related
 
-[[Automated Testing]] · [[Fuzz Testing]] ·
-[[Playwright]] · [[Continuous Integration and Delivery]]
+[[Automated_Testing]] · [[Fuzz_Testing]] ·
+[[Playwright]] · [[Continuous_Integration_and_Delivery]]
 · [[FastAPI]] · [[PostgreSQL]] · [[uv]] ·
-[[Docker Compose]] · [[Dependency Auditing]] ·
-[[GitHub Actions]]
+[[Docker_Compose]] · [[Dependency_Auditing]] ·
+[[GitHub_Actions]]
 
 ## Sources
 

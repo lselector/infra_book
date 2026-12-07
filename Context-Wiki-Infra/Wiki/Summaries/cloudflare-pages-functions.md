@@ -37,4 +37,4 @@ Source: <https://developers.cloudflare.com/pages/functions/get-started/index.md>
 
 ## Related pages
 
-[[Cloudflare]] · [[Cloudflare Pages]] · [[Cloudflare Pages Functions]] · [[Node.js]] · [[Wrangler]]
+[[Cloudflare]] · [[Cloudflare_Pages]] · [[Cloudflare_Pages_Functions]] · [[Node.js]] · [[Wrangler]]

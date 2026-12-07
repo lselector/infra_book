@@ -44,4 +44,4 @@ Source: <https://cloud.google.com/kms/docs/cmek>
 
 ## Related pages
 
-[[Encryption at Rest]] · [[Envelope Encryption]] · [[Key Rotation]]
+[[Encryption_at_Rest]] · [[Envelope_Encryption]] · [[Key_Rotation]]

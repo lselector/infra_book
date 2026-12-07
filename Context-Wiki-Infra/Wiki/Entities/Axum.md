@@ -42,12 +42,12 @@ binary instead of an interpreter.
   also work with other Rust servers.
 - **`sqlx`** for compile-time-checked SQL against
   [[PostgreSQL]] or [[SQLite]], with pooling
-  ([[Connection Pooling]]).
+  ([[Connection_Pooling]]).
 - **`tracing`** for structured logs and spans, which is
-  what makes [[Monitoring and Alerting]] tolerable in an
+  what makes [[Monitoring_and_Alerting]] tolerable in an
   async system.
 - **WebSockets** built in — the realtime tier discussed
-  in [[Sticky Sessions]].
+  in [[Sticky_Sessions]].
 
 ## Watch out for
 
@@ -64,9 +64,9 @@ binary instead of an interpreter.
 
 ## Related
 
-[[Rust]] · [[Tokio]] · [[Actix Web]] · [[FastAPI]] ·
+[[Rust]] · [[Tokio]] · [[Actix_Web]] · [[FastAPI]] ·
 [[Caddy]] · [[systemd]] · [[PostgreSQL]] ·
-[[Connection Pooling]] · [[One-Box Deployment]]
+[[Connection_Pooling]] · [[One-Box_Deployment]]
 
 ## Sources
 

@@ -42,4 +42,4 @@ Source: <https://developers.cloudflare.com/pages/configuration/custom-domains/in
 
 ## Related pages
 
-[[Authorization]] · [[Cloudflare]] · [[Cloudflare Pages]]
+[[Authorization]] · [[Cloudflare]] · [[Cloudflare_Pages]]

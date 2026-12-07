@@ -21,7 +21,7 @@ on. macOS and Linux; `brew install --cask zed`.
 - Language server support is built in: `gopls`,
   `pyright`, `rust-analyzer` and friends configure
   themselves for most projects.
-- The agent panel runs [[Claude Code]]-style edits
+- The agent panel runs [[Claude_Code]]-style edits
   inside the editor, with a diff view before anything
   is written.
 - `zed .` from the terminal, `cmd-shift-p` for commands,
@@ -31,7 +31,7 @@ on. macOS and Linux; `brew install --cask zed`.
 
 | Editor | Best at |
 |---|---|
-| [[Visual Studio Code]] | The largest extension ecosystem; Cursor is a fork with heavier AI |
+| [[Visual_Studio_Code]] | The largest extension ecosystem; Cursor is a fork with heavier AI |
 | Sublime Text | Speed and stability, small footprint |
 | WebStorm / PyCharm / RustRover | Deep refactoring and debugging per language |
 | Neovim / Vim / Helix | Terminal-native, modal, present on every server |
@@ -41,12 +41,12 @@ on. macOS and Linux; `brew install --cask zed`.
 - Format on save, with the project's formatter.
 - A linter for your language.
 - `.env`, `*.pem` and `*.key` excluded from indexing and
-  from any AI context — see [[Secrets Management]].
+  from any AI context — see [[Secrets_Management]].
 
 ## Related
 
-[[Development Setup]] · [[Claude Code]] ·
-[[Visual Studio Code]] · [[Homebrew]]
+[[Development_Setup]] · [[Claude_Code]] ·
+[[Visual_Studio_Code]] · [[Homebrew]]
 
 ## Sources
 

@@ -40,4 +40,4 @@ Source: <https://mailchimp.com/help/about-double-opt-in/>
 
 ## Related pages
 
-[[Double Opt-In]] · [[Mailchimp]]
+[[Double_Opt-In]] · [[Mailchimp]]

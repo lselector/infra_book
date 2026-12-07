@@ -33,4 +33,4 @@ Source: <https://schema.org/Product>
 
 ## Related pages
 
-[[Authentication]] · [[HTTP]] · [[Responsive Design]]
+[[Authentication]] · [[HTTP]] · [[Responsive_Design]]

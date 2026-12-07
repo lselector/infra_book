@@ -37,4 +37,4 @@ Source: <https://aws.amazon.com/ses/>
 
 ## Related pages
 
-[[Amazon SES]] · [[Email Deliverability]]
+[[Amazon_SES]] · [[Email_Deliverability]]

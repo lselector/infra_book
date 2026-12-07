@@ -48,4 +48,4 @@ Source: <https://aws.amazon.com/what-is/serverless-computing/>
 
 ## Related pages
 
-[[Authentication]] · [[Kubernetes]] · [[Least Privilege]] · [[Load Balancing]] · [[Serverless Architecture]]
+[[Authentication]] · [[Kubernetes]] · [[Least_Privilege]] · [[Load_Balancing]] · [[Serverless_Architecture]]

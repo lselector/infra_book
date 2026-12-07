@@ -48,4 +48,4 @@ Source: <https://www.vanta.com/collection/soc-2/what-is-soc-2>
 
 ## Related pages
 
-[[SOC 2]] · [[Trust Services Criteria]] · [[Vanta]]
+[[SOC_2]] · [[Trust_Services_Criteria]] · [[Vanta]]

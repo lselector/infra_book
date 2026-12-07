@@ -37,4 +37,4 @@ Source: <https://www.pulumi.com/docs/iac/concepts/>
 
 ## Related pages
 
-[[Continuous Integration and Delivery]] · [[Deployment Environments]] · [[HTTP]] · [[Infrastructure as Code]] · [[Kubernetes]] · [[Node.js]] · [[Pulumi]]
+[[Continuous_Integration_and_Delivery]] · [[Deployment_Environments]] · [[HTTP]] · [[Infrastructure_as_Code]] · [[Kubernetes]] · [[Node.js]] · [[Pulumi]]

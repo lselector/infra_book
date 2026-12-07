@@ -48,4 +48,4 @@ Source: <https://support.google.com/a/answer/81126>
 
 ## Related pages
 
-[[Authentication]] · [[Authorization]] · [[Email Authentication]] · [[Email Deliverability]] · [[HTTP]] · [[Rate Limiting]]
+[[Authentication]] · [[Authorization]] · [[Email_Authentication]] · [[Email_Deliverability]] · [[HTTP]] · [[Rate_Limiting]]

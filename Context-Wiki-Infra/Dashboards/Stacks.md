@@ -20,7 +20,7 @@ platform, and an AI assistant — taken singly, when a
 specific problem names them. Rung 15 is the odd one out:
 it attaches at rung 8 rather than above rung 14.
 
-Before rung 1, see [[Development Setup]] — the tools on
+Before rung 1, see [[Development_Setup]] — the tools on
 your own machine that all of this assumes.
 
 Read it two ways:
@@ -47,7 +47,7 @@ docs site.
 
 | | |
 |---|---|
-| **Stack** | [[Cloudflare Pages]] + [[Cloudflare Registrar]] + [[Cloudflare DNS]] |
+| **Stack** | [[Cloudflare_Pages]] + [[Cloudflare_Registrar]] + [[Cloudflare_DNS]] |
 | **You write** | HTML, CSS, a little JS |
 | **Deploy** | `wrangler pages deploy ./site` — or connect the GitHub repo |
 | **State** | none |
@@ -159,10 +159,10 @@ Rent the box from a VPS provider rather than AWS — the
 same app on a hyperscaler footprint costs roughly ten
 times this, mostly in load balancer, NAT gateway and
 managed database charges. See
-[[VPS Instead of Hyperscaler]]. When `git pull` stops
+[[VPS_Instead_of_Hyperscaler]]. When `git pull` stops
 being enough, [[Kamal]] adds zero-downtime deploys and
 rollback over SSH, and [[Coolify]] adds a whole
-push-to-deploy dashboard ([[Self-Hosted PaaS]]).
+push-to-deploy dashboard ([[Self-Hosted_PaaS]]).
 
 **Climb when:** you need data to survive a restart, or
 to query it.
@@ -206,7 +206,7 @@ shipped", alerts.
 | | |
 |---|---|
 | **Adds** | outbound email your app controls |
-| **Stack** | rung 6 + [[Amazon SES]] (or Postmark / Resend) |
+| **Stack** | rung 6 + [[Amazon_SES]] (or Postmark / Resend) |
 | **Setup** | verify the domain → publish DKIM + SPF records in Cloudflare DNS → request production access to leave the sandbox → send via SMTP or SDK → route bounces and complaints to SNS |
 | **Cost** | SES ~$0.10 per 1,000 emails; Postmark/Resend ~10–15× that |
 | **Ops burden** | +deliverability: DMARC, bounce handling, reputation |
@@ -235,7 +235,7 @@ complaints or your reputation degrades.
 | | |
 |---|---|
 | **Adds** | identity |
-| **Stack** | rung 7 + [[Firebase Authentication]] (or Auth0 / Clerk / Supabase Auth) |
+| **Stack** | rung 7 + [[Firebase_Authentication]] (or Auth0 / Clerk / Supabase Auth) |
 | **Backend** | verify the ID token on every request; store your own `users` row keyed by the provider's UID |
 | **Cost** | $0–25 |
 | **Ops burden** | +token verification, +session handling, +account recovery |
@@ -258,7 +258,7 @@ questionnaires).
 | | |
 |---|---|
 | **Adds** | revenue, and the operational hygiene that has to come with it |
-| **Stack** | rung 8 + [[Stripe]] Checkout/Billing + a secret manager + GitHub Actions + [[AWS KMS]] for data you must encrypt yourself |
+| **Stack** | rung 8 + [[Stripe]] Checkout/Billing + a secret manager + GitHub Actions + [[AWS_KMS]] for data you must encrypt yourself |
 | **Also** | staging environment, monitoring and alerts, audit logging, nightly restore-tested backups |
 | **Cost** | $30–150 |
 | **Ops burden** | +change management, +on-call of a sort |
@@ -282,7 +282,7 @@ their vendors.
 | | |
 |---|---|
 | **Adds** | provable controls, and horizontal headroom |
-| **Stack** | rung 9 + managed PostgreSQL with read replicas + multiple app instances behind a load balancer + IaC + [[SOC 2]] evidence collection |
+| **Stack** | rung 9 + managed PostgreSQL with read replicas + multiple app instances behind a load balancer + IaC + [[SOC_2]] evidence collection |
 | **Also** | access reviews, policies, incident response plan, vendor management, an observation window and an auditor |
 | **Cost** | $200–1,000+ (plus $10–40k for the audit itself) |
 | **Ops burden** | high — this is a job, not a side task |
@@ -307,19 +307,19 @@ pipeline.
 | | |
 |---|---|
 | **Adds** | one build artifact, and per-service scaling |
-| **Stack** | rung 10 + [[Docker]] images built in CI + a registry + a scheduler: [[AWS Fargate]], Cloud Run or [[Kubernetes]] |
+| **Stack** | rung 10 + [[Docker]] images built in CI + a registry + a scheduler: [[AWS_Fargate]], Cloud Run or [[Kubernetes]] |
 | **Also** | health checks, rolling deploys with rollback, service discovery, per-service resource limits |
 | **Cost** | $150–600 |
 | **Ops burden** | high — you now operate a platform as well as an app |
 
 The prerequisite is not the orchestrator, it is the
 **stateless container**: sessions out of process,
-uploads in [[Object Storage]], config in the
-environment ([[Twelve-Factor App]]). Skip that and you
+uploads in [[Object_Storage]], config in the
+environment ([[Twelve-Factor_App]]). Skip that and you
 get a cluster running one pod you are afraid to restart.
 
 Most teams should stop at the managed end of this rung —
-[[AWS Fargate]], Cloud Run, [[Fly.io]] — where you hand
+[[AWS_Fargate]], Cloud Run, [[Fly.io]] — where you hand
 over an image and a replica count and never patch a
 control plane.
 
@@ -328,13 +328,13 @@ container images across a handful of rented VPSs with
 zero downtime and no scheduler at all, which covers
 "three services, two machines" for the cost of the
 machines. You give up rescheduling and autoscaling; see
-[[VPS Instead of Hyperscaler]].
+[[VPS_Instead_of_Hyperscaler]].
 
 **Climb when:** you genuinely have several services, in
 different languages or with different scaling shapes —
 not because containers look professional.
 
-*Wiki: [[Container Orchestration]] · [[Containers in Production]] · Raw: `03_deployments/`*
+*Wiki: [[Container_Orchestration]] · [[Containers_in_Production]] · Raw: `03_deployments/`*
 
 ---
 
@@ -354,7 +354,7 @@ chat, anything that pushes instead of polling.
 Two kinds of stickiness get confused here, and only one
 is legitimate. Pinning users because the app keeps
 sessions **in memory** is a crutch: put the state in
-[[Redis]] or a signed [[JSON Web Token]] and any
+[[Redis]] or a signed [[JSON_Web_Token]] and any
 instance can serve any request. Pinning because a
 **WebSocket is a live connection to one process** is
 correct — the connection *is* the state.
@@ -367,7 +367,7 @@ optimisation rather than a correctness requirement.
 **Climb when:** users must see each other's changes
 without refreshing.
 
-*Wiki: [[Sticky Sessions]] · [[Load Balancing]] · Raw: `04_network_storage_db/`*
+*Wiki: [[Sticky_Sessions]] · [[Load_Balancing]] · Raw: `04_network_storage_db/`*
 
 ---
 
@@ -381,7 +381,7 @@ nothing.
 | | |
 |---|---|
 | **Adds** | independent scaling per unit of work, and scale-to-zero |
-| **Stack** | rung 11 + [[Amazon API Gateway]] + [[AWS Lambda]] (or Cloudflare Workers) + SQS / EventBridge + a dead-letter queue per consumer |
+| **Stack** | rung 11 + [[Amazon_API_Gateway]] + [[AWS_Lambda]] (or Cloudflare Workers) + SQS / EventBridge + a dead-letter queue per consumer |
 | **Also** | correlation IDs, idempotency keys, tracing across invocations, DLQ depth alerts |
 | **Cost** | $0 idle, then per-request — cheap at spikes, expensive at steady high volume |
 | **Ops burden** | different, not lower — less to patch, much more to trace |
@@ -395,11 +395,11 @@ day one and alert on its depth — a silent DLQ is a
 silent outage.
 
 **Climb when:** a queue and one worker
-([[Message Queues]]) genuinely stop coping, or the
+([[Message_Queues]]) genuinely stop coping, or the
 workload is so spiky that paying for idle capacity is
 the larger cost.
 
-*Wiki: [[Event-Driven Architecture]] · [[Serverless Architecture]] · Raw: `03_deployments/`, `04_network_storage_db/`*
+*Wiki: [[Event-Driven_Architecture]] · [[Serverless_Architecture]] · Raw: `03_deployments/`, `04_network_storage_db/`*
 
 ---
 
@@ -412,7 +412,7 @@ history.
 | | |
 |---|---|
 | **Adds** | data that outgrows the application database |
-| **Stack** | rung 13 + Parquet on [[Object Storage]] as the lake + [[Apache Spark]] or [[Databricks]] + scheduled pipelines + a BI endpoint |
+| **Stack** | rung 13 + Parquet on [[Object_Storage]] as the lake + [[Apache_Spark]] or [[Databricks]] + scheduled pipelines + a BI endpoint |
 | **Also** | table governance and access review, lineage, retention and PII policy, cost guardrails on clusters |
 | **Cost** | $300–3,000+, and climbing quietly |
 | **Ops burden** | a data engineer's job |
@@ -426,7 +426,7 @@ platform" conversations end there, permanently.
 
 If you do climb: keep clusters ephemeral and
 auto-terminating — the most common Spark invoice is for
-a cluster that ran nothing ([[Cost Control]]) — and keep
+a cluster that ran nothing ([[Cost_Control]]) — and keep
 the raw layer as plain Parquet you could read with
 anything.
 
@@ -434,7 +434,7 @@ anything.
 biggest single machine you can rent, or several teams
 need governed access to the same tables.
 
-*Wiki: [[Distributed Data Processing]] · [[DataFrames]] · Raw: `04_network_storage_db/`, `08_scaling_maturity/`*
+*Wiki: [[Distributed_Data_Processing]] · [[DataFrames]] · Raw: `04_network_storage_db/`, `08_scaling_maturity/`*
 
 ---
 
@@ -447,7 +447,7 @@ open on a record, ask about it, get an answer.
 |---|---|
 | **Adds** | an assistant that can answer about what the user is looking at |
 | **Attaches at** | rung 8 — a backend that already knows who the user is |
-| **Stack** | rung 8 + one server endpoint + [[Claude API]] (or another provider) + [[Streaming Responses|SSE]] to the panel |
+| **Stack** | rung 8 + one server endpoint + [[Claude_API]] (or another provider) + [[Streaming_Responses|SSE]] to the panel |
 | **Also** | per-tenant rate limits and quotas, usage metering, a chat-log table with a retention rule |
 | **Cost** | per token rather than per seat — $0 to unbounded |
 | **Ops burden** | +a variable cost line, +a new class of security review |
@@ -463,20 +463,20 @@ genuinely variable unit cost — everything below this rung
 is priced per month, and this one is priced per use.
 
 **The build order that keeps it boring:** a server-side
-proxy endpoint ([[LLM API Integration]]) → streaming to
-the panel ([[Streaming Responses]]) → limits and metering
-([[Rate Limiting]], [[Usage Quotas and Metering]]) →
+proxy endpoint ([[LLM_API_Integration]]) → streaming to
+the panel ([[Streaming_Responses]]) → limits and metering
+([[Rate_Limiting]], [[Usage_Quotas_and_Metering]]) →
 protection from bots and unauthorised use
-([[Bot Protection]]) → grounding answers in your own data
-([[Retrieval-Augmented Generation]]) → and only then
-letting the assistant act ([[Tool Calling]]).
+([[Bot_Protection]]) → grounding answers in your own data
+([[Retrieval-Augmented_Generation]]) → and only then
+letting the assistant act ([[Tool_Calling]]).
 
 Ship the read-only version first
-([[AI Assistant Panel]]). The browser never calls the
+([[AI_Assistant_Panel]]). The browser never calls the
 provider — every request goes through your endpoint,
 which authenticates the user, checks their quota, and
 holds the only copy of the key
-([[Secrets Management]]).
+([[Secrets_Management]]).
 
 Below rung 8 this is a bad idea: with no accounts there
 is nobody to limit, and an unauthenticated endpoint that
@@ -486,7 +486,7 @@ spends real money per call is found within days.
 questions the product already has the answer to — not
 because a competitor shipped a panel.
 
-*Wiki: [[AI Assistant Panel]] · [[LLM API Integration]] · [[Prompt Injection]] · Raw: `12_ai_in_saas/`*
+*Wiki: [[AI_Assistant_Panel]] · [[LLM_API_Integration]] · [[Prompt_Injection]] · Raw: `12_ai_in_saas/`*
 
 ---
 
@@ -524,23 +524,23 @@ rung 8.
 ## What each rung adds to the failure list
 
 Capability and failure arrive together. The list in
-[[Failure Modes]] is not a general warning — it is a
+[[Failure_Modes]] is not a general warning — it is a
 per-rung inventory of what can now break:
 
 | From rung | You can now have |
 |---|---|
 | 1–4 | Almost nothing on the list. No server, no queue, no replica |
-| 5 | [[Single Point of Failure]] — the box |
-| 6 | [[Cache Stampede]] once you add a cache; [[Hot Partition]] once one key is popular |
-| 7–9 | [[Duplicate Processing]], [[Queue Backlog]], [[Poison Message]] — anything with a queue or a webhook |
-| 10 | [[Replication Lag]], and [[Split Brain]] if failover is automatic |
-| 11–13 | [[Cascading Failure]] and [[Retry Storm]] — several services calling each other |
-| 15 | [[Prompt Injection]], and unbounded spend — the first failure that arrives as an invoice |
+| 5 | [[Single_Point_of_Failure]] — the box |
+| 6 | [[Cache_Stampede]] once you add a cache; [[Hot_Partition]] once one key is popular |
+| 7–9 | [[Duplicate_Processing]], [[Queue_Backlog]], [[Poison_Message]] — anything with a queue or a webhook |
+| 10 | [[Replication_Lag]], and [[Split_Brain]] if failover is automatic |
+| 11–13 | [[Cascading_Failure]] and [[Retry_Storm]] — several services calling each other |
+| 15 | [[Prompt_Injection]], and unbounded spend — the first failure that arrives as an invoice |
 
 Two habits keep pace with the climb: make handlers
 [[Idempotency|idempotent]] before you add the first
 queue, and cause each new failure once on purpose
-([[Chaos Engineering]]) rather than meeting it at 3am.
+([[Chaos_Engineering]]) rather than meeting it at 3am.
 
 ## Two things worth noticing
 
@@ -558,12 +558,12 @@ answer really is impossible.
 
 ## See also
 
-* [[Development Setup]] — rung zero: the tools on your
+* [[Development_Setup]] — rung zero: the tools on your
   own machine that every rung above assumes.
 * [[Topics]] — the keyword plan behind these rungs.
 * `myprompts/TOC_infra.md` — chapter 6 narrates this
   ladder; the per-rung chapter numbers are cited above.
-* [[Failure Modes]] — the ten ways the stacks above
+* [[Failure_Modes]] — the ten ways the stacks above
   break, and which rung introduces each.
 * `Raw/sources.md` — the source document for every
   technology named here.

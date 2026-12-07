@@ -31,9 +31,9 @@ uvx ruff check .           # run one without installing
 ## Why it matters for deployment
 
 `uv.lock` pins every transitive dependency with hashes,
-so the environment on your laptop, in [[GitHub Actions]]
+so the environment on your laptop, in [[GitHub_Actions]]
 and on the server are the same environment. That is the
-dependency half of [[Twelve-Factor App]] handled by a
+dependency half of [[Twelve-Factor_App]] handled by a
 single checked-in file.
 
 On the server, `uv sync --frozen` in the deploy step
@@ -52,9 +52,9 @@ layer caches.
 
 ## Related
 
-[[Development Setup]] · [[Homebrew]] · [[FastAPI]] ·
-[[GitHub Actions]] · [[Docker]] · [[Twelve-Factor App]] ·
-[[Static Build Pipeline]] · [[just]] · [[Invoke]] ·
+[[Development_Setup]] · [[Homebrew]] · [[FastAPI]] ·
+[[GitHub_Actions]] · [[Docker]] · [[Twelve-Factor_App]] ·
+[[Static_Build_Pipeline]] · [[just]] · [[Invoke]] ·
 [[pytest]]
 
 ## Sources

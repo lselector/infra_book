@@ -32,4 +32,4 @@ Source: <https://12factor.net/backing-services>
 
 ## Related pages
 
-[[Amazon RDS]] · [[Amazon S3]] · [[HTTP]] · [[Postmark]] · [[RabbitMQ]] · [[Twelve-Factor App]]
+[[Amazon_RDS]] · [[Amazon_S3]] · [[HTTP]] · [[Postmark]] · [[RabbitMQ]] · [[Twelve-Factor_App]]

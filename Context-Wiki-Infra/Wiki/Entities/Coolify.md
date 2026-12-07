@@ -15,30 +15,30 @@ push-to-deploy applications, databases and services with
 certificates, backups and logs behind a web dashboard.
 Open source, with no features held back behind a paywall.
 
-The canonical example of a [[Self-Hosted PaaS]].
+The canonical example of a [[Self-Hosted_PaaS]].
 
 ## Why it appears here
 
-It is the shortest route from [[One-Box Deployment]] to
-something that *feels* like [[Managed PaaS]], at VPS
+It is the shortest route from [[One-Box_Deployment]] to
+something that *feels* like [[Managed_PaaS]], at VPS
 prices. For a solo developer running several small apps
 on one box, it removes most of the per-app deploy
-plumbing — see [[VPS Instead of Hyperscaler]].
+plumbing — see [[VPS_Instead_of_Hyperscaler]].
 
 ## What you get
 
 - Deploys from GitHub, GitLab, Bitbucket or Gitea, plus
   any Docker-compatible service and a catalogue of
   one-click ones.
-- Free certificates via [[Let's Encrypt]], renewed
-  automatically — [[Automatic HTTPS]] without touching a
+- Free certificates via [[Let_s_Encrypt]], renewed
+  automatically — [[Automatic_HTTPS]] without touching a
   config file.
 - Databases as managed-feeling containers, with scheduled
-  backups to S3-compatible [[Object Storage]].
+  backups to S3-compatible [[Object_Storage]].
 - Per-pull-request preview deploys, which is
-  [[Deployment Environments]] for free.
+  [[Deployment_Environments]] for free.
 - Server monitoring, a browser terminal, webhooks and a
-  REST API for [[Continuous Integration and Delivery]].
+  REST API for [[Continuous_Integration_and_Delivery]].
 - Multi-server and Docker Swarm setups from one panel.
 
 ## Installing it
@@ -51,7 +51,7 @@ It installs Docker and its dependencies, generates an SSH
 key, writes everything under `/data/coolify`, and serves
 the dashboard on port 8000. Read the script before you
 run it — piping a URL into a root shell deserves that
-much; [[Linux Server Hardening]] applies here too.
+much; [[Linux_Server_Hardening]] applies here too.
 
 Requirements are modest but not nothing: 2 CPU cores and
 2 GB of RAM minimum for the control plane, on a
@@ -65,8 +65,8 @@ auto-installer supports LTS releases only.
   boundary.
 - **The dashboard can deploy code and read every secret
   you store.** Strong credentials and MFA are not
-  optional — see [[Multi-Factor Authentication]] and
-  [[Least Privilege]].
+  optional — see [[Multi-Factor_Authentication]] and
+  [[Least_Privilege]].
 - **It consumes the resources it asks for.** On a 2 GB
   box, Coolify plus a database leaves little for the app.
   Size up, or use [[Kamal]] instead.
@@ -79,11 +79,11 @@ auto-installer supports LTS releases only.
 
 ## Related
 
-[[Self-Hosted PaaS]] · [[VPS Instead of Hyperscaler]] ·
-[[Kamal]] · [[Managed PaaS]] · [[One-Box Deployment]] ·
-[[Docker]] · [[Docker Compose]] ·
-[[Containers in Production]] · [[Git-Driven Deployment]] ·
-[[Hetzner Cloud]] · [[DigitalOcean]] · [[Cost Control]]
+[[Self-Hosted_PaaS]] · [[VPS_Instead_of_Hyperscaler]] ·
+[[Kamal]] · [[Managed_PaaS]] · [[One-Box_Deployment]] ·
+[[Docker]] · [[Docker_Compose]] ·
+[[Containers_in_Production]] · [[Git-Driven_Deployment]] ·
+[[Hetzner_Cloud]] · [[DigitalOcean]] · [[Cost_Control]]
 
 ## Sources
 

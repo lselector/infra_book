@@ -41,4 +41,4 @@ Source: <https://developer.mozilla.org/en-US/docs/Web/HTML/Guides/Responsive_ima
 
 ## Related pages
 
-[[Responsive Design]]
+[[Responsive_Design]]

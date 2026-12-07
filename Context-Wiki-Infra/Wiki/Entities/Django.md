@@ -29,18 +29,18 @@ unsafe:
 - `DEBUG = False` — leaving it on exposes tracebacks,
   settings and often secrets.
 - `SECRET_KEY` from the environment, never committed —
-  [[Secrets Management]].
+  [[Secrets_Management]].
 - `ALLOWED_HOSTS` set.
 - `SECURE_HSTS_SECONDS`, secure cookies, HTTPS redirect —
-  [[Security Headers]].
+  [[Security_Headers]].
 
 Run `manage.py check --deploy` before launch and again in
-[[Continuous Integration and Delivery]].
+[[Continuous_Integration_and_Delivery]].
 
 ## Related
 
-[[Monolithic Web App]] · [[FastAPI]] · [[PostgreSQL]] ·
-[[Security Headers]] · [[Secrets Management]]
+[[Monolithic_Web_App]] · [[FastAPI]] · [[PostgreSQL]] ·
+[[Security_Headers]] · [[Secrets_Management]]
 
 ## Sources
 

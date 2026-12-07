@@ -36,4 +36,4 @@ Source: <https://developers.cloudflare.com/cache/how-to/purge-cache/index.md>
 
 ## Related pages
 
-[[Cloudflare]] · [[Rate Limiting]]
+[[Cloudflare]] · [[Rate_Limiting]]

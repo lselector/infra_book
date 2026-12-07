@@ -35,4 +35,4 @@ Source: <https://letsencrypt.org/how-it-works/>
 
 ## Related pages
 
-[[ACME Protocol]] · [[HTTP]] · [[Let's Encrypt]]
+[[ACME_Protocol]] · [[HTTP]] · [[Let_s_Encrypt]]

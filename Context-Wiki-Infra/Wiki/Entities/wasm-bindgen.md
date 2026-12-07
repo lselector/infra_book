@@ -44,21 +44,21 @@ const small = thumbnail(new Uint8Array(buf), 640)
 
 The output is static assets, so it deploys like the rest
 of a rung-1 site: hashed filenames
-([[Cache Busting]]), `Cache-Control: immutable`, and
+([[Cache_Busting]]), `Cache-Control: immutable`, and
 `Content-Type: application/wasm` so the browser can
-stream-compile. [[Cloudflare Pages]] serves it as-is.
+stream-compile. [[Cloudflare_Pages]] serves it as-is.
 
 ## Watch out for
 
 - **Size.** Build with `--release`, `opt-level = "z"`,
   `lto = true`, `panic = "abort"`, then `wasm-opt -Oz`.
-  Measure against [[Core Web Vitals]] and load it lazily
+  Measure against [[Core_Web_Vitals]] and load it lazily
   — only when the feature is used.
 - **Boundary crossings are not free.** Pass one big
   buffer, not a thousand small calls.
 - **No threads by default.** `SharedArrayBuffer` needs
   cross-origin isolation headers
-  ([[Security Headers]]) — a deployment decision, not a
+  ([[Security_Headers]]) — a deployment decision, not a
   code one.
 - **Debugging.** Keep `console_error_panic_hook` in
   development or a Rust panic surfaces as `unreachable`.
@@ -66,8 +66,8 @@ stream-compile. [[Cloudflare Pages]] serves it as-is.
 ## Related
 
 [[WebAssembly]] · [[Rust]] · [[Leptos]] ·
-[[Cache Busting]] · [[Core Web Vitals]] ·
-[[Cloudflare Pages]] · [[Backend-Free Interactivity]]
+[[Cache_Busting]] · [[Core_Web_Vitals]] ·
+[[Cloudflare_Pages]] · [[Backend-Free_Interactivity]]
 
 ## Sources
 

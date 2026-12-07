@@ -43,4 +43,4 @@ Source: <https://raw.githubusercontent.com/CISOfy/lynis/master/README.md>
 
 ## Related pages
 
-[[HTTP]] · [[Lynis]] · [[Penetration Testing]]
+[[HTTP]] · [[Lynis]] · [[Penetration_Testing]]

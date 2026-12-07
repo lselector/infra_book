@@ -25,11 +25,11 @@ service.
 
 Usage-based pricing means the bill scales with activity in
 ways that are harder to predict than a flat monthly fee.
-Set a spend limit — see [[Cost Control]].
+Set a spend limit — see [[Cost_Control]].
 
 ## Related
 
-[[Managed PaaS]] · [[Render]] · [[Fly.io]]
+[[Managed_PaaS]] · [[Render]] · [[Fly.io]]
 
 ## Sources
 

@@ -48,4 +48,4 @@ Source: <https://usersnap.com/blog/cloud-based-saas-architecture-fundamentals/>
 
 ## Related pages
 
-[[Amazon EC2]] · [[Amazon S3]] · [[Content Delivery Network]] · [[Database Backups]] · [[Object Storage]] · [[RabbitMQ]] · [[Relational Databases]]
+[[Amazon_EC2]] · [[Amazon_S3]] · [[Content_Delivery_Network]] · [[Database_Backups]] · [[Object_Storage]] · [[RabbitMQ]] · [[Relational_Databases]]

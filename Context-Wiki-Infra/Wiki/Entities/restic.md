@@ -11,13 +11,13 @@ timestamp: "2026-07-27T00:00:00Z"
 
 A single-binary backup tool that produces encrypted,
 deduplicated snapshots in a repository, which can live on
-[[Amazon S3]], [[Cloudflare R2]], SFTP or a local disk.
+[[Amazon_S3]], [[Cloudflare_R2]], SFTP or a local disk.
 
 ## Why it fits this book
 
 - **Encrypted by default**, which satisfies the
   requirement that backups be protected at rest — see
-  [[Encryption at Rest]].
+  [[Encryption_at_Rest]].
 - Deduplication keeps a long retention chain cheap.
 - One binary, no server, no agent.
 - `restic check` verifies repository integrity — the thing
@@ -44,8 +44,8 @@ Run nightly from cron, alert on non-zero exit.
 
 ## Related
 
-[[Database Backups]] · [[Object Storage]] ·
-[[Encryption at Rest]] · [[Incident Response]]
+[[Database_Backups]] · [[Object_Storage]] ·
+[[Encryption_at_Rest]] · [[Incident_Response]]
 
 ## Sources
 

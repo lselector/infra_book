@@ -43,4 +43,4 @@ Source: <https://www.postgresql.org/docs/current/warm-standby.html>
 
 ## Related pages
 
-[[Authentication]] · [[Load Balancing]] · [[PostgreSQL]]
+[[Authentication]] · [[Load_Balancing]] · [[PostgreSQL]]

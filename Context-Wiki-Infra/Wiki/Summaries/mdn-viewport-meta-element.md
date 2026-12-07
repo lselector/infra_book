@@ -43,4 +43,4 @@ Source: <https://developer.mozilla.org/en-US/docs/Web/HTML/Guides/Viewport_meta_
 
 ## Related pages
 
-[[Render]] · [[Responsive Design]]
+[[Render]] · [[Responsive_Design]]

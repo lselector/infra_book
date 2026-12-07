@@ -30,28 +30,28 @@ be attached, visible, stable and enabled before acting.
 That single design decision removes the `sleep(2)` calls
 that made older end-to-end suites flaky, and flakiness is
 the reason such suites get abandoned
-([[Automated Testing]]).
+([[Automated_Testing]]).
 
 Also worth having: **tracing** (a recorded timeline with
 DOM snapshots for every failure, which turns "it failed
 in CI" into something you can actually inspect),
 **`codegen`** to record a flow into a starting script,
 and **real mobile emulation** for checking a
-[[Responsive Design]] layout.
+[[Responsive_Design]] layout.
 
 ## Where it fits
 
 One or two tests on the money path — signup, checkout,
 the core flow — run against a preview or staging
-deployment in [[Continuous Integration and Delivery]]
-after deploy ([[Deployment Environments]]). That is the
+deployment in [[Continuous_Integration_and_Delivery]]
+after deploy ([[Deployment_Environments]]). That is the
 whole recommended investment for a small product; the
 maintenance cost of a large end-to-end suite is real, and
 it grows with every UI change.
 
 It is also the honest way to verify a
-[[Progressive Web App]] or a
-[[Single Page Application and API]], where a `curl` of
+[[Progressive_Web_App]] or a
+[[Single_Page_Application_and_API]], where a `curl` of
 the HTML proves nothing because the page is assembled in
 the browser.
 
@@ -63,7 +63,7 @@ the browser.
   CSS paths do not.
 - **Browsers must be installed in CI**
   (`playwright install --with-deps`), and the download is
-  large — cache it ([[Docker Build Cache]] and CI caches
+  large — cache it ([[Docker_Build_Cache]] and CI caches
   both apply).
 - **Test data.** An e2e test that signs up
   `a@example.com` twice fails the second time. Generate
@@ -74,12 +74,12 @@ the browser.
 
 ## Related
 
-[[Automated Testing]] · [[pytest]] ·
-[[Continuous Integration and Delivery]] ·
-[[Deployment Environments]] · [[Responsive Design]] ·
-[[Progressive Web App]] ·
-[[Single Page Application and API]] ·
-[[Core Web Vitals]] · [[GitHub Actions]]
+[[Automated_Testing]] · [[pytest]] ·
+[[Continuous_Integration_and_Delivery]] ·
+[[Deployment_Environments]] · [[Responsive_Design]] ·
+[[Progressive_Web_App]] ·
+[[Single_Page_Application_and_API]] ·
+[[Core_Web_Vitals]] · [[GitHub_Actions]]
 
 ## Sources
 

@@ -48,4 +48,4 @@ Source: <https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Shee
 
 ## Related pages
 
-[[Amazon S3]] · [[Authentication]] · [[Authorization]] · [[Django]] · [[HTTP]] · [[Incident Response]] · [[JSON Web Token]] · [[Least Privilege]] · [[OWASP]] · [[Security Testing]]
+[[Amazon_S3]] · [[Authentication]] · [[Authorization]] · [[Django]] · [[HTTP]] · [[Incident_Response]] · [[JSON_Web_Token]] · [[Least_Privilege]] · [[OWASP]] · [[Security_Testing]]

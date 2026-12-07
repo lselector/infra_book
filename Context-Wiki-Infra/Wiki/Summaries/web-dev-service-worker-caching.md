@@ -38,4 +38,4 @@ Source: <https://web.dev/learn/pwa/service-workers>
 
 ## Related pages
 
-[[HTTP]] · [[Progressive Web App]] · [[Service Worker]]
+[[HTTP]] · [[Progressive_Web_App]] · [[Service_Worker]]

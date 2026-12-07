@@ -33,4 +33,4 @@ Source: <https://docs.aws.amazon.com/kms/latest/developerguide/rotate-keys.html>
 
 ## Related pages
 
-[[AWS CloudTrail]] · [[AWS KMS]] · [[Encryption at Rest]] · [[HTTP]] · [[Key Rotation]]
+[[AWS_CloudTrail]] · [[AWS_KMS]] · [[Encryption_at_Rest]] · [[HTTP]] · [[Key_Rotation]]

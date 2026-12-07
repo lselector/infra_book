@@ -38,4 +38,4 @@ Source: <https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/429>
 
 ## Related pages
 
-[[HTTP]] · [[Rate Limiting]]
+[[HTTP]] · [[Rate_Limiting]]

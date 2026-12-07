@@ -31,7 +31,7 @@ container restart policy, that is a production service.
 
 ## The middleware you actually need
 
-- `helmet` — sets the [[Security Headers]] you would
+- `helmet` — sets the [[Security_Headers]] you would
   otherwise forget.
 - `cors` — configured to your origins, not `*`
   ([[CORS]]).
@@ -62,9 +62,9 @@ ergonomics.
 
 ## Related
 
-[[Node.js]] · [[FastAPI]] · [[Reverse Proxy]] ·
-[[Caddy]] · [[systemd]] · [[Security Headers]] ·
-[[CORS]] · [[Single Page Application and API]]
+[[Node.js]] · [[FastAPI]] · [[Reverse_Proxy]] ·
+[[Caddy]] · [[systemd]] · [[Security_Headers]] ·
+[[CORS]] · [[Single_Page_Application_and_API]]
 
 ## Sources
 

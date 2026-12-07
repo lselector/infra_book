@@ -34,4 +34,4 @@ Source: <https://www.cloudflare.com/learning/dns/dns-records/>
 
 ## Related pages
 
-[[Authorization]] · [[Cloudflare]] · [[Cloudflare DNS]] · [[DNS Record Types]]
+[[Authorization]] · [[Cloudflare]] · [[Cloudflare_DNS]] · [[DNS_Record_Types]]

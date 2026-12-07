@@ -40,4 +40,4 @@ Source: <https://coolify.io/docs/get-started/installation>
 
 ## Related pages
 
-[[Coolify]] · [[Docker]] · [[Docker Compose]] · [[HTTP]] · [[PostgreSQL]] · [[Railway]] · [[Redis]] · [[Self-Hosted PaaS]]
+[[Coolify]] · [[Docker]] · [[Docker_Compose]] · [[HTTP]] · [[PostgreSQL]] · [[Railway]] · [[Redis]] · [[Self-Hosted_PaaS]]

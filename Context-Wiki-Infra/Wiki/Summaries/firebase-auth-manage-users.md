@@ -48,4 +48,4 @@ Source: <https://firebase.google.com/docs/auth/web/manage-users>
 
 ## Related pages
 
-[[Authentication]] · [[Firebase Authentication]]
+[[Authentication]] · [[Firebase_Authentication]]

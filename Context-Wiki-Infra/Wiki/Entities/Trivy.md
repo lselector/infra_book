@@ -22,9 +22,9 @@ trivy fs .
 trivy config ./infra
 ```
 
-Three commands cover [[Dependency Auditing]] for the
+Three commands cover [[Dependency_Auditing]] for the
 image, the source tree, and misconfiguration in your
-[[Infrastructure as Code]] — without adding three tools.
+[[Infrastructure_as_Code]] — without adding three tools.
 
 ## In a pipeline
 
@@ -41,9 +41,9 @@ distroless images dramatically reduce the count.
 
 ## Related
 
-[[Dependency Auditing]] · [[Docker]] ·
-[[Security Testing]] · [[Infrastructure as Code]] ·
-[[Container Images]] · [[Docker Build Cache]] ·
+[[Dependency_Auditing]] · [[Docker]] ·
+[[Security_Testing]] · [[Infrastructure_as_Code]] ·
+[[Container_Images]] · [[Docker_Build_Cache]] ·
 [[OSS-Fuzz]]
 
 ## Sources

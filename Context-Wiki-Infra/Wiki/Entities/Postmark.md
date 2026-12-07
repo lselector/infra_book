@@ -16,13 +16,13 @@ focus.
 ## What you are paying for
 
 Roughly ten times the per-message price of
-[[Amazon SES]], in exchange for:
+[[Amazon_SES]], in exchange for:
 
 - Setup in minutes rather than an afternoon.
 - No sandbox to escape.
 - Separate message streams for transactional and bulk
   mail, enforced by the product — which is the
-  [[Email Deliverability]] discipline you would otherwise
+  [[Email_Deliverability]] discipline you would otherwise
   have to impose yourself.
 - Genuinely useful delivery diagnostics.
 
@@ -35,8 +35,8 @@ on cost above it.
 
 ## Related
 
-[[Transactional Email]] · [[Amazon SES]] · [[Resend]] ·
-[[Email Deliverability]]
+[[Transactional_Email]] · [[Amazon_SES]] · [[Resend]] ·
+[[Email_Deliverability]]
 
 ## Sources
 

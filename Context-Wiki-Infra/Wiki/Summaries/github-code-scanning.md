@@ -37,4 +37,4 @@ Source: <https://docs.github.com/en/code-security/code-scanning/introduction-to-
 
 ## Related pages
 
-[[CodeQL]] · [[GitHub Actions]]
+[[CodeQL]] · [[GitHub_Actions]]

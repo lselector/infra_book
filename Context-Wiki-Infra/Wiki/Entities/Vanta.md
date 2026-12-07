@@ -11,7 +11,7 @@ timestamp: "2026-07-27T00:00:00Z"
 
 Connects to your cloud accounts, identity provider, code
 host and HR system, monitors controls continuously, and
-collects the evidence a [[SOC 2]] auditor will ask for.
+collects the evidence a [[SOC_2]] auditor will ask for.
 
 ## What you are buying
 
@@ -24,7 +24,7 @@ audit.
 
 It also supplies policy templates, which removes another
 chunk of the work described in
-[[Trust Services Criteria]].
+[[Trust_Services_Criteria]].
 
 ## The honest cost picture
 
@@ -41,8 +41,8 @@ control is missing; fixing it is yours.
 
 ## Related
 
-[[SOC 2]] · [[Trust Services Criteria]] · [[Drata]] ·
-[[Access Review]] · [[Audit Logging]]
+[[SOC_2]] · [[Trust_Services_Criteria]] · [[Drata]] ·
+[[Access_Review]] · [[Audit_Logging]]
 
 ## Sources
 

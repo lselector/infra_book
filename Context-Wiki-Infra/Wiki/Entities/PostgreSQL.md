@@ -22,8 +22,8 @@ database most projects will ever need.
    should reach it from outside the machine.
 4. Configure `pg_hba.conf` for `scram-sha-256` on local
    connections.
-5. Set up `pg_dump` nightly to [[Object Storage]] — see
-   [[Database Backups]].
+5. Set up `pg_dump` nightly to [[Object_Storage]] — see
+   [[Database_Backups]].
 
 Steps 3 and 5 are the ones people skip and regret.
 
@@ -31,25 +31,25 @@ Steps 3 and 5 are the ones people skip and regret.
 
 Concurrent writers, real types (JSONB, arrays, ranges),
 full-text search, extensions such as PostGIS and
-pgvector, and [[Read Replicas]] when you need them.
+pgvector, and [[Read_Replicas]] when you need them.
 
 ## Watch out for
 
 - `max_connections` defaults to 100 and each connection is
-  a process — see [[Connection Pooling]].
+  a process — see [[Connection_Pooling]].
 - Default memory settings are conservative for a
   dedicated box; tune `shared_buffers` and
   `work_mem`.
 - Require SSL once the database is not on the same host —
-  [[Encryption in Transit]].
+  [[Encryption_in_Transit]].
 
 ## Related
 
-[[SQLite]] · [[Relational Databases]] ·
-[[Database Backups]] · [[Connection Pooling]] ·
-[[PgBouncer]] · [[Read Replicas]] ·
-[[Replication Lag]] · [[Hot Partition]] ·
-[[Split Brain]] ·
+[[SQLite]] · [[Relational_Databases]] ·
+[[Database_Backups]] · [[Connection_Pooling]] ·
+[[PgBouncer]] · [[Read_Replicas]] ·
+[[Replication_Lag]] · [[Hot_Partition]] ·
+[[Split_Brain]] ·
 [[pgvector]]
 
 ## Sources

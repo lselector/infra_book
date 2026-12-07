@@ -40,4 +40,4 @@ Source: <https://platform.claude.com/docs/en/build-with-claude/context-windows.m
 
 ## Related pages
 
-[[Claude API]]
+[[Claude_API]]

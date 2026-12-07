@@ -37,4 +37,4 @@ Source: <https://platform.claude.com/docs/en/about-claude/models/overview.md>
 
 ## Related pages
 
-[[Claude API]] · [[Claude Code]]
+[[Claude_API]] · [[Claude_Code]]

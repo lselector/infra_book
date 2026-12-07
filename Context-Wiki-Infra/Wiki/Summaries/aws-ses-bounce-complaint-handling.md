@@ -47,4 +47,4 @@ Source: <https://docs.aws.amazon.com/ses/latest/dg/send-email-concepts-deliverab
 
 ## Related pages
 
-[[Amazon SES]] · [[Authentication]] · [[Email Deliverability]] · [[HTTP]]
+[[Amazon_SES]] · [[Authentication]] · [[Email_Deliverability]] · [[HTTP]]

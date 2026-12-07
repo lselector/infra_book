@@ -31,4 +31,4 @@ Source: <https://docs.hetzner.com/cloud/servers/getting-started/creating-a-serve
 
 ## Related pages
 
-[[Authentication]] · [[Hetzner Cloud]]
+[[Authentication]] · [[Hetzner_Cloud]]

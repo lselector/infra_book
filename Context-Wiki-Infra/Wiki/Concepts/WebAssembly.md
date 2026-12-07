@@ -39,7 +39,7 @@ faster to use.
 
 **Not smaller.** A "hello world" Rust/Wasm bundle starts
 in the hundreds of kilobytes before you optimise. Against
-[[Core Web Vitals]], that is a real cost you must earn
+[[Core_Web_Vitals]], that is a real cost you must earn
 back with real computation.
 
 ## What it means for infrastructure — the good part
@@ -60,8 +60,8 @@ For [[Rust]]: [[wasm-bindgen]] generates the JS glue,
 write the whole UI in Rust. Serve `.wasm` with
 `Content-Type: application/wasm`, `Cache-Control:
 immutable`, and a hashed filename
-([[Cache Busting]]) — it is a static asset like any
-other, so it lives happily on [[Cloudflare Pages]].
+([[Cache_Busting]]) — it is a static asset like any
+other, so it lives happily on [[Cloudflare_Pages]].
 
 Beyond the browser, the same binaries run on edge
 runtimes (Cloudflare Workers) — the reason a Worker can
@@ -70,9 +70,9 @@ start in under a millisecond.
 ## Related
 
 [[Rust]] · [[wasm-bindgen]] · [[Leptos]] ·
-[[Core Web Vitals]] · [[Backend-Free Interactivity]] ·
-[[Service Worker]] · [[Progressive Web App]] ·
-[[Cloudflare Pages]] · [[Cache Busting]]
+[[Core_Web_Vitals]] · [[Backend-Free_Interactivity]] ·
+[[Service_Worker]] · [[Progressive_Web_App]] ·
+[[Cloudflare_Pages]] · [[Cache_Busting]]
 
 ## Sources
 

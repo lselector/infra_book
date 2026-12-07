@@ -35,4 +35,4 @@ Source: <https://docs.docker.com/compose/how-tos/production/>
 
 ## Related pages
 
-[[Docker]] · [[Docker Compose]]
+[[Docker]] · [[Docker_Compose]]

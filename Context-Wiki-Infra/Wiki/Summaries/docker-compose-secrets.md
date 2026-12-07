@@ -37,4 +37,4 @@ Source: <https://docs.docker.com/compose/how-tos/use-secrets/>
 
 ## Related pages
 
-[[Docker]] · [[Docker Compose]]
+[[Docker]] · [[Docker_Compose]]

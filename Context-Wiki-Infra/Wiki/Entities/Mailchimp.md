@@ -15,9 +15,9 @@ audiences and automations.
 ## Why it appears here
 
 Two reasons. It is a direct alternative to [[AWeber]] at
-rung 4 of [[The Ladder]], and its help documentation is
+rung 4 of [[The_Ladder]], and its help documentation is
 the clearest public explanation of the mechanics that
-apply to every provider — [[Double Opt-In]], embedded
+apply to every provider — [[Double_Opt-In]], embedded
 sign-up forms, and hosted landing pages.
 
 ## What you get
@@ -32,12 +32,12 @@ sign-up forms, and hosted landing pages.
 Pricing is per contact and rises steadily as the list
 grows, including unengaged contacts. Prune inactive
 subscribers — it lowers cost and improves
-[[Email Deliverability]] at the same time.
+[[Email_Deliverability]] at the same time.
 
 ## Related
 
-[[Landing Page Email Capture]] · [[Double Opt-In]] ·
-[[Autoresponder Sequence]] · [[AWeber]]
+[[Landing_Page_Email_Capture]] · [[Double_Opt-In]] ·
+[[Autoresponder_Sequence]] · [[AWeber]]
 
 ## Sources
 

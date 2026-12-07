@@ -32,4 +32,4 @@ Source: <https://www.aicpa-cima.com/topic/audit-assurance/audit-and-assurance-gr
 
 ## Related pages
 
-[[SOC 2]]
+[[SOC_2]]

@@ -40,4 +40,4 @@ Source: <https://learn.microsoft.com/en-us/azure/key-vault/general/overview>
 
 ## Related pages
 
-[[Authentication]] · [[Authorization]] · [[Azure Key Vault]] · [[Least Privilege]] · [[Secrets Management]]
+[[Authentication]] · [[Authorization]] · [[Azure_Key_Vault]] · [[Least_Privilege]] · [[Secrets_Management]]

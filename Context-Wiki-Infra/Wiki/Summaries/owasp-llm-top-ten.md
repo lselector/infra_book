@@ -45,4 +45,4 @@ Source: <https://genai.owasp.org/llm-top-10/>
 
 ## Related pages
 
-[[OWASP]] · [[OWASP Top 10]] · [[OWASP Top 10 for LLM Applications]] · [[Prompt Injection]]
+[[OWASP]] · [[OWASP_Top_10]] · [[OWASP_Top_10_for_LLM_Applications]] · [[Prompt_Injection]]

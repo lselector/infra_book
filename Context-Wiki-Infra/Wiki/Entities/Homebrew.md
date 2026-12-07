@@ -39,13 +39,13 @@ brew install coreutils diffutils       # optional
   respect `.gitignore`.
 - `coreutils` / `diffutils` — GNU versions of the BSD
   tools macOS ships, so scripts behave the same locally
-  as on [[Ubuntu Server]].
+  as on [[Ubuntu_Server]].
 
 ## Formulae and casks
 
 - `brew install <name>` — command-line software.
 - `brew install --cask <name>` — GUI applications
-  ([[iTerm2]], [[Visual Studio Code]], [[Zed]],
+  ([[iTerm2]], [[Visual_Studio_Code]], [[Zed]],
   [[Bitwarden]] all install this way).
 - `brew services start <name>` — run [[PostgreSQL]] or
   [[Redis]] locally as a background service.
@@ -71,9 +71,9 @@ brew list        # what you actually have
 
 ## Related
 
-[[Development Setup]] · [[uv]] · [[just]] ·
-[[GNU Make]] · [[iTerm2]] · [[Bash]] ·
-[[Ubuntu Server]]
+[[Development_Setup]] · [[uv]] · [[just]] ·
+[[GNU_Make]] · [[iTerm2]] · [[Bash]] ·
+[[Ubuntu_Server]]
 
 ## Sources
 

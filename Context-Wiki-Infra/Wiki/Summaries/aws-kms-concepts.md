@@ -36,4 +36,4 @@ Source: <https://docs.aws.amazon.com/kms/latest/developerguide/concepts.html>
 
 ## Related pages
 
-[[AWS CloudTrail]] · [[AWS KMS]] · [[Amazon S3]] · [[Encryption at Rest]] · [[Envelope Encryption]] · [[HTTP]] · [[Key Rotation]]
+[[AWS_CloudTrail]] · [[AWS_KMS]] · [[Amazon_S3]] · [[Encryption_at_Rest]] · [[Envelope_Encryption]] · [[HTTP]] · [[Key_Rotation]]

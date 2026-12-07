@@ -48,4 +48,4 @@ Source: <https://martinfowler.com/articles/feature-toggles.html>
 
 ## Related pages
 
-[[HTTP]] · [[Infrastructure as Code]] · [[Render]]
+[[HTTP]] · [[Infrastructure_as_Code]] · [[Render]]

@@ -48,4 +48,4 @@ Source: <https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_She
 
 ## Related pages
 
-[[Authentication]] · [[Authorization]] · [[HTTP]] · [[Monitoring and Alerting]] · [[Multi-Factor Authentication]] · [[OWASP]]
+[[Authentication]] · [[Authorization]] · [[HTTP]] · [[Monitoring_and_Alerting]] · [[Multi-Factor_Authentication]] · [[OWASP]]

@@ -37,4 +37,4 @@ Source: <https://developers.cloudflare.com/dns/manage-dns-records/how-to/email-r
 
 ## Related pages
 
-[[Authentication]] · [[Authorization]] · [[Cloudflare]] · [[Cloudflare DNS]] · [[Email Authentication]]
+[[Authentication]] · [[Authorization]] · [[Cloudflare]] · [[Cloudflare_DNS]] · [[Email_Authentication]]

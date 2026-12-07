@@ -35,4 +35,4 @@ Source: <https://docs.aws.amazon.com/ses/latest/dg/monitor-using-event-publishin
 
 ## Related pages
 
-[[Amazon SES]]
+[[Amazon_SES]]

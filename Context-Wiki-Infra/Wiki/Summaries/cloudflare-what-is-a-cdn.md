@@ -40,4 +40,4 @@ Source: <https://www.cloudflare.com/learning/cdn/what-is-a-cdn/>
 
 ## Related pages
 
-[[Authentication]] · [[Cloudflare]] · [[Content Delivery Network]] · [[Load Balancing]]
+[[Authentication]] · [[Cloudflare]] · [[Content_Delivery_Network]] · [[Load_Balancing]]

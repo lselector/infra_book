@@ -11,7 +11,7 @@ timestamp: "2026-07-28T00:00:00Z"
 
 A DataFrame library written in [[Rust]], with Python,
 Rust, R and NodeJS bindings. Columnar
-([[Apache Arrow]]), multi-threaded by default, and lazy
+([[Apache_Arrow]]), multi-threaded by default, and lazy
 when you ask it to be.
 
 ```python
@@ -44,7 +44,7 @@ not have to climb.
 - **vs [[DuckDB]]** — much the same performance class.
   Choose by taste: method chains or SQL. They interoperate
   through Arrow at no copy cost.
-- **vs [[Apache Spark]]** — no cluster, no shuffle, no
+- **vs [[Apache_Spark]]** — no cluster, no shuffle, no
   start-up. Until the data does not fit, this wins.
 
 ## Watch out for
@@ -61,8 +61,8 @@ not have to climb.
 ## Related
 
 [[DataFrames]] · [[pandas]] · [[DuckDB]] ·
-[[Apache Arrow]] · [[Rust]] · [[Apache Spark]] ·
-[[Distributed Data Processing]] · [[uv]]
+[[Apache_Arrow]] · [[Rust]] · [[Apache_Spark]] ·
+[[Distributed_Data_Processing]] · [[uv]]
 
 ## Sources
 

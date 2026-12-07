@@ -35,4 +35,4 @@ Source: <https://docs.aws.amazon.com/ses/latest/dg/send-email-authentication-dma
 
 ## Related pages
 
-[[Amazon SES]] · [[Authentication]] · [[Email Authentication]]
+[[Amazon_SES]] · [[Authentication]] · [[Email_Authentication]]

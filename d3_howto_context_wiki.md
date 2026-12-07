@@ -20,8 +20,8 @@ Your-Context-Wiki/
 ├── Raw/                       # Immutable source files (web scrapes, transcripts, raw API data)
 │
 ├── Wiki/                      # The Compounding Knowledge Base (Managed by the AI Librarian)
-│   ├── Concepts/              # Broad topic overviews (e.g., [[Machine Learning]])
-│   ├── Entities/              # Specific elements (e.g., [[OpenAI]], [[Wes Roth]])
+│   ├── Concepts/              # Broad topic overviews (e.g., [[Machine_Learning]])
+│   ├── Entities/              # Specific elements (e.g., [[OpenAI]], [[Wes_Roth]])
 │   └── Summaries/             # AI-generated cliff notes and metadata summaries of Raw documents
 │
 ├── Dashboards/                # Actionable visualization layers
@@ -107,7 +107,7 @@ conversion tutorial.
 3. **Structure the body** with headings like
    `# Schema`, `# Examples`, `# Citations`.
 4. **Interlink** related concepts with wiki links
-   (`[[Entity Name]]`) so the files form a navigable
+   (`[[Entity_Name]]`) so the files form a navigable
    graph (see Section 5).
 5. **Update `Dashboards/Index.md`** so both humans and
    agents can start broad and drill down.
@@ -131,7 +131,7 @@ You are the automated curator of this local-first Context-Wiki. Your primary obj
 ## Core Directives
 1. **Source Immutability:** Never modify or delete files inside the `Raw/` directory. They are legal source truths.
 2. **Flat Hierarchy Enforcement:** When creating new knowledge notes, always save them directly into `Wiki/Concepts/` or `Wiki/Entities/`. Never create nested subfolders.
-3. **Bi-Directional Linking:** Every time you create or modify a file, you must actively link relevant keywords to their respective pages using wiki syntax: `[[Entity Name]]` or `[[Concept Name]]`.
+3. **Bi-Directional Linking:** Every time you create or modify a file, you must actively link relevant keywords to their respective pages using wiki syntax: `[[Entity_Name]]` or `[[Concept_Name]]`.
 4. **The Ripple Update Routine:** When parsing a new document, determine if it alters existing knowledge. If a new note mentions an existing entity, open that entity's file and update its context or add a cross-reference back to the new data.
 
 ## Processing Pipeline
@@ -153,7 +153,7 @@ Relationships are established organically through links, turning your text files
 * Use standard wiki links: `[[OpenAI]]`.
 * To link a text string to a page with a different name, use the pipe operator: `[[OpenAI|The parent entity of ChatGPT]]`.
 
-### Example of a Connected Note (`Wiki/Entities/Andre Karpathy.md`)
+### Example of a Connected Note (`Wiki/Entities/Andre_Karpathy.md`)
 
 ```markdown
 # Andre Karpathy

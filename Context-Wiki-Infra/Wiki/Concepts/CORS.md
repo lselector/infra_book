@@ -25,7 +25,7 @@ responding server opts in with headers.
 ## Why it matters here
 
 It is the first thing that breaks in a
-[[Single Page Application and API]] setup, because the
+[[Single_Page_Application_and_API]] setup, because the
 static frontend and the API are on different origins by
 design. It is not an attack you are seeing; it is the
 browser doing its job.
@@ -40,8 +40,8 @@ browser doing its job.
 
 ## Related
 
-[[Single Page Application and API]] · [[HTTP]] ·
-[[Security Headers]] · [[Authorization]]
+[[Single_Page_Application_and_API]] · [[HTTP]] ·
+[[Security_Headers]] · [[Authorization]]
 
 ## Sources
 

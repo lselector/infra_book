@@ -38,4 +38,4 @@ Source: <https://cloud.google.com/kms/docs/envelope-encryption>
 
 ## Related pages
 
-[[Envelope Encryption]] · [[Google Cloud KMS]] · [[Key Rotation]]
+[[Envelope_Encryption]] · [[Google_Cloud_KMS]] · [[Key_Rotation]]

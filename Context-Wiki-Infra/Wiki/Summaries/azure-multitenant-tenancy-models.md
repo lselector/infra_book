@@ -45,4 +45,4 @@ Source: <https://learn.microsoft.com/en-us/azure/architecture/guide/multitenant/
 
 ## Related pages
 
-[[Authorization]] · [[Infrastructure as Code]] · [[Message Queues]]
+[[Authorization]] · [[Infrastructure_as_Code]] · [[Message_Queues]]

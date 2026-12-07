@@ -42,4 +42,4 @@ Source: <https://platform.claude.com/docs/en/api/rate-limits.md>
 
 ## Related pages
 
-[[Claude API]] · [[Rate Limiting]]
+[[Claude_API]] · [[Rate_Limiting]]

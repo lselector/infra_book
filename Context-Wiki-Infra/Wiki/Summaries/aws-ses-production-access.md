@@ -31,4 +31,4 @@ Source: <https://docs.aws.amazon.com/ses/latest/dg/request-production-access.htm
 
 ## Related pages
 
-[[Amazon EC2]] · [[Amazon SES]] · [[Authorization]] · [[Transactional Email]]
+[[Amazon_EC2]] · [[Amazon_SES]] · [[Authorization]] · [[Transactional_Email]]

@@ -38,4 +38,4 @@ Source: <https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps/Manif
 
 ## Related pages
 
-[[Progressive Web App]] · [[Web App Manifest]]
+[[Progressive_Web_App]] · [[Web_App_Manifest]]

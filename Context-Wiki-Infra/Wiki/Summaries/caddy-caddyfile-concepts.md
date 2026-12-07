@@ -44,4 +44,4 @@ Source: <https://caddyserver.com/docs/caddyfile/concepts>
 
 ## Related pages
 
-[[Authentication]] · [[Caddy]] · [[Cloudflare]] · [[HTTP]] · [[Load Balancing]] · [[Reverse Proxy]] · [[systemd]]
+[[Authentication]] · [[Caddy]] · [[Cloudflare]] · [[HTTP]] · [[Load_Balancing]] · [[Reverse_Proxy]] · [[systemd]]

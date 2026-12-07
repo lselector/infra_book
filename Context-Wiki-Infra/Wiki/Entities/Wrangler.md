@@ -20,7 +20,7 @@ npx wrangler pages deploy ./website \
 ```
 
 That single line is the deploy step of a
-[[Static Build Pipeline]]. `npx` avoids a global install;
+[[Static_Build_Pipeline]]. `npx` avoids a global install;
 `--commit-dirty` suppresses the prompt when deploying a
 working tree that has uncommitted changes.
 
@@ -36,7 +36,7 @@ working tree that has uncommitted changes.
 
 `wrangler login` for interactive use; a scoped API token
 in `CLOUDFLARE_API_TOKEN` for CI. Scope the token to the
-one project — see [[Least Privilege]].
+one project — see [[Least_Privilege]].
 
 ## Watch out for
 
@@ -46,10 +46,10 @@ release.
 
 ## Related
 
-[[Cloudflare Pages]] · [[Static Build Pipeline]] ·
-[[Continuous Integration and Delivery]] ·
-[[Secrets Management]] · [[Cloudflare Workers]] ·
-[[Deployment Strategies]]
+[[Cloudflare_Pages]] · [[Static_Build_Pipeline]] ·
+[[Continuous_Integration_and_Delivery]] ·
+[[Secrets_Management]] · [[Cloudflare_Workers]] ·
+[[Deployment_Strategies]]
 
 ## Sources
 

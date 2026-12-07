@@ -40,4 +40,4 @@ Source: <https://developers.cloudflare.com/dns/manage-dns-records/how-to/create-
 
 ## Related pages
 
-[[Cloudflare]] · [[Cloudflare DNS]] · [[DNS Record Types]] · [[HTTP]]
+[[Cloudflare]] · [[Cloudflare_DNS]] · [[DNS_Record_Types]] · [[HTTP]]

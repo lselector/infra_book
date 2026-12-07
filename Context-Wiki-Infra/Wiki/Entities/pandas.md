@@ -55,16 +55,16 @@ one library that connects to everything, this is it.
 - You would rather write SQL, or need out-of-core joins:
   [[DuckDB]] — and it reads pandas DataFrames in place.
 - Genuinely does not fit on one machine:
-  [[Apache Spark]] (see [[Distributed Data Processing]]
+  [[Apache_Spark]] (see [[Distributed_Data_Processing]]
   before believing that).
 
-All of them share the [[Apache Arrow]] memory format, so
+All of them share the [[Apache_Arrow]] memory format, so
 the move is incremental rather than a rewrite.
 
 ## Related
 
 [[DataFrames]] · [[Polars]] · [[DuckDB]] ·
-[[Apache Arrow]] · [[uv]] · [[Apache Spark]]
+[[Apache_Arrow]] · [[uv]] · [[Apache_Spark]]
 
 ## Sources
 

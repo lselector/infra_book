@@ -34,14 +34,14 @@ sink and shows it.
 ## Where it sits
 
 Static analysis (SAST) complements the dynamic scanning of
-[[OWASP ZAP]] (DAST) and the dependency work of
+[[OWASP_ZAP]] (DAST) and the dependency work of
 [[Dependabot]]. Different tools, different blind spots —
-all three are part of [[Security Testing]].
+all three are part of [[Security_Testing]].
 
 ## Related
 
-[[Security Testing]] · [[Dependabot]] · [[OWASP ZAP]] ·
-[[GitHub Actions]] · [[OWASP Top 10]]
+[[Security_Testing]] · [[Dependabot]] · [[OWASP_ZAP]] ·
+[[GitHub_Actions]] · [[OWASP_Top_10]]
 
 ## Sources
 

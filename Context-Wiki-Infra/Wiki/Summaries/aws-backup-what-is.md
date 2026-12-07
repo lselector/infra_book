@@ -47,4 +47,4 @@ Source: <https://docs.aws.amazon.com/aws-backup/latest/devguide/whatisbackup.htm
 
 ## Related pages
 
-[[AWS Backup]] · [[AWS CloudTrail]] · [[Amazon EC2]] · [[Amazon RDS]] · [[Amazon S3]] · [[Kubernetes]]
+[[AWS_Backup]] · [[AWS_CloudTrail]] · [[Amazon_EC2]] · [[Amazon_RDS]] · [[Amazon_S3]] · [[Kubernetes]]

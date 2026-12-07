@@ -48,4 +48,4 @@ Source: <https://caddyserver.com/docs/automatic-https>
 
 ## Related pages
 
-[[ACME Protocol]] · [[Automatic HTTPS]] · [[Caddy]] · [[Cloudflare]] · [[HTTP]] · [[Key Rotation]] · [[Let's Encrypt]] · [[Rate Limiting]]
+[[ACME_Protocol]] · [[Automatic_HTTPS]] · [[Caddy]] · [[Cloudflare]] · [[HTTP]] · [[Key_Rotation]] · [[Let_s_Encrypt]] · [[Rate_Limiting]]

@@ -15,7 +15,7 @@ documentation.
 
 ## Why it appears here
 
-It is the backend in rung 5 of [[The Ladder]]: quick to
+It is the backend in rung 5 of [[The_Ladder]]: quick to
 write, fast enough by a wide margin for a small
 application, and it produces interactive API docs for free
 — which matters when the API is the product.
@@ -37,14 +37,14 @@ exposed directly.
 
 - Worker count. Too many processes on a small box exhaust
   memory and [[PostgreSQL]] connections — see
-  [[Connection Pooling]].
+  [[Connection_Pooling]].
 - Blocking calls inside `async def` handlers stall the
   event loop; use `def` handlers for synchronous work.
 
 ## Related
 
-[[Monolithic Web App]] · [[Caddy]] · [[systemd]] ·
-[[Single Page Application and API]] · [[Django]]
+[[Monolithic_Web_App]] · [[Caddy]] · [[systemd]] ·
+[[Single_Page_Application_and_API]] · [[Django]]
 
 ## Sources
 

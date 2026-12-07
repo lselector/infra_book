@@ -44,4 +44,4 @@ Source: <https://docs.github.com/en/actions/how-tos/write-workflows/choose-what-
 
 ## Related pages
 
-[[Dependabot]] · [[GitHub Actions]]
+[[Dependabot]] · [[GitHub_Actions]]

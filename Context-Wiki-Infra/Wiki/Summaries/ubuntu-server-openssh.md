@@ -41,4 +41,4 @@ Source: <https://documentation.ubuntu.com/server/how-to/security/openssh-server/
 
 ## Related pages
 
-[[Authentication]] · [[HTTP]] · [[Ubuntu Server]]
+[[Authentication]] · [[HTTP]] · [[Ubuntu_Server]]

@@ -48,4 +48,4 @@ Source: <https://owasp.org/www-project-application-security-verification-standar
 
 ## Related pages
 
-[[GitHub Actions]] · [[OWASP]] · [[Security Testing]]
+[[GitHub_Actions]] · [[OWASP]] · [[Security_Testing]]

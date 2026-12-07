@@ -38,4 +38,4 @@ Source: <https://developers.cloudflare.com/turnstile/>
 
 ## Related pages
 
-[[Cloudflare]] · [[Cloudflare Turnstile]]
+[[Cloudflare]] · [[Cloudflare_Turnstile]]

@@ -48,4 +48,4 @@ Source: <https://cloud.google.com/kms/docs/hsm>
 
 ## Related pages
 
-[[Authorization]] · [[Encryption at Rest]] · [[HTTP]] · [[Hardware Security Module]] · [[Key Rotation]] · [[Node.js]]
+[[Authorization]] · [[Encryption_at_Rest]] · [[HTTP]] · [[Hardware_Security_Module]] · [[Key_Rotation]] · [[Node.js]]

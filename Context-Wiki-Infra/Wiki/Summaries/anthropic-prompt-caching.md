@@ -48,4 +48,4 @@ Source: <https://platform.claude.com/docs/en/build-with-claude/prompt-caching.md
 
 ## Related pages
 
-[[Claude API]] · [[Render]]
+[[Claude_API]] · [[Render]]

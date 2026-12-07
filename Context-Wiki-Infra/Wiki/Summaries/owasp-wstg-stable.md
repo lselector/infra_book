@@ -45,4 +45,4 @@ Source: <https://owasp.org/www-project-web-security-testing-guide/stable/>
 
 ## Related pages
 
-[[Authentication]] · [[Authorization]] · [[HTTP]] · [[OWASP]] · [[Penetration Testing]] · [[PostgreSQL]] · [[Security Testing]]
+[[Authentication]] · [[Authorization]] · [[HTTP]] · [[OWASP]] · [[Penetration_Testing]] · [[PostgreSQL]] · [[Security_Testing]]

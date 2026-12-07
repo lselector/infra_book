@@ -36,13 +36,13 @@ for macOS. `brew install --cask iterm2`.
 Ghostty, WezTerm, Alacritty and Kitty are all fast,
 GPU-accelerated and cross-platform; on Linux use your
 desktop's terminal or Kitty; on Windows use Windows
-Terminal with [[Windows Subsystem for Linux]]. Any of
+Terminal with [[Windows_Subsystem_for_Linux]]. Any of
 them is fine — the terminal is a means to [[Bash]].
 
 ## Related
 
-[[Development Setup]] · [[Bash]] · [[Homebrew]] ·
-[[SSH Key Authentication]]
+[[Development_Setup]] · [[Bash]] · [[Homebrew]] ·
+[[SSH_Key_Authentication]]
 
 ## Sources
 

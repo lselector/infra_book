@@ -35,4 +35,4 @@ Source: <https://cloud.google.com/kms/docs/key-rotation>
 
 ## Related pages
 
-[[Google Cloud KMS]] · [[Key Rotation]]
+[[Google_Cloud_KMS]] · [[Key_Rotation]]

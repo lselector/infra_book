@@ -38,4 +38,4 @@ Source: <https://docs.aws.amazon.com/ses/latest/dg/mail-from.html>
 
 ## Related pages
 
-[[Amazon SES]] · [[Authentication]] · [[HTTP]]
+[[Amazon_SES]] · [[Authentication]] · [[HTTP]]

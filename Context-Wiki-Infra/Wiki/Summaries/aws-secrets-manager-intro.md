@@ -34,4 +34,4 @@ Source: <https://docs.aws.amazon.com/secretsmanager/latest/userguide/intro.html>
 
 ## Related pages
 
-[[AWS CloudTrail]] · [[AWS KMS]] · [[AWS Lambda]] · [[AWS Secrets Manager]] · [[Amazon EC2]] · [[Amazon S3]]
+[[AWS_CloudTrail]] · [[AWS_KMS]] · [[AWS_Lambda]] · [[AWS_Secrets_Manager]] · [[Amazon_EC2]] · [[Amazon_S3]]

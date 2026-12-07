@@ -48,4 +48,4 @@ Source: <https://platform.claude.com/docs/en/build-with-claude/batch-processing.
 
 ## Related pages
 
-[[Claude API]] · [[HTTP]]
+[[Claude_API]] · [[HTTP]]

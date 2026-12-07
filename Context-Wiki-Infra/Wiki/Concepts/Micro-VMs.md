@@ -28,20 +28,20 @@ using it.
 | Virtual machine | 30–60 s | Hardware, strongest |
 | **Micro-VM** ([[Firecracker]]) | **~125 ms** | Hardware, strongest |
 | Container ([[Docker]]) | 0.5–2 s | Kernel namespaces |
-| V8 isolate ([[Cloudflare Workers]]) | **< 5 ms** | Language runtime |
+| V8 isolate ([[Cloudflare_Workers]]) | **< 5 ms** | Language runtime |
 | Warm process | 0 ms | None |
 
 Reading down the table, start time improves and isolation
 weakens. Micro-VMs are notable because they are the only
 row that gets both: a full kernel per tenant, at
-container-like speed. That is why [[AWS Lambda]],
-[[AWS Fargate]] and [[Fly.io]] are built on them.
+container-like speed. That is why [[AWS_Lambda]],
+[[AWS_Fargate]] and [[Fly.io]] are built on them.
 
 ## What it buys you
 
 - **Scale to zero honestly.** Idle costs nothing, and the
   first request after idle is still fast enough to serve
-  ([[Cold Starts]]).
+  ([[Cold_Starts]]).
 - **Per-request or per-tenant isolation.** Untrusted code
   — customer builds, AI-generated code, user plugins —
   can have its own kernel, which containers cannot offer.
@@ -55,8 +55,8 @@ container-like speed. That is why [[AWS Lambda]],
 
 You mostly *consume* this rather than run it. It is the
 implementation underneath serverless platforms
-([[Serverless Architecture]]) and the reason
-[[Cloudflare Workers]], [[Google Cloud Run]] and
+([[Serverless_Architecture]]) and the reason
+[[Cloudflare_Workers]], [[Google_Cloud_Run]] and
 [[Fly.io]] machines can sit at zero and wake on a
 request. Running [[Firecracker]] yourself is worth it
 only when multi-tenant isolation is the product — a CI
@@ -67,7 +67,7 @@ function-as-a-service platform of your own.
 
 - **Fast start is not stateless.** The application still
   has to reconnect to the database on every cold start;
-  see [[Connection Pooling]] and [[PgBouncer]] for why
+  see [[Connection_Pooling]] and [[PgBouncer]] for why
   thousands of short-lived instances are hard on
   [[PostgreSQL]].
 - **Boot time is not the whole latency.** 125ms to boot
@@ -80,12 +80,12 @@ function-as-a-service platform of your own.
 
 ## Related
 
-[[Serverless Architecture]] · [[Cold Starts]] ·
-[[Firecracker]] · [[Cloudflare Workers]] ·
-[[Google Cloud Run]] · [[AWS Lambda]] ·
-[[AWS Fargate]] · [[Fly.io]] · [[Docker]] ·
-[[Containers in Production]] · [[WebAssembly]] ·
-[[Cost Control]]
+[[Serverless_Architecture]] · [[Cold_Starts]] ·
+[[Firecracker]] · [[Cloudflare_Workers]] ·
+[[Google_Cloud_Run]] · [[AWS_Lambda]] ·
+[[AWS_Fargate]] · [[Fly.io]] · [[Docker]] ·
+[[Containers_in_Production]] · [[WebAssembly]] ·
+[[Cost_Control]]
 
 ## Sources
 

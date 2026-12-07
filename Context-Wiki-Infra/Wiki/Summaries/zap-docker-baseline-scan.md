@@ -38,4 +38,4 @@ Source: <https://www.zaproxy.org/docs/docker/baseline-scan/>
 
 ## Related pages
 
-[[Authentication]] · [[Docker]] · [[HTTP]] · [[OWASP]] · [[OWASP ZAP]]
+[[Authentication]] · [[Docker]] · [[HTTP]] · [[OWASP]] · [[OWASP_ZAP]]

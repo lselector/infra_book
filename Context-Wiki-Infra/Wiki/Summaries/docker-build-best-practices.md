@@ -48,4 +48,4 @@ Source: <https://docs.docker.com/build/building/best-practices/>
 
 ## Related pages
 
-[[Cache Busting]] · [[Docker]] · [[Docker Build Cache]] · [[GitHub Actions]] · [[Nginx]] · [[Visual Studio Code]]
+[[Cache_Busting]] · [[Docker]] · [[Docker_Build_Cache]] · [[GitHub_Actions]] · [[Nginx]] · [[Visual_Studio_Code]]

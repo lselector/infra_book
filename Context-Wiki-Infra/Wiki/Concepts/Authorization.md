@@ -27,17 +27,17 @@ object.
 
 ## Why it matters here
 
-In [[Multi-Tenant SaaS]] this is the control that stops
+In [[Multi-Tenant_SaaS]] this is the control that stops
 one customer reading another's data. Enforce the tenant
 filter in a single query layer that fails closed, and test
 it deliberately.
 
 ## Related
 
-[[Authentication]] · [[Least Privilege]] ·
-[[Multi-Tenant SaaS]] · [[Security Testing]] ·
-[[Access Review]] ·
-[[Tool Calling]] · [[Prompt Injection]]
+[[Authentication]] · [[Least_Privilege]] ·
+[[Multi-Tenant_SaaS]] · [[Security_Testing]] ·
+[[Access_Review]] ·
+[[Tool_Calling]] · [[Prompt_Injection]]
 
 ## Sources
 

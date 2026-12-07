@@ -33,10 +33,10 @@ from your repository.
 
 ## Related
 
-[[Managed PaaS]] · [[Render]] · [[Railway]] ·
-[[Containers in Production]] · [[Micro-VMs]] ·
-[[Firecracker]] · [[Cold Starts]] ·
-[[Google Cloud Run]]
+[[Managed_PaaS]] · [[Render]] · [[Railway]] ·
+[[Containers_in_Production]] · [[Micro-VMs]] ·
+[[Firecracker]] · [[Cold_Starts]] ·
+[[Google_Cloud_Run]]
 
 ## Sources
 

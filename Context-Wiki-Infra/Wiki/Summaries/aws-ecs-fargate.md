@@ -37,4 +37,4 @@ Source: <https://docs.aws.amazon.com/AmazonECS/latest/developerguide/AWS_Fargate
 
 ## Related pages
 
-[[AWS Fargate]] · [[Amazon EC2]] · [[HTTP]] · [[Load Balancing]]
+[[AWS_Fargate]] · [[Amazon_EC2]] · [[HTTP]] · [[Load_Balancing]]

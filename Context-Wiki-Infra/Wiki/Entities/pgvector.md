@@ -15,7 +15,7 @@ neighbour indexes. Embeddings live in an ordinary table,
 beside the row they describe, queried with ordinary SQL.
 
 For a small SaaS adding
-[[Retrieval-Augmented Generation]], this is almost always
+[[Retrieval-Augmented_Generation]], this is almost always
 the right answer: no second datastore to run, back up,
 secure and keep in sync.
 
@@ -41,7 +41,7 @@ distance operator (`<=>` cosine, `<->` L2, `<#>` inner
 product) and a `LIMIT`. Crucially, the tenant filter is
 just another `WHERE` clause in the same query — the thing
 a separate vector database makes awkward, and the thing
-that most needs to be right ([[Multi-Tenant SaaS]]).
+that most needs to be right ([[Multi-Tenant_SaaS]]).
 
 ## Index choice
 
@@ -63,26 +63,26 @@ rather than trusting a benchmark.
   model produced each row.
 - **Storage adds up.** 1536 floats is ~6 KB per row
   before the index; a million chunks is a real disk and
-  memory bill ([[Cost Control]]).
+  memory bill ([[Cost_Control]]).
 - **Index build wants memory.** Watch
   `maintenance_work_mem` on a small VPS
-  ([[One-Box Deployment]]).
+  ([[One-Box_Deployment]]).
 - **It is not a search engine on its own.** Combine with
   PostgreSQL full-text search for names, codes and exact
   strings; pure vector search is bad at identifiers.
 - **Managed availability varies.** Most hosted Postgres
   offerings include it now, but check before committing
-  ([[Amazon RDS]], [[Managed PaaS]]).
+  ([[Amazon_RDS]], [[Managed_PaaS]]).
 - **Keep the source text**, not just the vector. You send
   the text to the model, and you cannot invert an
   embedding.
 
 ## Related
 
-[[Retrieval-Augmented Generation]] · [[PostgreSQL]] ·
-[[Multi-Tenant SaaS]] · [[AI Assistant Panel]] ·
-[[Relational Databases]] · [[Database Backups]] ·
-[[LLM API Integration]] · [[Anti-Patterns]]
+[[Retrieval-Augmented_Generation]] · [[PostgreSQL]] ·
+[[Multi-Tenant_SaaS]] · [[AI_Assistant_Panel]] ·
+[[Relational_Databases]] · [[Database_Backups]] ·
+[[LLM_API_Integration]] · [[Anti-Patterns]]
 
 ## Sources
 

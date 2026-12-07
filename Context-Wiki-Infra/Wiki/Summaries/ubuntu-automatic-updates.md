@@ -48,4 +48,4 @@ Source: <https://documentation.ubuntu.com/server/how-to/software/automatic-updat
 
 ## Related pages
 
-[[Authorization]] · [[HTTP]] · [[Ubuntu Server]] · [[Unattended Upgrades]] · [[systemd]]
+[[Authorization]] · [[HTTP]] · [[Ubuntu_Server]] · [[Unattended_Upgrades]] · [[systemd]]

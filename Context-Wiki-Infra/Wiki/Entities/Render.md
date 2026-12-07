@@ -19,7 +19,7 @@ and databases, driven from a connected Git repository.
 - Free static site hosting, and managed PostgreSQL when
   you need it.
 - Preview environments per pull request — see
-  [[Deployment Environments]].
+  [[Deployment_Environments]].
 
 ## Watch out for
 
@@ -31,8 +31,8 @@ and databases, driven from a connected Git repository.
 
 ## Related
 
-[[Managed PaaS]] · [[Fly.io]] · [[Railway]] ·
-[[Cost Control]]
+[[Managed_PaaS]] · [[Fly.io]] · [[Railway]] ·
+[[Cost_Control]]
 
 ## Sources
 

@@ -18,7 +18,7 @@ optional persistence, and microsecond latency.
   in-process dictionary cannot do.
 - **Sessions**, so any app instance can serve any user.
 - **Rate limiting** — atomic counters with expiry.
-- **A simple queue** for [[Message Queues]] work, with a
+- **A simple queue** for [[Message_Queues]] work, with a
   worker library on top.
 
 ## When to add it
@@ -40,10 +40,10 @@ or when the cache must survive a restart.
 
 ## Related
 
-[[Caching]] · [[Message Queues]] · [[RabbitMQ]] ·
-[[Linux Server Hardening]] · [[Cache Stampede]] ·
-[[Hot Partition]] · [[Queue Backlog]] ·
-[[Rate Limiting]]
+[[Caching]] · [[Message_Queues]] · [[RabbitMQ]] ·
+[[Linux_Server_Hardening]] · [[Cache_Stampede]] ·
+[[Hot_Partition]] · [[Queue_Backlog]] ·
+[[Rate_Limiting]]
 
 ## Sources
 

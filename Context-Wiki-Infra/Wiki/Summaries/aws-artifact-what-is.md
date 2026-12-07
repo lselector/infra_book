@@ -32,4 +32,4 @@ Source: <https://docs.aws.amazon.com/artifact/latest/ug/what-is-aws-artifact.htm
 
 ## Related pages
 
-[[AWS Artifact]] · [[SOC 2]] · [[Shared Responsibility Model]]
+[[AWS_Artifact]] · [[SOC_2]] · [[Shared_Responsibility_Model]]

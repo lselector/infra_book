@@ -33,7 +33,7 @@ WantedBy=multi-user.target
 
 `Restart=always` is the line that turns a crash into a
 blip. `User=app` keeps it off root, per
-[[Least Privilege]].
+[[Least_Privilege]].
 
 ## Why it matters here
 
@@ -45,17 +45,17 @@ deployment.
 ## Useful specifics
 
 - `EnvironmentFile` reads config without it entering the
-  repository — see [[Secrets Management]].
+  repository — see [[Secrets_Management]].
 - `LoadCredential` passes secrets to the process without
   exposing them in the environment.
 - `journalctl -u app -f` is your log stream, which
-  satisfies the [[Twelve-Factor App]] logging convention.
+  satisfies the [[Twelve-Factor_App]] logging convention.
 
 ## Related
 
-[[One-Box Deployment]] · [[Ubuntu Server]] ·
-[[Secrets Management]] · [[Caddy]] ·
-[[Monolithic Web App]]
+[[One-Box_Deployment]] · [[Ubuntu_Server]] ·
+[[Secrets_Management]] · [[Caddy]] ·
+[[Monolithic_Web_App]]
 
 ## Sources
 

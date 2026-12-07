@@ -42,4 +42,4 @@ Source: <https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps/Guide
 
 ## Related pages
 
-[[Web App Manifest]]
+[[Web_App_Manifest]]

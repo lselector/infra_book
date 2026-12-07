@@ -45,4 +45,4 @@ Source: <https://caddyserver.com/docs/running>
 
 ## Related pages
 
-[[Caddy]] · [[Docker]] · [[Docker Compose]] · [[HTTP]] · [[systemd]]
+[[Caddy]] · [[Docker]] · [[Docker_Compose]] · [[HTTP]] · [[systemd]]

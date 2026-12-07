@@ -17,7 +17,7 @@ laptop and a server.
 
 - Ends "works on my machine" as a category of problem.
 - Makes the runtime version explicit and pinned.
-- Is the unit that [[Docker Compose]], [[AWS Fargate]] and
+- Is the unit that [[Docker_Compose]], [[AWS_Fargate]] and
   [[Kubernetes]] all consume, so the work is portable.
 
 ## Building images that do not annoy you
@@ -27,7 +27,7 @@ laptop and a server.
 - Use a specific base tag, never `latest`.
 - Multi-stage builds so build tools stay out of the
   runtime image.
-- Run as a non-root user — [[Least Privilege]] applies
+- Run as a non-root user — [[Least_Privilege]] applies
   inside the container too.
 - Scan the image with [[Trivy]].
 
@@ -35,14 +35,14 @@ laptop and a server.
 
 Secrets baked into an image. They persist in the layer
 history even if a later layer removes them — see
-[[Secrets Management]].
+[[Secrets_Management]].
 
 ## Related
 
-[[Docker Compose]] · [[Containers in Production]] ·
-[[Kubernetes]] · [[Trivy]] · [[Container Images]] ·
-[[Docker Build Cache]] · [[BuildKit]] ·
-[[Micro-VMs]] · [[Google Cloud Run]]
+[[Docker_Compose]] · [[Containers_in_Production]] ·
+[[Kubernetes]] · [[Trivy]] · [[Container_Images]] ·
+[[Docker_Build_Cache]] · [[BuildKit]] ·
+[[Micro-VMs]] · [[Google_Cloud_Run]]
 
 ## Sources
 

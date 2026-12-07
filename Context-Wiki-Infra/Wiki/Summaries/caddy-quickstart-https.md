@@ -35,4 +35,4 @@ Source: <https://caddyserver.com/docs/quick-starts/https>
 
 ## Related pages
 
-[[Automatic HTTPS]] · [[Caddy]] · [[HTTP]] · [[Reverse Proxy]]
+[[Automatic_HTTPS]] · [[Caddy]] · [[HTTP]] · [[Reverse_Proxy]]

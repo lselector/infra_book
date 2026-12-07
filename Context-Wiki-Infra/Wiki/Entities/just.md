@@ -58,7 +58,7 @@ makes the file its own README.
 
 ## Why not make
 
-[[GNU Make]] is a build system: it compares file
+[[GNU_Make]] is a build system: it compares file
 timestamps and skips work it thinks is done. Used as a
 menu of project commands — which is what most
 `Makefile`s in web projects are — every one of its
@@ -85,7 +85,7 @@ for *that* job `just` is simply the better tool.
 Python functions rather than shell recipes. Pick by what
 the task is: a one-liner you want to name → `just`; a
 file that should only be rebuilt when its inputs change →
-[[GNU Make]]; something that needs loops, conditionals or
+[[GNU_Make]]; something that needs loops, conditionals or
 an SSH connection → [[Invoke]].
 
 ## Why it earns a place on the ladder
@@ -102,13 +102,13 @@ A `justfile` puts them in one committed file, so:
 - **CI runs exactly what you run.** The workflow calls
   `just test` and `just build`, so the pipeline cannot
   drift from the laptop
-  ([[Continuous Integration and Delivery]]).
-- **The [[Static Build Pipeline]] gets a front door.**
+  ([[Continuous_Integration_and_Delivery]]).
+- **The [[Static_Build_Pipeline]] gets a front door.**
   The numbered scripts stay as they are; `just build`
   names the order once, and `just deploy` means nobody
   runs stage 4 having skipped stage 1.
 - **Deploy steps stop being tribal knowledge**, which is
-  half of what [[Git-Driven Deployment]] is trying to
+  half of what [[Git-Driven_Deployment]] is trying to
   fix.
 
 ## Installing it
@@ -126,7 +126,7 @@ install alongside it.
 
 - **It is not a build system.** If you genuinely need
   incremental rebuilds based on file times, that is
-  [[GNU Make]], `ninja` or your language's own tool.
+  [[GNU_Make]], `ninja` or your language's own tool.
   `just` will happily run the slow thing every time.
 - **Recipes run with `sh` by default.** Set
   `set shell := ["bash", "-uc"]` if you rely on bash
@@ -137,19 +137,19 @@ install alongside it.
   confusion in recipes that also use `${}`.
 - **Keep secrets out of it.** `set dotenv-load` reads
   `.env`, and `.env` stays out of git
-  ([[Secrets Management]]).
+  ([[Secrets_Management]]).
 - **Do not let it become a shell script in disguise.**
   A recipe longer than about ten lines wants to be a
   script that `just` calls.
 
 ## Related
 
-[[GNU Make]] · [[Invoke]] · [[Development Setup]] ·
-[[Homebrew]] · [[Bash]] · [[Static Build Pipeline]] ·
-[[Continuous Integration and Delivery]] ·
-[[Git-Driven Deployment]] · [[Automated Testing]] ·
+[[GNU_Make]] · [[Invoke]] · [[Development_Setup]] ·
+[[Homebrew]] · [[Bash]] · [[Static_Build_Pipeline]] ·
+[[Continuous_Integration_and_Delivery]] ·
+[[Git-Driven_Deployment]] · [[Automated_Testing]] ·
 [[uv]] · [[Rust]] · [[Wrangler]] ·
-[[Deployment Strategies]] · [[Twelve-Factor App]]
+[[Deployment_Strategies]] · [[Twelve-Factor_App]]
 
 ## Sources
 

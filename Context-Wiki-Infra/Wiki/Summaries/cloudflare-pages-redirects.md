@@ -42,4 +42,4 @@ Source: <https://developers.cloudflare.com/pages/configuration/redirects/index.m
 
 ## Related pages
 
-[[Cloudflare]] · [[Cloudflare Pages]] · [[HTTP]] · [[Render]]
+[[Cloudflare]] · [[Cloudflare_Pages]] · [[HTTP]] · [[Render]]

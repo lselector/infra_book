@@ -27,13 +27,13 @@ authorisation.
 A small project with email and Google sign-in. The
 capability is real and the price reflects it; per-active-
 user costs escalate quickly past the free tier.
-[[Firebase Authentication]] covers that case for
+[[Firebase_Authentication]] covers that case for
 substantially less.
 
 ## Related
 
-[[Authentication]] · [[OAuth 2.0 and OpenID Connect]] ·
-[[Clerk]] · [[Firebase Authentication]] · [[SOC 2]]
+[[Authentication]] · [[OAuth_2.0_and_OpenID_Connect]] ·
+[[Clerk]] · [[Firebase_Authentication]] · [[SOC_2]]
 
 ## Sources
 

@@ -15,17 +15,17 @@ security material.
 
 ## What to actually use
 
-- **[[OWASP Top 10]]** — the awareness list; a pre-launch
+- **[[OWASP_Top_10]]** — the awareness list; a pre-launch
   checklist.
 - **ASVS** — the Application Security Verification
   Standard, a levelled list of requirements. Useful as the
   basis of a security spec.
 - **WSTG** — the Web Security Testing Guide, procedures
   for testing each area. This is what a
-  [[Security Testing]] pass follows.
+  [[Security_Testing]] pass follows.
 - **Cheat Sheet Series** — short, concrete guidance per
   topic. The most immediately useful of the four.
-- **[[OWASP ZAP]]** — the scanner.
+- **[[OWASP_ZAP]]** — the scanner.
 
 ## Why it matters here
 
@@ -36,9 +36,9 @@ credible answer that costs nothing.
 
 ## Related
 
-[[OWASP Top 10]] · [[OWASP ZAP]] · [[Security Testing]] ·
-[[Penetration Testing]] · [[Authorization]] ·
-[[OWASP Top 10 for LLM Applications]]
+[[OWASP_Top_10]] · [[OWASP_ZAP]] · [[Security_Testing]] ·
+[[Penetration_Testing]] · [[Authorization]] ·
+[[OWASP_Top_10_for_LLM_Applications]]
 
 ## Sources
 

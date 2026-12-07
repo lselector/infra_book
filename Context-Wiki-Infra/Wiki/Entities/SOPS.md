@@ -10,8 +10,8 @@ timestamp: "2026-07-27T00:00:00Z"
 # SOPS
 
 Encrypts the *values* in a YAML, JSON, ENV or INI file
-while leaving the keys readable, using [[AWS KMS]],
-[[Google Cloud KMS]], Azure Key Vault, age or PGP.
+while leaving the keys readable, using [[AWS_KMS]],
+[[Google_Cloud_KMS]], Azure Key Vault, age or PGP.
 
 ## Why the design is clever
 
@@ -29,19 +29,19 @@ than a re-encryption.
 - GitOps workflows where configuration must live in the
   repository.
 - Small teams who want versioned secrets without running
-  [[HashiCorp Vault]].
+  [[HashiCorp_Vault]].
 
 ## Watch out for
 
 The ciphertext is in Git forever. If the KMS key is ever
 compromised, history is readable — so rotate the
 underlying secrets, not just the key. See
-[[Secrets Management]].
+[[Secrets_Management]].
 
 ## Related
 
-[[Secrets Management]] · [[AWS KMS]] ·
-[[Google Cloud KMS]] · [[Gitleaks]]
+[[Secrets_Management]] · [[AWS_KMS]] ·
+[[Google_Cloud_KMS]] · [[Gitleaks]]
 
 ## Sources
 

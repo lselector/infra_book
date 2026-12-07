@@ -37,11 +37,11 @@ fn Counter() -> impl IntoView {
   generates the endpoint. No hand-written API layer for
   internal calls.
 - **SSR with hydration** when you want it — the same
-  trade-offs as [[Server-Side Rendering]], including
+  trade-offs as [[Server-Side_Rendering]], including
   the [[Node.js]]-shaped one it avoids: the server here
   is your existing Rust binary, not a second runtime.
 - **CSR-only builds are static files** — Trunk emits a
-  `dist/` you can put on [[Cloudflare Pages]] with
+  `dist/` you can put on [[Cloudflare_Pages]] with
   nothing to operate.
 
 ## Honest limitations
@@ -49,7 +49,7 @@ fn Counter() -> impl IntoView {
 - **Small ecosystem.** No equivalent of React's
   component libraries; you will write more UI yourself.
 - **Bundle size** starts higher than a JS framework's,
-  even after `wasm-opt` ([[Core Web Vitals]]).
+  even after `wasm-opt` ([[Core_Web_Vitals]]).
 - **Hiring and handover.** Far fewer people can pick it
   up than [[React]].
 - **Moving target.** Signal APIs changed meaningfully
@@ -65,8 +65,8 @@ correct answer.
 ## Related
 
 [[Rust]] · [[WebAssembly]] · [[wasm-bindgen]] ·
-[[Axum]] · [[React]] · [[Server-Side Rendering]] ·
-[[Cloudflare Pages]] · [[Core Web Vitals]]
+[[Axum]] · [[React]] · [[Server-Side_Rendering]] ·
+[[Cloudflare_Pages]] · [[Core_Web_Vitals]]
 
 ## Sources
 

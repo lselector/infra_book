@@ -32,4 +32,4 @@ Source: <https://12factor.net/logs>
 
 ## Related pages
 
-[[HTTP]] · [[Twelve-Factor App]]
+[[HTTP]] · [[Twelve-Factor_App]]

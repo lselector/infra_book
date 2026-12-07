@@ -48,4 +48,4 @@ Source: <https://cheatsheetseries.owasp.org/cheatsheets/LLM_Prompt_Injection_Pre
 
 ## Related pages
 
-[[HTTP]] · [[Incident Response]] · [[Least Privilege]] · [[Monitoring and Alerting]] · [[OWASP]] · [[Prompt Injection]] · [[Rate Limiting]] · [[Retrieval-Augmented Generation]] · [[Security Testing]]
+[[HTTP]] · [[Incident_Response]] · [[Least_Privilege]] · [[Monitoring_and_Alerting]] · [[OWASP]] · [[Prompt_Injection]] · [[Rate_Limiting]] · [[Retrieval-Augmented_Generation]] · [[Security_Testing]]

@@ -21,7 +21,7 @@ IP.
 
 ## The honest assessment
 
-Once [[SSH Key Authentication]] is enforced and password
+Once [[SSH_Key_Authentication]] is enforced and password
 authentication is off, brute-forcing cannot succeed
 anyway. Fail2Ban then buys you quieter logs and slightly
 less wasted CPU — worthwhile, but it is not the control
@@ -38,7 +38,7 @@ attempts.
 
 ## Related
 
-[[Linux Server Hardening]] · [[SSH Key Authentication]] ·
+[[Linux_Server_Hardening]] · [[SSH_Key_Authentication]] ·
 [[UFW]] · [[Lynis]]
 
 ## Sources

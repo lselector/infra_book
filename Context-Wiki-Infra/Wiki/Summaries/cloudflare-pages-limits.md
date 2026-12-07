@@ -43,4 +43,4 @@ Source: <https://developers.cloudflare.com/pages/platform/limits/index.md>
 
 ## Related pages
 
-[[Cloudflare]] · [[Cloudflare Pages]]
+[[Cloudflare]] · [[Cloudflare_Pages]]

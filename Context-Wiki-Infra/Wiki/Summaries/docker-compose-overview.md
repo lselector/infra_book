@@ -31,4 +31,4 @@ Source: <https://docs.docker.com/compose/>
 
 ## Related pages
 
-[[Docker]] · [[Docker Compose]]
+[[Docker]] · [[Docker_Compose]]

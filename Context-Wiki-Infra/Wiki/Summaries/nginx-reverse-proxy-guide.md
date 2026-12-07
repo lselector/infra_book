@@ -31,4 +31,4 @@ Source: <https://docs.nginx.com/nginx/admin-guide/web-server/reverse-proxy/>
 
 ## Related pages
 
-[[HTTP]] · [[Load Balancing]] · [[Nginx]] · [[Reverse Proxy]]
+[[HTTP]] · [[Load_Balancing]] · [[Nginx]] · [[Reverse_Proxy]]

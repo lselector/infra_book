@@ -36,4 +36,4 @@ Source: <https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-u
 
 ## Related pages
 
-[[AWS CloudTrail]] · [[AWS KMS]] · [[Amazon S3]]
+[[AWS_CloudTrail]] · [[AWS_KMS]] · [[Amazon_S3]]

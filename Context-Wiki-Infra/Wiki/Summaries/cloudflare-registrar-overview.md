@@ -34,4 +34,4 @@ Source: <https://developers.cloudflare.com/registrar/index.md>
 
 ## Related pages
 
-[[Cloudflare]] · [[Cloudflare DNS]] · [[Cloudflare Registrar]]
+[[Cloudflare]] · [[Cloudflare_DNS]] · [[Cloudflare_Registrar]]

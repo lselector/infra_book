@@ -481,14 +481,14 @@ and structural changes.
   rung 10, each in the existing format (stack, cost, ops
   burden, climb-when signal):
   11 containers and a scheduler ([[Docker]] images in CI,
-  [[AWS Fargate]] / Cloud Run / [[Kubernetes]]);
-  12 realtime with [[Sticky Sessions]] (WebSocket tier,
+  [[AWS_Fargate]] / Cloud Run / [[Kubernetes]]);
+  12 realtime with [[Sticky_Sessions]] (WebSocket tier,
   cookie affinity, [[Redis]] for shared state);
-  13 distributed serverless ([[AWS Lambda]], SQS /
+  13 distributed serverless ([[AWS_Lambda]], SQS /
   EventBridge, dead-letter queues, idempotent consumers);
-  14 a data platform (Parquet lake on [[Object Storage]],
-  [[Apache Spark]] or [[Databricks]]).
-* Stated plainly on the page and in [[The Ladder]]:
+  14 a data platform (Parquet lake on [[Object_Storage]],
+  [[Apache_Spark]] or [[Databricks]]).
+* Stated plainly on the page and in [[The_Ladder]]:
   **rungs 11–14 are not a sequence.** Above rung 10 you
   add whichever one your problem names. Most products
   that get there need one of the four; almost none need
@@ -554,7 +554,7 @@ and structural changes.
   have**. At rungs 1–4 of [[Stacks]] most of the list
   is unreachable, and each rung up adds failure modes as
   reliably as it adds capability — the sharpest argument
-  [[The Ladder]] has.
+  [[The_Ladder]] has.
 * Three supporting pages were written because the ten
   do not stand up without them: `Idempotency` (the
   property that makes retries and redelivery safe, cited
@@ -587,7 +587,7 @@ and structural changes.
   here about testing rather than about deploying.
 * **Red team / blue team** is written against the
   confusion that matters: a red team engagement tests
-  the *defenders*, a [[Penetration Testing]] engagement
+  the *defenders*, a [[Penetration_Testing]] engagement
   tests the *software*. A comparison table, what the blue
   team needs before an exercise means anything, and a
   two-hour version two people can run this month with no
@@ -645,8 +645,8 @@ and structural changes.
   reliability pages rest on captures already held under
   other categories, and are cited as such.
 * Re-ran `wiki_build.py crosslink`: 47 summaries picked
-  up new links, [[Cloudflare Workers]] in 8 and
-  [[Container Images]] in 3. Nothing needed adding to
+  up new links, [[Cloudflare_Workers]] in 8 and
+  [[Container_Images]] in 3. Nothing needed adding to
   `LINK_STOPLIST` this round — the new names are
   specific enough not to collide with ordinary prose.
 
@@ -667,7 +667,7 @@ and structural changes.
   you need incremental rebuilds from file times, that is
   still `make` or `ninja`. What `just` gives this wiki's
   stacks is one committed file where the build and deploy
-  commands live, so [[Continuous Integration and Delivery]]
+  commands live, so [[Continuous_Integration_and_Delivery]]
   can call the same recipe a laptop does and the two
   cannot drift.
 * Ripple update: `Development Setup` adds
@@ -717,15 +717,15 @@ and structural changes.
   to help. Two things get named that are easy to miss:
   **Fabric** is the same `@task` functions aimed at a
   server over SSH (the honest middle ground between
-  hand-run commands and [[Infrastructure as Code]] for a
-  [[One-Box Deployment]]), and the **bootstrap problem**
+  hand-run commands and [[Infrastructure_as_Code]] for a
+  [[One-Box_Deployment]]), and the **bootstrap problem**
   — `inv` cannot create the Python environment it lives
   in, which [[uv]] solves with `uv run inv build`.
 * **All three now cross-link both ways**, and each
   carries the comparison from its own angle rather than
   one table copied three times. The decision rule is
   stated identically on each page: the tool decides
-  whether the work is needed → [[GNU Make]]; you decide,
+  whether the work is needed → [[GNU_Make]]; you decide,
   and it is a one-liner → [[just]]; the task needs real
   programming or a remote host → [[Invoke]].
   `Static Build Pipeline`,
@@ -779,13 +779,13 @@ and structural changes.
   Two concept pages and two entity pages, filling the
   gap between `One-Box Deployment` (the shape of the
   stack) and `Managed PaaS` (paying not to own it):
-  * `Concepts/VPS Instead of Hyperscaler.md` — where the
+  * `Concepts/VPS_Instead_of_Hyperscaler.md` — where the
     hyperscaler bill actually comes from (the load
     balancer, NAT gateway and managed database, not the
     instance), what you give up by leaving, the four-step
     recipe, the four ways to deploy onto the box, and
     when to stay on AWS anyway.
-  * `Concepts/Self-Hosted PaaS.md` — the Coolify/Dokku/
+  * `Concepts/Self-Hosted_PaaS.md` — the Coolify/Dokku/
     CapRover category: Heroku ergonomics on hardware you
     rent, with the control plane as the new thing you
     operate.
@@ -835,36 +835,36 @@ and structural changes.
   limits, protection from unauthorised use, and
   protection from bots. Ten concept pages and seven
   entity pages:
-  * `Concepts/AI Assistant Panel.md` — what the feature
+  * `Concepts/AI_Assistant_Panel.md` — what the feature
     is made of, the request path, thread storage, and
     why the browser never talks to the provider.
-  * `Concepts/LLM API Integration.md` — the proxy
+  * `Concepts/LLM_API_Integration.md` — the proxy
     endpoint, model choice, prompt caching, batches,
     retries, and what to log per call.
-  * `Concepts/Streaming Responses.md` — SSE to the
+  * `Concepts/Streaming_Responses.md` — SSE to the
     panel, the proxies that buffer it, reconnect versus
     resumption, and cancelling on disconnect.
-  * `Concepts/Rate Limiting.md` — the general concept
+  * `Concepts/Rate_Limiting.md` — the general concept
     the wiki was missing: algorithms, where to enforce,
     what to key on, 429 and `Retry-After`, and why an AI
     endpoint needs three limits rather than one.
-  * `Concepts/Usage Quotas and Metering.md` — token
+  * `Concepts/Usage_Quotas_and_Metering.md` — token
     accounting per tenant, hard and soft caps, billing
     meters, and the five ways to lower the number.
-  * `Concepts/Prompt Injection.md` — why filtering does
+  * `Concepts/Prompt_Injection.md` — why filtering does
     not fix it, and designing so it does not matter.
-  * `Concepts/Bot Protection.md` — the layers, the
+  * `Concepts/Bot_Protection.md` — the layers, the
     unauthenticated demo widget, and detection over
     blocking.
-  * `Concepts/Retrieval-Augmented Generation.md` — the
+  * `Concepts/Retrieval-Augmented_Generation.md` — the
     cheaper things to try first, the pipeline, and the
     tenant filter that belongs in the query.
-  * `Concepts/Tool Calling.md` — the loop, the
+  * `Concepts/Tool_Calling.md` — the loop, the
     authorization rule, and where the confirm button
     goes.
-  * `Concepts/OWASP Top 10 for LLM Applications.md` —
+  * `Concepts/OWASP_Top_10_for_LLM_Applications.md` —
     the 2025 list mapped to the pages that cover it.
-  * `Entities/Claude API.md`, `Model Context Protocol`,
+  * `Entities/Claude_API.md`, `Model Context Protocol`,
     `Cloudflare Turnstile`, `Cloudflare AI Gateway`,
     `pgvector`, `Vercel AI SDK`, and
     `NIST AI Risk Management Framework`.
@@ -948,3 +948,7 @@ and structural changes.
   `Dashboards/Index.md` (regenerated), and `README.md`,
   which now describes five specialist rungs beside the
   main climb rather than four above it.
+
+## 2026-12-07
+
+- Renamed pages to use underscores instead of spaces and quotes, and rewrote every wiki link to match. Readable names stay in each page's title field.

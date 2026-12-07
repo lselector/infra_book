@@ -17,9 +17,9 @@ the cloud, MIT licensed.
 
 ## Why it appears here
 
-It is the piece that makes [[VPS Instead of Hyperscaler]]
+It is the piece that makes [[VPS_Instead_of_Hyperscaler]]
 practical for containerized apps. Deploy ergonomics that
-previously required [[Managed PaaS]] or [[Kubernetes]],
+previously required [[Managed_PaaS]] or [[Kubernetes]],
 applied to a vanilla Ubuntu box that has seen no
 preparation beyond an added SSH key.
 
@@ -58,18 +58,18 @@ reconciliation loop. You can read exactly what it did.
 - **`kamal-proxy` handles the cutover**, holding requests
   while the new container comes up. That is where the
   "zero downtime" comes from — see
-  [[Deployment Strategies]].
+  [[Deployment_Strategies]].
 - **Accessories** run supporting containers on the same
   or other hosts: [[PostgreSQL]], [[Redis]], a queue.
 - **Destinations** (`kamal deploy -d staging`) merge a
   second config file over the base, which is a cheap
-  route to [[Deployment Environments]].
+  route to [[Deployment_Environments]].
 - **Secrets** come from `.kamal/secrets`, read from the
   environment or a password manager — never committed;
-  see [[Secrets Management]].
+  see [[Secrets_Management]].
 - **Asset bridging** mounts old and new assets together
   during the switch, so in-flight page loads do not 404
-  on a hashed filename. Pairs with [[Cache Busting]].
+  on a hashed filename. Pairs with [[Cache_Busting]].
 - Installed as a Ruby gem (`gem install kamal`), or run
   from a container if you have no Ruby.
 
@@ -84,18 +84,18 @@ reconciliation loop. You can read exactly what it did.
   put anything in front of them.
 - **It is not a scheduler.** No autoscaling, no
   rescheduling a dead node's work — that is
-  [[Container Orchestration]], deliberately not included.
+  [[Container_Orchestration]], deliberately not included.
 - Health checks are only as good as your `/up` endpoint.
   Make it check the database, or a broken deploy will
   sail through.
 
 ## Related
 
-[[VPS Instead of Hyperscaler]] · [[Coolify]] ·
-[[Self-Hosted PaaS]] · [[Docker]] · [[Docker Compose]] ·
-[[Containers in Production]] · [[Deployment Strategies]] ·
-[[One-Box Deployment]] · [[Kubernetes]] ·
-[[Git-Driven Deployment]] · [[Hetzner Cloud]]
+[[VPS_Instead_of_Hyperscaler]] · [[Coolify]] ·
+[[Self-Hosted_PaaS]] · [[Docker]] · [[Docker_Compose]] ·
+[[Containers_in_Production]] · [[Deployment_Strategies]] ·
+[[One-Box_Deployment]] · [[Kubernetes]] ·
+[[Git-Driven_Deployment]] · [[Hetzner_Cloud]]
 
 ## Sources
 

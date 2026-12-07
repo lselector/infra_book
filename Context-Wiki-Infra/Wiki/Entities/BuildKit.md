@@ -21,7 +21,7 @@ that executed a `Dockerfile` strictly top to bottom.
   parallel, and stages whose output is never used are
   skipped entirely.
 - **Cache import/export**, so a CI runner can reuse the
-  previous build's layers — see [[Docker Build Cache]].
+  previous build's layers — see [[Docker_Build_Cache]].
 - **Cache mounts**: a directory that persists across
   builds and never becomes part of the image.
 - **Build secrets**: a file available during one `RUN`
@@ -35,7 +35,7 @@ that executed a `Dockerfile` strictly top to bottom.
 
 **Secrets that do not end up in the image** — the fix for
 the most common way credentials leak from a build
-([[Secrets Management]]):
+([[Secrets_Management]]):
 
 ```dockerfile
 RUN --mount=type=secret,id=npmrc,target=/root/.npmrc \
@@ -63,7 +63,7 @@ if you target older Docker:
 The CLI front end to BuildKit: named builders, remote
 builders, multi-platform output, and the `cache-from` /
 `cache-to` flags used in CI pipelines. In
-[[GitHub Actions]], `docker/build-push-action` wraps all
+[[GitHub_Actions]], `docker/build-push-action` wraps all
 of it.
 
 ## Watch out for
@@ -80,12 +80,12 @@ of it.
 
 ## Related
 
-[[Docker]] · [[Container Images]] ·
-[[Docker Build Cache]] · [[Docker Compose]] ·
-[[GitHub Actions]] ·
-[[Continuous Integration and Delivery]] ·
-[[Secrets Management]] · [[Trivy]] ·
-[[Containers in Production]]
+[[Docker]] · [[Container_Images]] ·
+[[Docker_Build_Cache]] · [[Docker_Compose]] ·
+[[GitHub_Actions]] ·
+[[Continuous_Integration_and_Delivery]] ·
+[[Secrets_Management]] · [[Trivy]] ·
+[[Containers_in_Production]]
 
 ## Sources
 

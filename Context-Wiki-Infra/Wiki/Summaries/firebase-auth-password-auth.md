@@ -43,4 +43,4 @@ Source: <https://firebase.google.com/docs/auth/web/password-auth>
 
 ## Related pages
 
-[[Authentication]] · [[Firebase Authentication]]
+[[Authentication]] · [[Firebase_Authentication]]

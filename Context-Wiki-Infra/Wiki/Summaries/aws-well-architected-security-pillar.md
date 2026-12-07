@@ -33,4 +33,4 @@ Source: <https://docs.aws.amazon.com/wellarchitected/latest/security-pillar/secu
 
 ## Related pages
 
-[[Authorization]] · [[Incident Response]] · [[Least Privilege]] · [[Load Balancing]]
+[[Authorization]] · [[Incident_Response]] · [[Least_Privilege]] · [[Load_Balancing]]

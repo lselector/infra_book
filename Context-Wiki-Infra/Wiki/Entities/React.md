@@ -20,14 +20,14 @@ dashboard, an editor, a booking flow, anything with
 substantial client-side state. It is the wrong answer
 for a marketing site, a catalog, or a blog, which are
 rungs 1–2 of [[Stacks]] and want
-[[Static Site Hosting]] plus a little
-[[Backend-Free Interactivity]].
+[[Static_Site_Hosting]] plus a little
+[[Backend-Free_Interactivity]].
 
 The infrastructure consequence is direct: a React SPA is
 static files on a CDN plus an API
-([[Single Page Application and API]]). Nothing to
+([[Single_Page_Application_and_API]]). Nothing to
 operate. It is only when you add
-[[Server-Side Rendering]] that you take on a
+[[Server-Side_Rendering]] that you take on a
 [[Node.js]] tier — a real step up in ops burden, taken
 deliberately or not at all.
 
@@ -35,14 +35,14 @@ deliberately or not at all.
 
 | Shape | What you run |
 |---|---|
-| SPA (Vite build) | Static files — [[Cloudflare Pages]], any CDN |
+| SPA (Vite build) | Static files — [[Cloudflare_Pages]], any CDN |
 | SSG ([[Next.js]] export) | Static files, prerendered per route |
 | SSR / RSC ([[Next.js]]) | A Node or edge runtime, always on |
 
 ## Watch out for
 
 - **Bundle size.** Every dependency ships to every
-  visitor. [[Core Web Vitals]] is the scoreboard; code-
+  visitor. [[Core_Web_Vitals]] is the scoreboard; code-
   split, lazy-load routes, and check what a date library
   costs you.
 - **State management sprawl.** Server state is not UI
@@ -58,11 +58,11 @@ deliberately or not at all.
 
 ## Related
 
-[[Node.js]] · [[Next.js]] · [[Server-Side Rendering]] ·
-[[Single Page Application and API]] ·
-[[Static Site Hosting]] · [[Progressive Web App]] ·
-[[Responsive Design]] · [[Core Web Vitals]] ·
-[[Cache Busting]]
+[[Node.js]] · [[Next.js]] · [[Server-Side_Rendering]] ·
+[[Single_Page_Application_and_API]] ·
+[[Static_Site_Hosting]] · [[Progressive_Web_App]] ·
+[[Responsive_Design]] · [[Core_Web_Vitals]] ·
+[[Cache_Busting]]
 
 ## Sources
 

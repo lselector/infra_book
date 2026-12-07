@@ -39,4 +39,4 @@ Source: <https://docs.aws.amazon.com/AmazonS3/latest/userguide/UsingKMSEncryptio
 
 ## Related pages
 
-[[AWS CloudTrail]] · [[AWS KMS]] · [[Amazon S3]] · [[Authentication]] · [[Authorization]] · [[Envelope Encryption]] · [[HTTP]] · [[Shared Responsibility Model]]
+[[AWS_CloudTrail]] · [[AWS_KMS]] · [[Amazon_S3]] · [[Authentication]] · [[Authorization]] · [[Envelope_Encryption]] · [[HTTP]] · [[Shared_Responsibility_Model]]

@@ -48,4 +48,4 @@ Source: <https://cloud.google.com/logging/docs/audit>
 
 ## Related pages
 
-[[Audit Logging]] · [[Authentication]] · [[Firebase Authentication]] · [[Google Cloud Audit Logs]] · [[JSON Web Token]] · [[Kubernetes]]
+[[Audit_Logging]] · [[Authentication]] · [[Firebase_Authentication]] · [[Google_Cloud_Audit_Logs]] · [[JSON_Web_Token]] · [[Kubernetes]]

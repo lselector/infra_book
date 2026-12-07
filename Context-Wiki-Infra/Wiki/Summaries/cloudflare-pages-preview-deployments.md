@@ -37,4 +37,4 @@ Source: <https://developers.cloudflare.com/pages/configuration/preview-deploymen
 
 ## Related pages
 
-[[Cloudflare]] · [[Cloudflare Pages]] · [[HTTP]] · [[Wrangler]]
+[[Cloudflare]] · [[Cloudflare_Pages]] · [[HTTP]] · [[Wrangler]]

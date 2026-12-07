@@ -25,19 +25,19 @@ the event loop.** A synchronous loop over a large array,
 a `JSON.parse` of 50 MB, a bcrypt round with too high a
 cost factor — while that runs, *every* request is
 stalled. Offload CPU work to a worker thread, a queue
-([[Event-Driven Architecture]]), or a different service.
+([[Event-Driven_Architecture]]), or a different service.
 
 ## Deploying it
 
 - Run one process per core (`node --run`, PM2 cluster,
   or just N containers) behind [[Caddy]] or
-  [[Nginx]] — see [[Reverse Proxy]].
+  [[Nginx]] — see [[Reverse_Proxy]].
 - Supervise with [[systemd]] or a container restart
   policy; a crashed process must come back.
 - `npm ci` from a committed `package-lock.json` in the
   build; never `npm install` in production.
 - Configuration in the environment
-  ([[Twelve-Factor App]]), never in the image.
+  ([[Twelve-Factor_App]]), never in the image.
 - Health endpoint for the load balancer, and graceful
   shutdown on `SIGTERM` so deploys drain connections.
 
@@ -45,7 +45,7 @@ stalled. Offload CPU work to a worker thread, a queue
 
 Realtime and I/O-heavy work: WebSockets, chat, live
 dashboards, API gateways, streaming proxies, and
-[[Server-Side Rendering]] of a React app — the one job
+[[Server-Side_Rendering]] of a React app — the one job
 only a JS runtime can do.
 
 ## Watch out for
@@ -53,7 +53,7 @@ only a JS runtime can do.
 - **Dependency surface.** A small app pulls hundreds of
   transitive packages. `npm audit`, [[Dependabot]], and
   lockfile discipline are not optional
-  ([[Dependency Auditing]]).
+  ([[Dependency_Auditing]]).
 - **CPU-bound work.** See above. This is the failure
   mode.
 - **Version churn.** Track an LTS release and pin it in
@@ -65,10 +65,10 @@ only a JS runtime can do.
 ## Related
 
 [[React]] · [[Next.js]] · [[Express]] ·
-[[Server-Side Rendering]] · [[FastAPI]] ·
-[[Reverse Proxy]] · [[Twelve-Factor App]] ·
-[[Container Orchestration]] · [[Sticky Sessions]] ·
-[[Vercel AI SDK]]
+[[Server-Side_Rendering]] · [[FastAPI]] ·
+[[Reverse_Proxy]] · [[Twelve-Factor_App]] ·
+[[Container_Orchestration]] · [[Sticky_Sessions]] ·
+[[Vercel_AI_SDK]]
 
 ## Sources
 

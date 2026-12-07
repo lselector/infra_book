@@ -10,7 +10,7 @@ timestamp: "2026-07-27T00:00:00Z"
 # Bash
 
 The GNU Bourne-Again Shell: the default login shell on
-[[Ubuntu Server]] and most Linux distributions, and the
+[[Ubuntu_Server]] and most Linux distributions, and the
 interpreter behind nearly every deploy script,
 `Dockerfile` `RUN` line and CI step you will write.
 
@@ -52,14 +52,14 @@ for while if [ ] $(...)            # scripting
 Past roughly a hundred lines, or as soon as you need
 data structures, error handling or tests, rewrite it in
 Python. Bash is glue, not an application language —
-the build scripts in [[Static Build Pipeline]] are
+the build scripts in [[Static_Build_Pipeline]] are
 Python for exactly this reason.
 
 ## Related
 
-[[Development Setup]] · [[iTerm2]] · [[Homebrew]] ·
-[[SSH Key Authentication]] · [[Ubuntu Server]] ·
-[[Static Build Pipeline]] · [[Twelve-Factor App]]
+[[Development_Setup]] · [[iTerm2]] · [[Homebrew]] ·
+[[SSH_Key_Authentication]] · [[Ubuntu_Server]] ·
+[[Static_Build_Pipeline]] · [[Twelve-Factor_App]]
 
 ## Sources
 

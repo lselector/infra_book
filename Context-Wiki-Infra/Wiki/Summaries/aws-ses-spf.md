@@ -30,4 +30,4 @@ Source: <https://docs.aws.amazon.com/ses/latest/dg/send-email-authentication-spf
 
 ## Related pages
 
-[[Amazon SES]] · [[Authentication]]
+[[Amazon_SES]] · [[Authentication]]

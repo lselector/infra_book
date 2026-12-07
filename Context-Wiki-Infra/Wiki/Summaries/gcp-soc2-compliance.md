@@ -39,4 +39,4 @@ Source: <https://cloud.google.com/security/compliance/soc-2>
 
 ## Related pages
 
-[[Authentication]] · [[Authorization]] · [[Firebase Authentication]] · [[Kubernetes]] · [[Load Balancing]] · [[SOC 2]] · [[Trust Services Criteria]]
+[[Authentication]] · [[Authorization]] · [[Firebase_Authentication]] · [[Kubernetes]] · [[Load_Balancing]] · [[SOC_2]] · [[Trust_Services_Criteria]]

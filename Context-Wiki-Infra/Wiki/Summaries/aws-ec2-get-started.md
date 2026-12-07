@@ -37,4 +37,4 @@ Source: <https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/EC2_GetStarted.html
 
 ## Related pages
 
-[[Amazon EC2]] · [[HTTP]]
+[[Amazon_EC2]] · [[HTTP]]

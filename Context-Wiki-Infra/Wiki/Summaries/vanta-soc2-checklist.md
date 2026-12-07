@@ -48,4 +48,4 @@ Source: <https://www.vanta.com/collection/soc-2/soc-2-compliance-checklist>
 
 ## Related pages
 
-[[HTTP]] · [[SOC 2]] · [[Trust Services Criteria]] · [[Vanta]]
+[[HTTP]] · [[SOC_2]] · [[Trust_Services_Criteria]] · [[Vanta]]

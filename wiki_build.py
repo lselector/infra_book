@@ -25,7 +25,7 @@ Usage:
     python wiki_build.py all
 
 Created: 2026-07-27
-Last updated: 2026-07-28
+Last updated: 2026-12-07
 """
 
 import re
@@ -254,8 +254,10 @@ def matches(name, haystack):
     """True when a page name occurs as a whole phrase."""
     if len(name) < 4:
         return False
+    # "_" in a page name stands for a space or apostrophe
+    phrase = re.escape(name).replace("_", r"[ '\u2019]")
     rx = re.compile(
-        r"(?<![\w-])" + re.escape(name) + r"(?![\w-])",
+        r"(?<![\w-])" + phrase + r"(?![\w-])",
         re.IGNORECASE,
     )
     return bool(rx.search(haystack))
@@ -348,7 +350,7 @@ def build_index():
         "Simple Deploys*, the fifteen-rung ladder of",
         "example stacks. It is the site's front page, and",
         "the sidebar calls it Practical Deploys.",
-        "[[Development Setup]] covers the tools on your own",
+        "[[Development_Setup]] covers the tools on your own",
         "machine first; [[Topics]] is the keyword plan.",
         "",
         index_section(

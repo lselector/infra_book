@@ -54,7 +54,7 @@ modules, and raise real exceptions. When a "command" has
 genuinely become a small program — a migration with a
 safety check, a release that reads the changelog, a
 deploy that fans out over eight targets — this is the
-right shape, and [[just]] or [[GNU Make]] would just be
+right shape, and [[just]] or [[GNU_Make]] would just be
 wrapping a script you had to write anyway.
 
 Practical details that matter in use:
@@ -74,15 +74,15 @@ Practical details that matter in use:
 [Fabric](https://www.fabfile.org/) is built on Invoke by
 the same author, and swaps the local runner for an SSH
 connection: `c.run()` executes on a remote host,
-`c.put()` uploads. For a [[One-Box Deployment]] this is
+`c.put()` uploads. For a [[One-Box_Deployment]] this is
 the honest middle ground between running commands by hand
-and adopting [[Infrastructure as Code]] — the same
+and adopting [[Infrastructure_as_Code]] — the same
 `@task` functions, aimed at the server
-([[SSH Key Authentication]] does the authentication).
+([[SSH_Key_Authentication]] does the authentication).
 
 ## Where it fits against the other two
 
-| | [[GNU Make]] | [[just]] | **Invoke** |
+| | [[GNU_Make]] | [[just]] | **Invoke** |
 |---|---|---|---|
 | Written in | Makefile syntax | justfile syntax | Python |
 | Task logic | Shell only | Shell only | Full language |
@@ -94,7 +94,7 @@ and adopting [[Infrastructure as Code]] — the same
 **Choose Invoke when the project is already Python and
 the tasks need real logic or remote execution.** Choose
 [[just]] when they are one-liners you want to name.
-Choose [[GNU Make]] when the tool should decide whether
+Choose [[GNU_Make]] when the tool should decide whether
 the work is needed at all.
 
 ## Watch out for
@@ -111,14 +111,14 @@ the work is needed at all.
   cuts both ways; when `tasks.py` passes a few hundred
   lines it wants to be a module that tasks call.
 - **Do not put secrets in `tasks.py`** — it is committed
-  code ([[Secrets Management]]).
+  code ([[Secrets_Management]]).
 
 ## Related
 
-[[just]] · [[GNU Make]] · [[uv]] · [[pytest]] ·
-[[Development Setup]] · [[Static Build Pipeline]] ·
-[[Continuous Integration and Delivery]] ·
-[[One-Box Deployment]] · [[SSH Key Authentication]] ·
+[[just]] · [[GNU_Make]] · [[uv]] · [[pytest]] ·
+[[Development_Setup]] · [[Static_Build_Pipeline]] ·
+[[Continuous_Integration_and_Delivery]] ·
+[[One-Box_Deployment]] · [[SSH_Key_Authentication]] ·
 [[Bash]] · [[FastAPI]]
 
 ## Sources

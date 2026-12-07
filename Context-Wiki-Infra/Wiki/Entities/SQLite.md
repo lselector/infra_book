@@ -15,8 +15,8 @@ no backups infrastructure beyond copying a file.
 
 ## When it is the right answer
 
-- One application process — a [[Monolithic Web App]] on
-  [[One-Box Deployment]].
+- One application process — a [[Monolithic_Web_App]] on
+  [[One-Box_Deployment]].
 - Read-heavy workloads, which is most web applications.
 - Internal tools, prototypes, and anything where the ops
   cost of PostgreSQL is not yet justified.
@@ -43,13 +43,13 @@ is your signal to move to [[PostgreSQL]].
 
 Keep the database URL in config from day one and use
 portable SQL. The move is then a schema translation and a
-data copy, not a rewrite. See [[Relational Databases]].
+data copy, not a rewrite. See [[Relational_Databases]].
 
 ## Related
 
-[[PostgreSQL]] · [[Relational Databases]] ·
-[[Database Backups]] · [[One-Box Deployment]] ·
-[[The Ladder]]
+[[PostgreSQL]] · [[Relational_Databases]] ·
+[[Database_Backups]] · [[One-Box_Deployment]] ·
+[[The_Ladder]]
 
 ## Sources
 

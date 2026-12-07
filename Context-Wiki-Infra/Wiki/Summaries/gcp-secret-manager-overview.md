@@ -33,4 +33,4 @@ Source: <https://cloud.google.com/secret-manager/docs/overview>
 
 ## Related pages
 
-[[Encryption at Rest]] · [[HTTP]] · [[Secrets Management]]
+[[Encryption_at_Rest]] · [[HTTP]] · [[Secrets_Management]]

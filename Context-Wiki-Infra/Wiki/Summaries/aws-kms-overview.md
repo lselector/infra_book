@@ -35,4 +35,4 @@ Source: <https://docs.aws.amazon.com/kms/latest/developerguide/overview.html>
 
 ## Related pages
 
-[[AWS KMS]] · [[HTTP]]
+[[AWS_KMS]] · [[HTTP]]

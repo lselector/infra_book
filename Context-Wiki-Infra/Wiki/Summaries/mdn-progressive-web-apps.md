@@ -40,4 +40,4 @@ Source: <https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps>
 
 ## Related pages
 
-[[HTTP]] · [[Progressive Web App]] · [[Service Worker]] · [[Web App Manifest]]
+[[HTTP]] · [[Progressive_Web_App]] · [[Service_Worker]] · [[Web_App_Manifest]]

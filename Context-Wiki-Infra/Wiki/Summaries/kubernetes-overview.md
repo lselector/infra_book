@@ -33,4 +33,4 @@ Source: <https://kubernetes.io/docs/concepts/overview/>
 
 ## Related pages
 
-[[Container Images]] · [[Kubernetes]] · [[Load Balancing]]
+[[Container_Images]] · [[Kubernetes]] · [[Load_Balancing]]

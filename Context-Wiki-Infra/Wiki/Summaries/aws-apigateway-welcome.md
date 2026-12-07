@@ -36,4 +36,4 @@ Source: <https://docs.aws.amazon.com/apigateway/latest/developerguide/welcome.ht
 
 ## Related pages
 
-[[AWS Lambda]] · [[Amazon API Gateway]] · [[Amazon EC2]] · [[Authentication]] · [[Authorization]] · [[HTTP]]
+[[AWS_Lambda]] · [[Amazon_API_Gateway]] · [[Amazon_EC2]] · [[Authentication]] · [[Authorization]] · [[HTTP]]

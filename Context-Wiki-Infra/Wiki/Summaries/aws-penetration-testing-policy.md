@@ -39,4 +39,4 @@ Source: <https://aws.amazon.com/security/penetration-testing/>
 
 ## Related pages
 
-[[AWS Fargate]] · [[AWS Lambda]] · [[Amazon API Gateway]] · [[Amazon EC2]] · [[Amazon RDS]] · [[Authorization]] · [[Penetration Testing]] · [[Render]] · [[Security Testing]]
+[[AWS_Fargate]] · [[AWS_Lambda]] · [[Amazon_API_Gateway]] · [[Amazon_EC2]] · [[Amazon_RDS]] · [[Authorization]] · [[Penetration_Testing]] · [[Render]] · [[Security_Testing]]

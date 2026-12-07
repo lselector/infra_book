@@ -35,4 +35,4 @@ Source: <https://www.cisecurity.org/controls/cis-controls-list>
 
 ## Related pages
 
-[[Authorization]] · [[Incident Response]] · [[Penetration Testing]]
+[[Authorization]] · [[Incident_Response]] · [[Penetration_Testing]]

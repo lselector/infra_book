@@ -48,4 +48,4 @@ Source: <https://platform.claude.com/docs/en/about-claude/pricing.md>
 
 ## Related pages
 
-[[Claude API]]
+[[Claude_API]]

@@ -17,7 +17,7 @@ real [[PostgreSQL]] connections.
 
 Postgres allocates a process per connection, so a few
 hundred is a lot. Many application workers, or
-[[Serverless Architecture]] invocations that each open a
+[[Serverless_Architecture]] invocations that each open a
 connection, exhaust the limit and every request begins
 failing.
 
@@ -40,8 +40,8 @@ Check your driver's configuration — most have a
 
 ## Related
 
-[[Connection Pooling]] · [[PostgreSQL]] ·
-[[Serverless Architecture]] · [[Read Replicas]]
+[[Connection_Pooling]] · [[PostgreSQL]] ·
+[[Serverless_Architecture]] · [[Read_Replicas]]
 
 ## Sources
 
