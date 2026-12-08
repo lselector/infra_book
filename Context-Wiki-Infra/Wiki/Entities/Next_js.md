@@ -20,7 +20,7 @@ route**.
 |---|---|
 | Static (SSG / `output: export`) | A CDN. [[Cloudflare_Pages]] and nothing else |
 | ISR — static, revalidated | A host that supports it, or a rebuild hook |
-| SSR / React Server Components | A live [[Node.js]] or edge runtime, always on |
+| SSR / React Server Components | A live [[Node_js]] or edge runtime, always on |
 | API routes | The same runtime — this is a backend |
 
 The framework makes these look like a one-line
@@ -53,7 +53,7 @@ and skip the tier entirely.
 
 ## Related
 
-[[React]] · [[Node.js]] · [[Server-Side_Rendering]] ·
+[[React]] · [[Node_js]] · [[Server-Side_Rendering]] ·
 [[Cloudflare_Pages]] · [[Cloudflare_Pages_Functions]] ·
 [[Static_Site_Hosting]] · [[Docker]] · [[Caddy]] ·
 [[Core_Web_Vitals]] ·

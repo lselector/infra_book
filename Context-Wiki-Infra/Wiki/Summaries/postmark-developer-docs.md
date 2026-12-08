@@ -33,4 +33,4 @@ Source: <https://postmarkapp.com/developer>
 
 ## Related pages
 
-[[Authentication]] · [[Claude_Code]] · [[Django]] · [[HTTP]] · [[Node.js]] · [[Postmark]] · [[Resend]] · [[Transactional_Email]]
+[[Authentication]] · [[Claude_Code]] · [[Django]] · [[HTTP]] · [[Node_js]] · [[Postmark]] · [[Resend]] · [[Transactional_Email]]

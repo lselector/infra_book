@@ -48,7 +48,7 @@ jurisdictions, an offence.
 [[Penetration_Testing]] · [[OWASP_ZAP]] ·
 [[Security_Headers]] · [[Fuzz_Testing]] ·
 [[Red_Team_and_Blue_Team]] · [[Automated_Testing]] ·
-[[MITRE_ATT&CK]] ·
+[[MITRE_ATT_and_CK]] ·
 [[Continuous_Integration_and_Delivery]] ·
 [[OWASP_Top_10_for_LLM_Applications]] · [[Prompt_Injection]]
 

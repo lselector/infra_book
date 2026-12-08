@@ -25,7 +25,7 @@ instruments the binary, watches which branches each input
 reaches, and keeps inputs that reach new code, mutating
 them further. It is a feedback loop, not random noise,
 and it is why fuzzers find bugs behind three levels of
-parsing. [[AFL++]] and libFuzzer work this way;
+parsing. [[AFL_plus_plus]] and libFuzzer work this way;
 [[OSS-Fuzz]] runs them continuously for open-source
 projects.
 
@@ -101,7 +101,7 @@ stated properties*, not misplaced authorisation.
 
 [[Automated_Testing]] · [[Security_Testing]] ·
 [[Penetration_Testing]] · [[Red_Team_and_Blue_Team]] ·
-[[AFL++]] · [[OSS-Fuzz]] · [[pytest]] · [[Rust]] ·
+[[AFL_plus_plus]] · [[OSS-Fuzz]] · [[pytest]] · [[Rust]] ·
 [[OWASP_Top_10]] · [[Dependency_Auditing]] ·
 [[Continuous_Integration_and_Delivery]]
 

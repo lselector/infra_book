@@ -31,7 +31,7 @@ and databases, driven from a connected Git repository.
 
 ## Related
 
-[[Managed_PaaS]] · [[Fly.io]] · [[Railway]] ·
+[[Managed_PaaS]] · [[Fly_io]] · [[Railway]] ·
 [[Cost_Control]]
 
 ## Sources

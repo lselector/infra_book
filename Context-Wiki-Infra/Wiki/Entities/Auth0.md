@@ -32,7 +32,7 @@ substantially less.
 
 ## Related
 
-[[Authentication]] · [[OAuth_2.0_and_OpenID_Connect]] ·
+[[Authentication]] · [[OAuth_2_0_and_OpenID_Connect]] ·
 [[Clerk]] · [[Firebase_Authentication]] · [[SOC_2]]
 
 ## Sources

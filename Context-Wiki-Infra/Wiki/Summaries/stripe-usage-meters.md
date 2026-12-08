@@ -35,4 +35,4 @@ Source: <https://docs.stripe.com/billing/subscriptions/usage-based/meters/config
 
 ## Related pages
 
-[[Node.js]] · [[Stripe]]
+[[Node_js]] · [[Stripe]]

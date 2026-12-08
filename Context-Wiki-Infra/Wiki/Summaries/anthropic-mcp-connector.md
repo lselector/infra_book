@@ -48,4 +48,4 @@ Source: <https://platform.claude.com/docs/en/agents-and-tools/mcp-connector.md>
 
 ## Related pages
 
-[[Authentication]] · [[Authorization]] · [[Claude_API]] · [[HTTP]] · [[Model_Context_Protocol]] · [[Node.js]] · [[Tool_Calling]]
+[[Authentication]] · [[Authorization]] · [[Claude_API]] · [[HTTP]] · [[Model_Context_Protocol]] · [[Node_js]] · [[Tool_Calling]]

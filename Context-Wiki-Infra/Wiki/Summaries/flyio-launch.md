@@ -38,4 +38,4 @@ Source: <https://fly.io/docs/launch/deploy/>
 
 ## Related pages
 
-[[Deployment_Strategies]] · [[Docker]] · [[Fly.io]] · [[HTTP]]
+[[Deployment_Strategies]] · [[Docker]] · [[Fly_io]] · [[HTTP]]

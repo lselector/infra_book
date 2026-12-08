@@ -47,7 +47,7 @@ another provider.
 ## Related
 
 [[Authentication]] · [[JSON_Web_Token]] ·
-[[OAuth_2.0_and_OpenID_Connect]] · [[Supabase_Auth]] ·
+[[OAuth_2_0_and_OpenID_Connect]] · [[Supabase_Auth]] ·
 [[Auth0]] · [[Clerk]]
 
 ## Sources

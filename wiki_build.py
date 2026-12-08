@@ -241,23 +241,23 @@ def build_summaries():
 
 # --------------------------------------------------------------
 def page_names():
-    """Return Concept and Entity page names."""
-    names = set()
+    """Map Concept and Entity page names to their titles."""
+    names = {}
     for folder in (CONCEPTS, ENTITIES):
         if folder.is_dir():
-            names |= {p.stem for p in folder.glob("*.md")}
-    return sorted(names - LINK_STOPLIST)
+            for p in folder.glob("*.md"):
+                names[p.stem] = read_meta(p)["title"]
+    return {n: t for n, t in sorted(names.items())
+            if n not in LINK_STOPLIST}
 
 
 # --------------------------------------------------------------
 def matches(name, haystack):
-    """True when a page name occurs as a whole phrase."""
+    """True when a page title occurs as a whole phrase."""
     if len(name) < 4:
         return False
-    # "_" in a page name stands for a space or apostrophe
-    phrase = re.escape(name).replace("_", r"[ '\u2019]")
     rx = re.compile(
-        r"(?<![\w-])" + phrase + r"(?![\w-])",
+        r"(?<![\w-])" + re.escape(name) + r"(?![\w-])",
         re.IGNORECASE,
     )
     return bool(rx.search(haystack))
@@ -265,10 +265,11 @@ def matches(name, haystack):
 
 # --------------------------------------------------------------
 def related_for(raw_path, names, limit=12):
-    """Pick page names that occur in a Raw capture."""
+    """Pick pages whose title occurs in a Raw capture."""
     text = raw_path.read_text(encoding="utf-8")
-    hits = [n for n in names if matches(n, text)]
-    hits.sort(key=lambda n: (-len(n), n))
+    hits = [n for n, title in names.items()
+            if matches(title, text)]
+    hits.sort(key=lambda n: (-len(names[n]), n))
     return sorted(hits[:limit])
 
 

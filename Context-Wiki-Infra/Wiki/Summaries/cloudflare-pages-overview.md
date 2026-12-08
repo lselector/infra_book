@@ -39,4 +39,4 @@ Source: <https://developers.cloudflare.com/pages/index.md>
 
 ## Related pages
 
-[[Cloudflare]] · [[Cloudflare_Pages]] · [[Cloudflare_R2]] · [[Cloudflare_Workers]] · [[Next.js]]
+[[Cloudflare]] · [[Cloudflare_Pages]] · [[Cloudflare_R2]] · [[Cloudflare_Workers]] · [[Next_js]]

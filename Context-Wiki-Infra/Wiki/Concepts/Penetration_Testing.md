@@ -45,7 +45,7 @@ than on missing headers.
 
 [[Security_Testing]] · [[OWASP_Top_10]] · [[SOC_2]] ·
 [[Incident_Response]] · [[Red_Team_and_Blue_Team]] ·
-[[MITRE_ATT&CK]] · [[Fuzz_Testing]] · [[AFL++]]
+[[MITRE_ATT_and_CK]] · [[Fuzz_Testing]] · [[AFL_plus_plus]]
 
 ## Sources
 

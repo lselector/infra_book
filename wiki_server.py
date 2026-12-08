@@ -137,9 +137,25 @@ app = Flask(__name__)
 
 
 # --------------------------------------------------------------
-def display(name):
-    """Readable form of a page name: underscores as spaces."""
+def display(name, idx=None):
+    """Readable page name: full-spelled title, or _ as space."""
+    if idx and name in idx:
+        text = idx[name][1].read_text(encoding="utf-8")
+        title = split_frontmatter(text)[0].get("title")
+        if title and same_name(str(title), name):
+            return str(title)
     return name.replace("_", " ")
+
+
+# --------------------------------------------------------------
+def same_name(title, name):
+    """True if title is name spelled with forbidden chars."""
+    # --------------------------------------
+    def norm(s):
+        """Lowercase letters and digits; & and + spelled out."""
+        s = s.lower().replace("&", "and").replace("+", "plus")
+        return re.sub(r"[^a-z0-9]", "", s)
+    return norm(title) == norm(name)
 
 
 # --------------------------------------------------------------
@@ -177,8 +193,8 @@ def wikify(text, idx):
     # --------------------------------------
     def repl(m):
         target = m.group(1).strip()
-        label = (m.group(2) or display(target)).strip()
         base = target.split("/")[-1]
+        label = (m.group(2) or display(base, idx)).strip()
         safe = html.escape(label)
         if base in idx:
             url = "/wiki/" + quote(base)
@@ -212,7 +228,7 @@ def nav_items(idx):
         url = "/wiki/" + quote(name)
         items.append(
             f'<li><a href="{url}">'
-            f"{html.escape(display(name))}</a></li>"
+            f"{html.escape(display(name, idx))}</a></li>"
         )
     items.append("<hr>")
     return items
@@ -368,7 +384,7 @@ def backlinks_html(name, idx):
             url = "/wiki/" + quote(other)
             hits.append(
                 f'<a href="{url}">'
-                f"{html.escape(display(other))}</a>"
+                f"{html.escape(display(other, idx))}</a>"
             )
     if not hits:
         return ""
@@ -457,7 +473,7 @@ def section_page(sec):
         url = "/wiki/" + quote(name)
         items.append(
             f'<li><a href="{url}">'
-            f"{html.escape(display(name))}</a>"
+            f"{html.escape(display(name, idx))}</a>"
             f" &mdash; {desc}</li>"
         )
     body = (
@@ -523,7 +539,7 @@ def raw_banner(target, idx):
     if name in idx:
         back = (f' &middot; wiki page: '
                 f'<a href="/wiki/{quote(name)}">'
-                f"{html.escape(display(name))}</a>")
+                f"{html.escape(display(name, idx))}</a>")
     return (
         '<div class="pagetype">Raw capture &middot; '
         f"{html.escape(target.parent.name)}{back}</div>"
@@ -549,7 +565,7 @@ def search():
         text = path.read_text(encoding="utf-8")
         low = text.lower()
         count = low.count(q.lower())
-        in_title = q.lower() in display(name).lower()
+        in_title = q.lower() in display(name, idx).lower()
         if not count and not in_title:
             continue
         pos = max(low.find(q.lower()), 0)
@@ -566,6 +582,7 @@ def search():
 # --------------------------------------------------------------
 def search_results_html(q, results):
     """Render the search results list."""
+    idx = page_index()
     safe_q = html.escape(q)
     out = [
         f"<h1>Search results for "
@@ -577,7 +594,7 @@ def search_results_html(q, results):
         out.append(
             f'<div class="result">'
             f'<a href="{url}">'
-            f"<b>{html.escape(display(name))}</b></a>"
+            f"<b>{html.escape(display(name, idx))}</b></a>"
             f" <small>({sec})</small><br>"
             f'<span class="snippet">{snip}</span>'
             "</div>"

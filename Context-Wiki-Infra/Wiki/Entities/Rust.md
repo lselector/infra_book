@@ -29,7 +29,7 @@ more than the language itself.
 3. **Concurrency without a thread-per-request budget.**
    Async tasks on [[Tokio]] handle tens of thousands of
    connections per process — the same profile as
-   [[Node.js]], with every core in use.
+   [[Node_js]], with every core in use.
 
 Together: fewer machines for the same load, and boring
 long-running processes. That is the whole argument.

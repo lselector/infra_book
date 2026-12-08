@@ -33,4 +33,4 @@ Source: <https://resend.com/docs/introduction>
 
 ## Related pages
 
-[[HTTP]] · [[Next.js]] · [[Node.js]] · [[Resend]] · [[Rust]] · [[Transactional_Email]]
+[[HTTP]] · [[Next_js]] · [[Node_js]] · [[Resend]] · [[Rust]] · [[Transactional_Email]]

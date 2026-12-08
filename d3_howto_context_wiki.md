@@ -72,8 +72,11 @@ docs, specs, transcripts, blog posts) and store it
 unmodified in `Raw/`.
 
 * Keep original formats: `.html`, `.pdf`, `.txt`, `.md`.
-* Record the source URL for each file (in the filename
-  or a `Raw/sources.md` list) — you will need it later
+* Give each file a clean kebab-case name (letters,
+  digits, `_` and `-` only), e.g.
+  `stripe-webhooks-docs.html`.
+* Record the source URL for each file in a
+  `Raw/sources.md` list — you will need it later
   for the OKF `resource` field and citations.
 * Never edit these files (Source Immutability) — you
   can always re-convert from them.
@@ -131,8 +134,9 @@ You are the automated curator of this local-first Context-Wiki. Your primary obj
 ## Core Directives
 1. **Source Immutability:** Never modify or delete files inside the `Raw/` directory. They are legal source truths.
 2. **Flat Hierarchy Enforcement:** When creating new knowledge notes, always save them directly into `Wiki/Concepts/` or `Wiki/Entities/`. Never create nested subfolders.
-3. **Bi-Directional Linking:** Every time you create or modify a file, you must actively link relevant keywords to their respective pages using wiki syntax: `[[Entity_Name]]` or `[[Concept_Name]]`.
-4. **The Ripple Update Routine:** When parsing a new document, determine if it alters existing knowledge. If a new note mentions an existing entity, open that entity's file and update its context or add a cross-reference back to the new data.
+3. **Clean File Names:** Every file and folder name uses only letters, digits, `_` and `-`, plus one `.` before the extension. Never a space, quote, double quote or any other character. Use `_` between words (`Envelope_Encryption.md`) and spell out the rest (`Node.js` becomes `Node_js.md`). Keep the readable name in the `title:` field.
+4. **Bi-Directional Linking:** Every time you create or modify a file, you must actively link relevant keywords to their respective pages using wiki syntax: `[[Entity_Name]]` or `[[Concept_Name]]`.
+5. **The Ripple Update Routine:** When parsing a new document, determine if it alters existing knowledge. If a new note mentions an existing entity, open that entity's file and update its context or add a cross-reference back to the new data.
 
 ## Processing Pipeline
 * **Step 1:** Scan the `Inbox/` and `Raw/` directory for raw texts or newly scraped web dumps.

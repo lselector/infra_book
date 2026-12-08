@@ -45,4 +45,4 @@ Source: <https://web.dev/articles/rendering-on-the-web>
 
 ## Related pages
 
-[[Next.js]] · [[Render]] · [[Server-Side_Rendering]] · [[Service_Worker]]
+[[Next_js]] · [[Render]] · [[Server-Side_Rendering]] · [[Service_Worker]]

@@ -38,4 +38,4 @@ Source: <https://developers.cloudflare.com/pages/get-started/c3/index.md>
 
 ## Related pages
 
-[[Cloudflare]] · [[Cloudflare_Pages]] · [[Cloudflare_Workers]] · [[Next.js]] · [[Wrangler]]
+[[Cloudflare]] · [[Cloudflare_Pages]] · [[Cloudflare_Workers]] · [[Next_js]] · [[Wrangler]]

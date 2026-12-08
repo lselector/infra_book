@@ -33,4 +33,4 @@ Source: <https://fly.io/docs/getting-started/launch/>
 
 ## Related pages
 
-[[Firecracker]] · [[Fly.io]]
+[[Firecracker]] · [[Fly_io]]

@@ -53,12 +53,12 @@ If you publish a library that parses input from anyone —
 a format, a protocol, a template language — this is free,
 continuous security testing that you cannot buy at a
 comparable price. If you run a closed-source SaaS, the
-equivalent is running [[AFL++]] or property-based tests
+equivalent is running [[AFL_plus_plus]] or property-based tests
 in your own [[Continuous_Integration_and_Delivery]].
 
 ## Related
 
-[[Fuzz_Testing]] · [[AFL++]] · [[Dependency_Auditing]] ·
+[[Fuzz_Testing]] · [[AFL_plus_plus]] · [[Dependency_Auditing]] ·
 [[Security_Testing]] · [[Automated_Testing]] ·
 [[Continuous_Integration_and_Delivery]] ·
 [[Container_Images]] · [[CodeQL]] · [[Trivy]] ·

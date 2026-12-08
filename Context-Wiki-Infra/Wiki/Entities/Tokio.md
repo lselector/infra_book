@@ -40,7 +40,7 @@ let out = tokio::task::spawn_blocking(move || {
 }).await?;
 ```
 
-The same failure mode as blocking the [[Node.js]] event
+The same failure mode as blocking the [[Node_js]] event
 loop, with more threads to hide it slightly longer.
 
 ## Worth knowing
@@ -58,7 +58,7 @@ loop, with more threads to hide it slightly longer.
 
 ## Related
 
-[[Rust]] · [[Axum]] · [[Actix_Web]] · [[Node.js]] ·
+[[Rust]] · [[Axum]] · [[Actix_Web]] · [[Node_js]] ·
 [[Message_Queues]] · [[Monitoring_and_Alerting]] ·
 [[Sticky_Sessions]]
 

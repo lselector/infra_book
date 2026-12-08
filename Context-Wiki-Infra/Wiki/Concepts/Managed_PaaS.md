@@ -25,7 +25,7 @@ see the operating system.
 
 ## The options in this wiki
 
-[[Fly.io]] (deploys close to users, good for global
+[[Fly_io]] (deploys close to users, good for global
 latency), [[Render]] (conventional, predictable),
 [[Railway]] (fastest to first deploy).
 

@@ -28,7 +28,7 @@ static files on a CDN plus an API
 ([[Single_Page_Application_and_API]]). Nothing to
 operate. It is only when you add
 [[Server-Side_Rendering]] that you take on a
-[[Node.js]] tier — a real step up in ops burden, taken
+[[Node_js]] tier — a real step up in ops burden, taken
 deliberately or not at all.
 
 ## How it is shipped
@@ -36,8 +36,8 @@ deliberately or not at all.
 | Shape | What you run |
 |---|---|
 | SPA (Vite build) | Static files — [[Cloudflare_Pages]], any CDN |
-| SSG ([[Next.js]] export) | Static files, prerendered per route |
-| SSR / RSC ([[Next.js]]) | A Node or edge runtime, always on |
+| SSG ([[Next_js]] export) | Static files, prerendered per route |
+| SSR / RSC ([[Next_js]]) | A Node or edge runtime, always on |
 
 ## Watch out for
 
@@ -58,7 +58,7 @@ deliberately or not at all.
 
 ## Related
 
-[[Node.js]] · [[Next.js]] · [[Server-Side_Rendering]] ·
+[[Node_js]] · [[Next_js]] · [[Server-Side_Rendering]] ·
 [[Single_Page_Application_and_API]] ·
 [[Static_Site_Hosting]] · [[Progressive_Web_App]] ·
 [[Responsive_Design]] · [[Core_Web_Vitals]] ·

@@ -26,7 +26,7 @@ Without it, every assistant integrates every system by
 hand: N clients times M systems. With it, a vendor
 publishes one server and every compliant assistant can
 use it. That is the same argument that produced
-[[OAuth_2.0_and_OpenID_Connect]] and every other
+[[OAuth_2_0_and_OpenID_Connect]] and every other
 integration standard, and it plays out the same way.
 
 For a SaaS product there are two sides to it:

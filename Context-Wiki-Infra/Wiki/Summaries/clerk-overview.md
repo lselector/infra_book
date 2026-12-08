@@ -37,4 +37,4 @@ Source: <https://clerk.com/docs>
 
 ## Related pages
 
-[[Authentication]] · [[Authorization]] · [[Bot_Protection]] · [[Clerk]] · [[Next.js]] · [[Rust]]
+[[Authentication]] · [[Authorization]] · [[Bot_Protection]] · [[Clerk]] · [[Next_js]] · [[Rust]]

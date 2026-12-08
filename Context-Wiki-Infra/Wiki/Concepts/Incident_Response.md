@@ -52,7 +52,7 @@ are trying to recover.
 [[SOC_2]] · [[Audit_Logging]] ·
 [[Service_Level_Objectives]] · [[Failure_Modes]] ·
 [[Chaos_Engineering]] · [[Red_Team_and_Blue_Team]] ·
-[[MITRE_ATT&CK]]
+[[MITRE_ATT_and_CK]]
 
 ## Sources
 

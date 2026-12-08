@@ -64,7 +64,7 @@ only a JS runtime can do.
 
 ## Related
 
-[[React]] · [[Next.js]] · [[Express]] ·
+[[React]] · [[Next_js]] · [[Express]] ·
 [[Server-Side_Rendering]] · [[FastAPI]] ·
 [[Reverse_Proxy]] · [[Twelve-Factor_App]] ·
 [[Container_Orchestration]] · [[Sticky_Sessions]] ·

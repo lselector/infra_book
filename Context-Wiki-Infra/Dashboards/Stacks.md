@@ -319,7 +319,7 @@ environment ([[Twelve-Factor_App]]). Skip that and you
 get a cluster running one pod you are afraid to restart.
 
 Most teams should stop at the managed end of this rung —
-[[AWS_Fargate]], Cloud Run, [[Fly.io]] — where you hand
+[[AWS_Fargate]], Cloud Run, [[Fly_io]] — where you hand
 over an image and a replica count and never patch a
 control plane.
 

@@ -38,7 +38,7 @@ fn Counter() -> impl IntoView {
   internal calls.
 - **SSR with hydration** when you want it — the same
   trade-offs as [[Server-Side_Rendering]], including
-  the [[Node.js]]-shaped one it avoids: the server here
+  the [[Node_js]]-shaped one it avoids: the server here
   is your existing Rust binary, not a second runtime.
 - **CSR-only builds are static files** — Trunk emits a
   `dist/` you can put on [[Cloudflare_Pages]] with

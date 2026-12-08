@@ -61,7 +61,13 @@ so links and filenames must agree exactly:
   instead of spaces**: `Envelope_Encryption.md`, linked as
   `[[Envelope_Encryption]]`. The readable name, with
   spaces, goes in the `title:` field, and the server shows
-  `_` as a space. No spaces or quotes in any file name.
+  `_` as a space.
+- **Every file and folder name** uses only letters,
+  digits, `_` and `-`, plus one `.` before the extension.
+  No spaces, quotes or other characters: `Node.js` is
+  `Node_js.md`, `MITRE ATT&CK` is `MITRE_ATT_and_CK.md`.
+  `crosslink` matches each page's `title:` in the source
+  text, so it still finds "Node.js".
 - Summaries keep the **kebab-case stem of the capture** —
   `aws-kms-concepts.md`, linked as `[[aws-kms-concepts]]`.
   This also guarantees the two namespaces never collide.

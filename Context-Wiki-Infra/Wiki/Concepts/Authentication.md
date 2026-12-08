@@ -43,7 +43,7 @@ Step 3 is what keeps you portable.
 ## Related
 
 [[Authorization]] · [[JSON_Web_Token]] ·
-[[OAuth_2.0_and_OpenID_Connect]] ·
+[[OAuth_2_0_and_OpenID_Connect]] ·
 [[Multi-Factor_Authentication]] ·
 [[Firebase_Authentication]] ·
 [[Bot_Protection]]

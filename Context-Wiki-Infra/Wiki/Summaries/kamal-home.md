@@ -33,4 +33,4 @@ Source: <https://kamal-deploy.org/>
 
 ## Related pages
 
-[[Docker]] · [[Fly.io]] · [[Kamal]] · [[Kubernetes]] · [[Render]]
+[[Docker]] · [[Fly_io]] · [[Kamal]] · [[Kubernetes]] · [[Render]]

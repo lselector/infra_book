@@ -87,7 +87,7 @@ Ideas, patterns and practices — the "what and why" layer.
 - [[Monolithic_Web_App]] — One deployable process serving HTML and handling writes - the right default for a small team.
 - [[Multi-Factor_Authentication]] — A second factor - the highest-value security control per unit of effort, starting with your own accounts.
 - [[Multi-Tenant_SaaS]] — Serving many customers from one system - shared database, database per tenant, and the isolation trade-off.
-- [[OAuth_2.0_and_OpenID_Connect]] — Delegated authorisation, and the identity layer built on top of it.
+- [[OAuth_2_0_and_OpenID_Connect]] — Delegated authorisation, and the identity layer built on top of it.
 - [[OWASP_Top_10]] — The consensus list of the most critical web application risks - a checklist, not a syllabus.
 - [[OWASP_Top_10_for_LLM_Applications]] — The ten risks specific to shipping an LLM feature, and which page in this wiki covers each one.
 - [[Object_Storage]] — Buckets of files addressed by key - where user uploads, backups and big assets belong.
@@ -141,7 +141,7 @@ Ideas, patterns and practices — the "what and why" layer.
 
 Concrete products, services and tools — the "which one" layer.
 
-- [[AFL++]] — The coverage-guided fuzzer most others descend from - instrument, mutate, keep what reaches new code.
+- [[AFL_plus_plus]] — The coverage-guided fuzzer most others descend from - instrument, mutate, keep what reaches new code.
 - [[AWS_Artifact]] — Where you download AWS's own SOC 2 report to give your auditor.
 - [[AWS_Backup]] — Policy-driven backups across AWS services, with vaults you cannot casually delete.
 - [[AWS_CloudHSM]] — A dedicated, single-tenant HSM cluster - expensive, and required only when a contract says so.
@@ -198,7 +198,7 @@ Concrete products, services and tools — the "which one" layer.
 - [[FastAPI]] — A modern Python web framework - the backend assumed in this book's one-box stack.
 - [[Firebase_Authentication]] — Google's hosted authentication - email, Google sign-in and MFA without building any of it.
 - [[Firecracker]] — Amazon's open-source micro-VM monitor - the thing under Lambda and Fargate that boots a VM in ~125 ms.
-- [[Fly.io]] — PaaS that runs your container close to users, with a CLI-first workflow.
+- [[Fly_io]] — PaaS that runs your container close to users, with a CLI-first workflow.
 - [[GNU_Make]] — make / gmake - the build tool on every machine, what it is genuinely good at, and why people misuse it as a task runner.
 - [[Git]] — The version control system underneath everything here - your history, your rollback, and the trigger for most deployments.
 - [[GitHub]] — Where the repository lives - and, through Actions and build integrations, the thing most deployments hang off.
@@ -219,14 +219,14 @@ Concrete products, services and tools — the "which one" layer.
 - [[Leptos]] — A full web UI framework in Rust - fine-grained reactivity, compiled to WebAssembly, with optional SSR.
 - [[Let_s_Encrypt]] — A free, automated certificate authority - the reason HTTPS stopped being a line item.
 - [[Lynis]] — Audits a running Linux system and tells you what hardening you actually missed.
-- [[MITRE_ATT&CK]] — A free catalogue of how real attackers actually operate - the shared vocabulary for red and blue teams.
+- [[MITRE_ATT_and_CK]] — A free catalogue of how real attackers actually operate - the shared vocabulary for red and blue teams.
 - [[Mailchimp]] — The best-known email marketing platform - and the clearest documentation of the mechanics.
 - [[MariaDB]] — The MySQL-compatible fork - relevant mainly when something you inherited speaks MySQL.
 - [[Model_Context_Protocol]] — An open standard for connecting AI assistants to tools and data - one integration instead of one per pair.
 - [[NIST_AI_Risk_Management_Framework]] — The voluntary governance framework enterprise buyers ask about - Govern, Map, Measure, Manage.
-- [[Next.js]] — The React framework that renders per route - static, server or client, with the hosting bill to match.
+- [[Next_js]] — The React framework that renders per route - static, server or client, with the hosting bill to match.
 - [[Nginx]] — The incumbent reverse proxy and web server - more configuration, more control, certificates sold separately.
-- [[Node.js]] — JavaScript on the server - one language across the stack, and an event loop you must not block.
+- [[Node_js]] — JavaScript on the server - one language across the stack, and an event loop you must not block.
 - [[OSS-Fuzz]] — Google's free continuous fuzzing service for open-source projects - your library fuzzed forever, on their machines.
 - [[OWASP]] — The nonprofit behind the Top 10, ASVS, the testing guide and the cheat sheets.
 - [[OWASP_ZAP]] — A free web application scanner that runs happily in CI.

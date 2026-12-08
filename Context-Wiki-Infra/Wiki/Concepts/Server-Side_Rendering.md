@@ -15,10 +15,10 @@ increasing order of what they cost you to operate:
 | | How | What it needs |
 |---|---|---|
 | **SSG** — static generation | HTML built once, at deploy time | A CDN. Nothing else ([[Static_Site_Hosting]]) |
-| **SSR** — server rendering | HTML built per request, then *hydrated* into a live app | A running [[Node.js]] process, or an edge runtime |
+| **SSR** — server rendering | HTML built per request, then *hydrated* into a live app | A running [[Node_js]] process, or an edge runtime |
 | **CSR** — client rendering | Empty shell + JS bundle; the browser fetches data and builds the DOM | A CDN plus an API ([[Single_Page_Application_and_API]]) |
 
-[[Next.js]] does all three, per route, which is why it
+[[Next_js]] does all three, per route, which is why it
 has taken over — and also why teams end up running a
 server for a site that could have been files.
 
@@ -60,7 +60,7 @@ every time.
 
 ## Related
 
-[[Node.js]] · [[React]] · [[Next.js]] ·
+[[Node_js]] · [[React]] · [[Next_js]] ·
 [[Static_Site_Hosting]] · [[Single_Page_Application_and_API]] ·
 [[Core_Web_Vitals]] · [[Cloudflare_Pages]] ·
 [[Progressive_Web_App]] · [[Responsive_Design]]

@@ -10,7 +10,7 @@ timestamp: "2026-07-28T00:00:00Z"
 # Express
 
 The long-standing minimal web framework for
-[[Node.js]]: routes, middleware, and almost nothing
+[[Node_js]]: routes, middleware, and almost nothing
 else. If your backend is JavaScript, this is the
 counterpart to [[FastAPI]] in the one-box stack at rung
 5 of [[Stacks]].
@@ -54,7 +54,7 @@ ergonomics.
   catch async errors thrown in handlers — wrap them or
   use Express 5.
 - **Blocking the event loop** in a handler stalls every
-  other request ([[Node.js]]).
+  other request ([[Node_js]]).
 - **`trust proxy`.** Behind a reverse proxy, set it, or
   client IPs and rate limits are wrong.
 - **Graceful shutdown.** Close the server on `SIGTERM`
@@ -62,7 +62,7 @@ ergonomics.
 
 ## Related
 
-[[Node.js]] · [[FastAPI]] · [[Reverse_Proxy]] ·
+[[Node_js]] · [[FastAPI]] · [[Reverse_Proxy]] ·
 [[Caddy]] · [[systemd]] · [[Security_Headers]] ·
 [[CORS]] · [[Single_Page_Application_and_API]]
 

@@ -85,7 +85,7 @@ permitted; read that policy first.
 
 ## Frameworks worth borrowing
 
-[[MITRE_ATT&CK]] catalogues real attacker techniques, so
+[[MITRE_ATT_and_CK]] catalogues real attacker techniques, so
 both sides can be specific: "can we detect T1078, valid
 accounts?" beats "can we detect hackers?". For compliance
 work, [[SOC_2]] does not require a red team, but it does
@@ -95,7 +95,7 @@ what the exercise produces.
 ## Related
 
 [[Penetration_Testing]] · [[Security_Testing]] ·
-[[Fuzz_Testing]] · [[MITRE_ATT&CK]] ·
+[[Fuzz_Testing]] · [[MITRE_ATT_and_CK]] ·
 [[Incident_Response]] · [[Audit_Logging]] ·
 [[Monitoring_and_Alerting]] · [[OWASP_Top_10]] ·
 [[Least_Privilege]] · [[SOC_2]] ·

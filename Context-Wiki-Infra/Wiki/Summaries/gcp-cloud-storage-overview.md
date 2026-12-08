@@ -38,4 +38,4 @@ Source: <https://cloud.google.com/storage/docs/introduction>
 
 ## Related pages
 
-[[Authentication]] · [[Kubernetes]] · [[Node.js]] · [[Terraform]]
+[[Authentication]] · [[Kubernetes]] · [[Node_js]] · [[Terraform]]

@@ -38,4 +38,4 @@ Source: <https://firebase.google.com/docs/auth>
 
 ## Related pages
 
-[[Audit_Logging]] · [[Authentication]] · [[Firebase_Authentication]] · [[Multi-Factor_Authentication]] · [[OAuth_2.0_and_OpenID_Connect]]
+[[Audit_Logging]] · [[Authentication]] · [[Firebase_Authentication]] · [[Multi-Factor_Authentication]] · [[OAuth_2_0_and_OpenID_Connect]]

@@ -18,7 +18,7 @@ operates.
 | Model | You operate | Provider operates | Example here |
 |---|---|---|---|
 | IaaS | OS, runtime, app, data | hardware, network | [[Hetzner_Cloud]], [[Amazon_EC2]] |
-| PaaS | app, data | OS, runtime, scaling | [[Render]], [[Fly.io]], [[Railway]] |
+| PaaS | app, data | OS, runtime, scaling | [[Render]], [[Fly_io]], [[Railway]] |
 | Serverless | functions, data | everything else | [[AWS_Lambda]], [[Cloudflare_Pages_Functions]] |
 | SaaS | configuration only | everything | [[Web3Forms]], [[AWeber]], [[Stripe]] |
 

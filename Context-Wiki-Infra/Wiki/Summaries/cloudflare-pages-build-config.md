@@ -35,4 +35,4 @@ Source: <https://developers.cloudflare.com/pages/configuration/build-configurati
 
 ## Related pages
 
-[[Cloudflare]] · [[Cloudflare_Pages]] · [[Next.js]]
+[[Cloudflare]] · [[Cloudflare_Pages]] · [[Next_js]]

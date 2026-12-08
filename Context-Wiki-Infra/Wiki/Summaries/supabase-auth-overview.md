@@ -39,4 +39,4 @@ Source: <https://supabase.com/docs/guides/auth>
 
 ## Related pages
 
-[[Auth0]] · [[Authentication]] · [[Authorization]] · [[Clerk]] · [[Multi-Factor_Authentication]] · [[Next.js]] · [[Server-Side_Rendering]] · [[Supabase_Auth]]
+[[Auth0]] · [[Authentication]] · [[Authorization]] · [[Clerk]] · [[Multi-Factor_Authentication]] · [[Next_js]] · [[Server-Side_Rendering]] · [[Supabase_Auth]]

@@ -30,7 +30,7 @@ The wire format between your server and your chat panel
 is fiddly — SSE framing, partial Markdown, tool-call
 blocks, cancellation, errors after a 200. This is the
 plumbing that a library should own, and the
-[[Node.js]] and [[Next.js]] ecosystem has largely
+[[Node_js]] and [[Next_js]] ecosystem has largely
 standardised on this one ([[Streaming_Responses]]).
 
 The provider abstraction is a secondary benefit: swapping
@@ -60,7 +60,7 @@ native SDK.
 
 [[Streaming_Responses]] · [[LLM_API_Integration]] ·
 [[Tool_Calling]] · [[AI_Assistant_Panel]] ·
-[[Claude_API]] · [[Next.js]] · [[Node.js]] · [[React]]
+[[Claude_API]] · [[Next_js]] · [[Node_js]] · [[React]]
 
 ## Sources
 

@@ -53,7 +53,7 @@ contribution was 150ms.
 - **Edge runtimes** ([[Cloudflare_Workers]]) start V8
   isolates in single-digit milliseconds — effectively no
   cold start, at the cost of a restricted runtime.
-- **Micro-VM platforms** ([[Micro-VMs]], [[Fly.io]],
+- **Micro-VM platforms** ([[Micro-VMs]], [[Fly_io]],
   [[AWS_Lambda]]) boot in ~100ms.
 - **Provisioned concurrency / min instances** keeps N
   instances warm. It works, and it deletes the reason you
@@ -97,7 +97,7 @@ cost, exactly when the system is busiest.
 
 [[Micro-VMs]] · [[Serverless_Architecture]] ·
 [[Cloudflare_Workers]] · [[Google_Cloud_Run]] ·
-[[AWS_Lambda]] · [[Fly.io]] · [[Managed_PaaS]] ·
+[[AWS_Lambda]] · [[Fly_io]] · [[Managed_PaaS]] ·
 [[Connection_Pooling]] · [[Container_Images]] ·
 [[Service_Level_Objectives]] · [[Core_Web_Vitals]] ·
 [[Cost_Control]]

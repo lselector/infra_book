@@ -29,7 +29,7 @@ invocation. Firecracker is the answer: hardware
 virtualisation with the startup cost of a container.
 
 It now runs [[AWS_Lambda]] and [[AWS_Fargate]], and
-outside AWS it powers [[Fly.io]] machines and a number
+outside AWS it powers [[Fly_io]] machines and a number
 of CI and code-sandbox providers.
 
 ## How it achieves it
@@ -53,7 +53,7 @@ environment. Then the kernel boundary is worth operating.
 
 For running *your own* application, this is the wrong
 layer. You want a platform built on it —
-[[AWS_Lambda]], [[Fly.io]], [[Google_Cloud_Run]] — or
+[[AWS_Lambda]], [[Fly_io]], [[Google_Cloud_Run]] — or
 plain [[Docker_Compose]] on a VPS. Firecracker gives you
 a bare VM: you supply the kernel, the root filesystem,
 the networking and the orchestration.
@@ -74,7 +74,7 @@ the networking and the orchestration.
 
 [[Micro-VMs]] · [[Cold_Starts]] ·
 [[Serverless_Architecture]] · [[AWS_Lambda]] ·
-[[AWS_Fargate]] · [[Fly.io]] · [[Rust]] ·
+[[AWS_Fargate]] · [[Fly_io]] · [[Rust]] ·
 [[Docker]] · [[Containers_in_Production]] ·
 [[Container_Orchestration]]
 

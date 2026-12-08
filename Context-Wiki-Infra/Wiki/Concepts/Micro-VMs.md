@@ -35,7 +35,7 @@ Reading down the table, start time improves and isolation
 weakens. Micro-VMs are notable because they are the only
 row that gets both: a full kernel per tenant, at
 container-like speed. That is why [[AWS_Lambda]],
-[[AWS_Fargate]] and [[Fly.io]] are built on them.
+[[AWS_Fargate]] and [[Fly_io]] are built on them.
 
 ## What it buys you
 
@@ -57,7 +57,7 @@ You mostly *consume* this rather than run it. It is the
 implementation underneath serverless platforms
 ([[Serverless_Architecture]]) and the reason
 [[Cloudflare_Workers]], [[Google_Cloud_Run]] and
-[[Fly.io]] machines can sit at zero and wake on a
+[[Fly_io]] machines can sit at zero and wake on a
 request. Running [[Firecracker]] yourself is worth it
 only when multi-tenant isolation is the product — a CI
 runner, a sandbox for other people's code, a
@@ -83,7 +83,7 @@ function-as-a-service platform of your own.
 [[Serverless_Architecture]] · [[Cold_Starts]] ·
 [[Firecracker]] · [[Cloudflare_Workers]] ·
 [[Google_Cloud_Run]] · [[AWS_Lambda]] ·
-[[AWS_Fargate]] · [[Fly.io]] · [[Docker]] ·
+[[AWS_Fargate]] · [[Fly_io]] · [[Docker]] ·
 [[Containers_in_Production]] · [[WebAssembly]] ·
 [[Cost_Control]]
 

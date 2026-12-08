@@ -42,4 +42,4 @@ Source: <https://ai-sdk.dev/docs/introduction>
 
 ## Related pages
 
-[[Claude_Code]] · [[Next.js]] · [[Node.js]] · [[PostgreSQL]]
+[[Claude_Code]] · [[Next_js]] · [[Node_js]] · [[PostgreSQL]]

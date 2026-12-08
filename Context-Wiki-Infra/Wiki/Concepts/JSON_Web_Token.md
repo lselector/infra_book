@@ -41,7 +41,7 @@ encrypted, and trivially readable.
 
 ## Related
 
-[[Authentication]] · [[OAuth_2.0_and_OpenID_Connect]] ·
+[[Authentication]] · [[OAuth_2_0_and_OpenID_Connect]] ·
 [[Single_Page_Application_and_API]] · [[Key_Rotation]]
 
 ## Sources

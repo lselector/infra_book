@@ -29,7 +29,7 @@ Set a spend limit — see [[Cost_Control]].
 
 ## Related
 
-[[Managed_PaaS]] · [[Render]] · [[Fly.io]]
+[[Managed_PaaS]] · [[Render]] · [[Fly_io]]
 
 ## Sources
 

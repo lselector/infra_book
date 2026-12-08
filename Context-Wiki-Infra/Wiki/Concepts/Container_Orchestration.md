@@ -33,7 +33,7 @@ them a way to find each other.
 - **[[Docker_Compose]] on one box** — not orchestration,
   and right for most of this wiki. Restart policies and
   a `deploy.sh` cover more than people admit.
-- **[[AWS_Fargate]] / Cloud Run / [[Fly.io]]** — you
+- **[[AWS_Fargate]] / Cloud Run / [[Fly_io]]** — you
   hand over a container image and a count. No cluster to
   patch. This is the rung most teams should stop at.
 - **[[Kubernetes]]** — genuinely powerful, genuinely a

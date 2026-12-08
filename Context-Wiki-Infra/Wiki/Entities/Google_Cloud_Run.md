@@ -46,7 +46,7 @@ gcloud run deploy myapp --source .    # builds and deploys
 
 Rung 11 in [[Stacks]] — the "containers and a scheduler"
 rung — for teams already on Google Cloud, alongside
-[[AWS_Fargate]] on AWS and [[Fly.io]] as the
+[[AWS_Fargate]] on AWS and [[Fly_io]] as the
 independent option. For a single small app, a VPS with
 [[Docker_Compose]] behind [[Caddy]] is still cheaper and
 simpler ([[One-Box_Deployment]]); Cloud Run earns its
@@ -72,7 +72,7 @@ all.
 
 [[Serverless_Architecture]] · [[Micro-VMs]] ·
 [[Cold_Starts]] · [[Docker]] · [[Container_Images]] ·
-[[AWS_Fargate]] · [[AWS_Lambda]] · [[Fly.io]] ·
+[[AWS_Fargate]] · [[AWS_Lambda]] · [[Fly_io]] ·
 [[Managed_PaaS]] · [[Kubernetes]] ·
 [[Container_Orchestration]] · [[Google_Secret_Manager]]
 

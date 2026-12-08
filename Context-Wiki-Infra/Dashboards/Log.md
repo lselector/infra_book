@@ -521,8 +521,8 @@ and structural changes.
   "react" was the verb, as in "react to production
   issues". Roughly 40% noise in both cases. With them
   stopped, 35 summaries picked up genuinely relevant
-  links instead — [[Node.js]] in 20, [[Rust]] in 9,
-  [[Next.js]] in 7.
+  links instead — [[Node_js]] in 20, [[Rust]] in 9,
+  [[Next_js]] in 7.
 
 ## 2026-07-28 — Failure modes, testing, micro-VMs, CI/CD
 
@@ -580,7 +580,7 @@ and structural changes.
   and names the first four tests to write (smoke test on
   the deployed URL, the money path, a test for every bug
   fixed, and a restore drill). `Fuzz Testing` separates
-  coverage-guided fuzzing ([[AFL++]], [[OSS-Fuzz]]) from
+  coverage-guided fuzzing ([[AFL_plus_plus]], [[OSS-Fuzz]]) from
   property-based testing, and says which one a web
   developer should actually reach for. `pytest` and
   `Playwright` are the tools; both are the first pages
@@ -952,3 +952,4 @@ and structural changes.
 ## 2026-12-07
 
 - Renamed pages to use underscores instead of spaces and quotes, and rewrote every wiki link to match. Readable names stay in each page's title field.
+- Renamed pages with dots, + or & in their names (e.g. [[Node_js]]); file and folder names now use only letters, digits, _ and -.

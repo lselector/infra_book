@@ -43,4 +43,4 @@ Source: <https://docs.stripe.com/billing/subscriptions/usage-based/recording-usa
 
 ## Related pages
 
-[[Authentication]] · [[Idempotency]] · [[Node.js]] · [[Resend]] · [[Stripe]]
+[[Authentication]] · [[Idempotency]] · [[Node_js]] · [[Resend]] · [[Stripe]]

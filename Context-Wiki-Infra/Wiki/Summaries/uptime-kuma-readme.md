@@ -48,4 +48,4 @@ Source: <https://raw.githubusercontent.com/louislam/uptime-kuma/master/README.md
 
 ## Related pages
 
-[[Docker]] · [[Docker_Compose]] · [[HTTP]] · [[Node.js]] · [[Reverse_Proxy]] · [[Uptime_Kuma]]
+[[Docker]] · [[Docker_Compose]] · [[HTTP]] · [[Node_js]] · [[Reverse_Proxy]] · [[Uptime_Kuma]]

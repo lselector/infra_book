@@ -12,7 +12,7 @@ timestamp: "2026-07-27T00:00:00Z"
 <https://github.com> — hosted [[Git]] repositories, pull
 requests, issues, CI ([[GitHub_Actions]]), and the
 integration point [[Cloudflare_Pages]] and every PaaS
-([[Render]], [[Fly.io]], [[Railway]]) build from.
+([[Render]], [[Fly_io]], [[Railway]]) build from.
 
 Free for private repositories, which is all a small
 project needs. GitLab and Codeberg are equivalent
@@ -52,7 +52,7 @@ Treat it accordingly:
 |---|---|
 | [[Cloudflare_Pages]] | Builds and deploys the site, with a preview URL per branch |
 | [[GitHub_Actions]] | Runs tests, builds, deploys ([[Continuous_Integration_and_Delivery]]) |
-| [[Render]] / [[Fly.io]] / [[Railway]] | Rebuilds and redeploys the app |
+| [[Render]] / [[Fly_io]] / [[Railway]] | Rebuilds and redeploys the app |
 | Your VPS | `git pull` in a deploy script ([[Git-Driven_Deployment]]) |
 
 ## Related
